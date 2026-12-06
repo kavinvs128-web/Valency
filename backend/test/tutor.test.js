@@ -95,3 +95,10 @@ test('says so when the AI service is not running', async () => {
   const out = await run({ message: 'hi' });
   assert.equal(out.status, 503);
 });
+
+test('tells the student to wait when the AI service is busy', async () => {
+  fakeAi(503, { detail: { code: 'busy', retry_after: 30 } });
+  const out = await run({ message: 'hi' });
+  assert.equal(out.status, 503);
+  assert.match(out.body.message, /very busy.*try again/i);
+});

@@ -27,6 +27,12 @@ async function askValencyAi(path, body, isValid = isAnswer) {
 
   const data = await res.json().catch(() => null);
 
+  // The AI service is over its own limit or Gemini's quota. Tell the student to wait, not that something broke.
+  if (res.status === 503 && data && data.detail && data.detail.code === "busy") {
+    console.warn(`Valency AI is busy (retry after ${data.detail.retry_after}s)`);
+    throw new AiError("The AI tutor is very busy right now. Please try again in a minute.", 503);
+  }
+
   if (!res.ok || !data || !isValid(data)) {
     // The reason is logged here and not forwarded: it can name settings or internal services.
     console.error(`Valency AI answered HTTP ${res.status}: ${String(data && JSON.stringify(data.detail)).slice(0, 300)}`);
