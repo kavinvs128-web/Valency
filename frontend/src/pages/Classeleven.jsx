@@ -3,6 +3,7 @@ import { ChevronDown, ChevronLeft, BookOpen, FileText, ListTree } from "lucide-r
 import "../styles/Classeleven.css";
 import PageLoader from "../components/PageLoader";
 import AiExplain from "../components/AiExplain";
+import TutorChat from "../components/TutorChat";
 import valencyLogo from "../assets/valency-logo.svg";
 const OxidationReduction = lazy(() => import("../pages/OxidationReduction.jsx"));
 const BeyondTheBond = lazy(() => import("../pages/BeyondTheBond.jsx"));
@@ -17,6 +18,8 @@ const BeyondThePeriodicTable = lazy(() => import("../pages/BeyondThePeriodicTabl
 const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1"];
 // Subtopics that have vetted notes on the backend (backend/src/ai/lessonContext.js), so the AI can explain them.
 const AI_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "3.1": "periodic" };
+// Lessons the chat tutor (the separate Valency AI service) has studied.
+const TUTOR_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic" };
 const learningPath = [
   {
     id: 1,
@@ -114,8 +117,23 @@ export default function ClassEleven({ onBack, darkMode = true }) {
 
   };
 
+  // Every view is wrapped the same way, so the chat stays open while moving between a lesson's pages.
+  // Choosing another lesson starts a new chat.
+  const tutorLesson = TUTOR_LESSON_IDS[activeSubtopic.id];
+  const withTutor = (view) => (
+    <>
+      {view}
+      <TutorChat
+        key={activeSubtopic.id}
+        lessonId={tutorLesson}
+        lessonTitle={tutorLesson && activeSubtopic.title}
+        darkMode={darkMode}
+      />
+    </>
+  );
+
    if (openView === "lesson" && activeSubtopic.id === "1.1") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <OxidationReduction
           darkMode={darkMode}
@@ -127,7 +145,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "lesson" && activeSubtopic.id === "1.2") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <MoleConcept
           darkMode={darkMode}
@@ -139,7 +157,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "lesson" && activeSubtopic.id === "1.3") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <EmpiricalMolecularFormula
           darkMode={darkMode}
@@ -151,7 +169,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "lesson" && activeSubtopic.id === "2.1") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <QuantumMechanics
           darkMode={darkMode}
@@ -163,7 +181,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "lesson" && activeSubtopic.id === "3.1") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <PeriodicClassification
           darkMode={darkMode}
@@ -174,7 +192,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "beyond" && activeSubtopic.id === "1.1") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <BeyondTheBond darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
@@ -182,7 +200,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "beyond" && activeSubtopic.id === "1.2") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <BeyondTheMole darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
@@ -190,7 +208,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "beyond" && activeSubtopic.id === "2.1") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <BeyondTheQuantum darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
@@ -198,7 +216,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "beyond" && activeSubtopic.id === "3.1") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <BeyondThePeriodicTable darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
@@ -206,7 +224,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   }
 
    if (openView === "beyond" && activeSubtopic.id === "1.3") {
-    return (
+    return withTutor(
       <Suspense fallback={<PageLoader />}>
         <BeyondTheEmpirical darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
@@ -217,7 +235,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
     setOpenTopicId(openTopicId === id ? null : id);
   };
 
-  return (
+  return withTutor(
     <div className={darkMode ? "ce-root" : "ce-root light"}>
       {/* Topbar */}
       <div className="ce-topbar">

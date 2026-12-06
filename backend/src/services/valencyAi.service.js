@@ -1,0 +1,36 @@
+// Calls the Valency AI service (a separate Python app). Only this server talks to it; the browser never does.
+const { AiError } = require("./gemini.service");
+
+// Research mode reads outside sources first, so it can take a while.
+const TIMEOUT_MS = 60000;
+
+async function askValencyAi(path, body) {
+  const base = process.env.VALENCY_AI_URL || "http://127.0.0.1:8000";
+  const key = process.env.VALENCY_AI_KEY;
+
+  let res;
+  try {
+    res = await fetch(`${base}${path}`, {
+      method: "POST",
+      headers: { "Content-Type": "application/json", ...(key ? { "X-Valency-Key": key } : {}) },
+      body: JSON.stringify(body),
+      signal: AbortSignal.timeout(TIMEOUT_MS),
+    });
+  } catch (err) {
+    if (err.name === "TimeoutError") throw new AiError("The AI tutor took too long to answer.", 504);
+    console.error(`Could not connect to Valency AI at ${base}`);
+    throw new AiError("The AI tutor is not available right now.", 503);
+  }
+
+  const data = await res.json().catch(() => null);
+
+  if (!res.ok || !data || typeof data.answer !== "string") {
+    // The reason is logged here and not forwarded: it can name settings or internal services.
+    console.error(`Valency AI answered HTTP ${res.status}: ${String(data && JSON.stringify(data.detail)).slice(0, 300)}`);
+    throw new AiError("The AI tutor could not answer. Please try again.", 502);
+  }
+
+  return data;
+}
+
+module.exports = { askValencyAi };

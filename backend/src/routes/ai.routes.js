@@ -2,6 +2,7 @@ const express = require('express');
 const rateLimit = require('express-rate-limit');
 
 const { explainLesson } = require('../controllers/ai.controller');
+const { tutorChat } = require('../controllers/tutor.controller');
 const requireAuth = require('../middleware/requireAuth');
 
 const router = express.Router();
@@ -17,6 +18,17 @@ const aiLimiter = rateLimit({
   message: { message: 'Too many AI requests. Please try again in a few minutes.' },
 });
 
+// Chatting takes more turns than one-off explanations, so it is counted separately.
+const chatLimiter = rateLimit({
+  windowMs: 15 * 60 * 1000,
+  limit: 30,
+  standardHeaders: true,
+  legacyHeaders: false,
+  keyGenerator: (req) => String(req.user._id),
+  message: { message: 'You have asked many questions. Please try again in a few minutes.' },
+});
+
 router.post('/explain', requireAuth, aiLimiter, explainLesson);
+router.post('/chat', requireAuth, chatLimiter, tutorChat);
 
 module.exports = router;
