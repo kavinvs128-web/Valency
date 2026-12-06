@@ -28,4 +28,15 @@ async function post(path, body, failed) {
 
 export const askTutor = (turn) => post("/chat", turn, "The AI tutor could not answer. Please try again.");
 
-export const makeQuiz = (lessonId, avoid) => post("/quiz", { lessonId, avoid }, "Could not make a quiz. Please try again.");
+export const makeQuiz = (lessonId, avoid, focus = false) =>
+  post("/quiz", { lessonId, avoid, focus }, "Could not make a quiz. Please try again.");
+
+// How the student has done in one lesson. Nothing here is essential, so callers may ignore a failure.
+export async function getFocus(lessonId) {
+  const token = localStorage.getItem("chemIQ_token");
+  const res = await fetch(`${API}/focus?lessonId=${encodeURIComponent(lessonId)}`, {
+    headers: token ? { Authorization: `Bearer ${token}` } : {},
+  });
+  if (!res.ok) throw new Error("Could not load your progress.");
+  return res.json();
+}

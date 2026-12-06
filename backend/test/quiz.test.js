@@ -33,7 +33,7 @@ test('asks for five questions and returns only known fields', async () => {
   const calls = fakeAi({ lesson: 'Mole Concept', questions: [{ ...GOOD, extra: 'x' }] });
   const out = await run({ lessonId: 'mole', avoid: ['Old?'], count: 100 });
   assert.match(calls[0].url, /\/quiz$/);
-  assert.deepEqual(calls[0].body, { lesson_id: 'mole', count: 5, avoid: ['Old?'] });
+  assert.deepEqual(calls[0].body, { lesson_id: 'mole', count: 5, avoid: ['Old?'], missed: [] });
   assert.deepEqual(out.body.questions, [GOOD]);
 });
 

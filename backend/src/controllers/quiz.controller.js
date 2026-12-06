@@ -1,6 +1,7 @@
 const { askValencyAi } = require("../services/valencyAi.service");
 const { AiError } = require("../services/gemini.service");
 const { TUTOR_LESSONS } = require("./tutor.controller");
+const focusData = require("../ai/attemptFocus");
 
 const COUNT = 5;
 const MAX_AVOID = 30;
@@ -20,7 +21,7 @@ const isQuiz = (data) => Array.isArray(data.questions) && data.questions.length 
 
 async function makeQuiz(req, res, next) {
   try {
-    const { lessonId, avoid = [] } = req.body || {};
+    const { lessonId, avoid = [], focus = false } = req.body || {};
 
     if (!TUTOR_LESSONS.includes(lessonId)) {
       return res.status(400).json({ message: "Unknown lesson." });
@@ -29,7 +30,20 @@ async function makeQuiz(req, res, next) {
       return res.status(400).json({ message: "Invalid list of earlier questions." });
     }
 
-    const data = await askValencyAi("/quiz", { lesson_id: lessonId, count: COUNT, avoid }, isQuiz);
+    if (typeof focus !== "boolean") {
+      return res.status(400).json({ message: "Invalid focus option." });
+    }
+
+    // The missed questions come from the student's own saved attempts, never from the request.
+    let missed = [];
+    if (focus) {
+      missed = focusData.missedQuestions(await focusData.recentAttempts(req.user._id), lessonId);
+      if (missed.length === 0) {
+        return res.status(400).json({ message: "You have no missed questions in this lesson yet." });
+      }
+    }
+
+    const data = await askValencyAi("/quiz", { lesson_id: lessonId, count: COUNT, avoid, missed }, isQuiz);
 
     return res.json({
       lesson: String(data.lesson || ""),

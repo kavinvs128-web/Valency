@@ -4,6 +4,7 @@ const rateLimit = require('express-rate-limit');
 const { explainLesson } = require('../controllers/ai.controller');
 const { tutorChat } = require('../controllers/tutor.controller');
 const { makeQuiz } = require('../controllers/quiz.controller');
+const { getFocus } = require('../controllers/focus.controller');
 const requireAuth = require('../middleware/requireAuth');
 
 const router = express.Router();
@@ -42,5 +43,6 @@ const quizLimiter = rateLimit({
 router.post('/explain', requireAuth, aiLimiter, explainLesson);
 router.post('/chat', requireAuth, chatLimiter, tutorChat);
 router.post('/quiz', requireAuth, quizLimiter, makeQuiz);
+router.get('/focus', requireAuth, getFocus);
 
 module.exports = router;

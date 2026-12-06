@@ -1,6 +1,6 @@
-import { useRef, useState } from "react";
-import { CheckCircle2, ListChecks, Loader2, XCircle } from "lucide-react";
-import { makeQuiz } from "../services/tutor";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { CheckCircle2, ListChecks, Loader2, Target, XCircle } from "lucide-react";
+import { getFocus, makeQuiz } from "../services/tutor";
 import { addAttempt } from "../services/attempts";
 import "../styles/AiExplain.css";
 import "../styles/QuizPanel.css";
@@ -16,15 +16,31 @@ export default function QuizPanel({ lessonId, lessonTitle }) {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
   const [saved, setSaved] = useState(""); // "", "saving", "saved" or "failed"
+  const [progress, setProgress] = useState(null); // the student's own results in this lesson, if they could be loaded
   const asked = useRef([]); // earlier questions, so the next quiz is different
 
-  async function newQuiz() {
+  // Personal tips are optional, so the quiz still works when they cannot be loaded.
+  const loadProgress = useCallback(
+    () => getFocus(lessonId).then(setProgress, () => setProgress(null)),
+    [lessonId]
+  );
+
+  useEffect(() => {
+    let current = true;
+    getFocus(lessonId).then(
+      (data) => current && setProgress(data),
+      () => current && setProgress(null)
+    );
+    return () => { current = false; };
+  }, [lessonId]);
+
+  async function newQuiz(focus = false) {
     if (loading) return;
     setLoading(true);
     setError("");
 
     try {
-      const quiz = await makeQuiz(lessonId, asked.current);
+      const quiz = await makeQuiz(lessonId, asked.current, focus);
       asked.current = [...asked.current, ...quiz.questions.map((q) => q.question.slice(0, 300))].slice(-MAX_AVOID);
       setQuestions(quiz.questions);
       setPicked({});
@@ -55,6 +71,7 @@ export default function QuizPanel({ lessonId, lessonTitle }) {
         })),
       });
       setSaved("saved");
+      loadProgress();
     } catch {
       setSaved("failed");
     }
@@ -75,11 +92,35 @@ export default function QuizPanel({ lessonId, lessonTitle }) {
         </div>
       </div>
 
-      <button className="ai-btn" type="button" onClick={newQuiz} disabled={loading}>
-        {loading
-          ? <><Loader2 size={16} className="ai-spin" /> Writing questions…</>
-          : <><ListChecks size={16} /> {questions.length ? "New quiz" : "Make a quiz"}</>}
-      </button>
+      {progress && progress.attempts > 0 && (
+        <p className="quiz-progress">
+          You have done {progress.attempts} {progress.attempts === 1 ? "quiz" : "quizzes"} in this lesson
+          {progress.averagePct !== null && <> (recent average {progress.averagePct}%)</>}.
+          {progress.missedCount > 0
+            ? ` ${progress.missedCount} ${progress.missedCount === 1 ? "question is" : "questions are"} still missed.`
+            : " Nothing is currently missed. Well done!"}
+        </p>
+      )}
+
+      {progress && progress.missed.length > 0 && (
+        <details className="quiz-missed">
+          <summary>Questions to review</summary>
+          <ul>{progress.missed.map((question) => <li key={question}>{question}</li>)}</ul>
+        </details>
+      )}
+
+      <div className="quiz-actions">
+        <button className="ai-btn" type="button" onClick={() => newQuiz(false)} disabled={loading}>
+          {loading
+            ? <><Loader2 size={16} className="ai-spin" /> Writing questions…</>
+            : <><ListChecks size={16} /> {questions.length ? "New quiz" : "Make a quiz"}</>}
+        </button>
+        {progress && progress.missedCount > 0 && (
+          <button className="ai-btn quiz-focus-btn" type="button" onClick={() => newQuiz(true)} disabled={loading}>
+            <Target size={16} /> Practise my weak spots
+          </button>
+        )}
+      </div>
 
       {error && <div className="ai-error" role="alert">{error}</div>}
 

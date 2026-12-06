@@ -34,9 +34,14 @@
   Body: { message, history?, lessonId?, research? }
   30 questions per 15 minutes per signed-in user.
 
+- GET /api/ai/focus?lessonId=mole
+  Header: Authorization: Bearer <token>
+  The student's own results in one lesson, from saved attempts: { attempts, averagePct, missedCount, missed }
+
 - POST /api/ai/quiz
   Header: Authorization: Bearer <token>
-  Body: { lessonId, avoid? }
+  Body: { lessonId, avoid?, focus? }
+  With `focus: true` the quiz practises questions the student last got wrong.
   Five multiple-choice questions from one lesson. 10 quizzes per 15 minutes per signed-in user.
 
 The backend forwards the question to the separate Valency AI service, which must be running.
