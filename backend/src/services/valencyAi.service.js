@@ -4,7 +4,10 @@ const { AiError } = require("./gemini.service");
 // Research mode reads outside sources first, so it can take a while.
 const TIMEOUT_MS = 60000;
 
-async function askValencyAi(path, body) {
+const isAnswer = (data) => typeof data.answer === "string";
+
+// `isValid` checks that the reply has the shape this route expects.
+async function askValencyAi(path, body, isValid = isAnswer) {
   const base = process.env.VALENCY_AI_URL || "http://127.0.0.1:8000";
   const key = process.env.VALENCY_AI_KEY;
 
@@ -24,7 +27,7 @@ async function askValencyAi(path, body) {
 
   const data = await res.json().catch(() => null);
 
-  if (!res.ok || !data || typeof data.answer !== "string") {
+  if (!res.ok || !data || !isValid(data)) {
     // The reason is logged here and not forwarded: it can name settings or internal services.
     console.error(`Valency AI answered HTTP ${res.status}: ${String(data && JSON.stringify(data.detail)).slice(0, 300)}`);
     throw new AiError("The AI tutor could not answer. Please try again.", 502);

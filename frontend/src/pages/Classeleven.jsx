@@ -4,6 +4,7 @@ import "../styles/Classeleven.css";
 import PageLoader from "../components/PageLoader";
 import AiExplain from "../components/AiExplain";
 import TutorChat from "../components/TutorChat";
+import QuizPanel from "../components/QuizPanel";
 import valencyLogo from "../assets/valency-logo.svg";
 const OxidationReduction = lazy(() => import("../pages/OxidationReduction.jsx"));
 const BeyondTheBond = lazy(() => import("../pages/BeyondTheBond.jsx"));
@@ -346,6 +347,10 @@ export default function ClassEleven({ onBack, darkMode = true }) {
 
           {AI_LESSON_IDS[activeSubtopic.id] && (
             <AiExplain key={activeSubtopic.id} lessonId={AI_LESSON_IDS[activeSubtopic.id]} />
+          )}
+
+          {tutorLesson && (
+            <QuizPanel key={`quiz-${activeSubtopic.id}`} lessonId={tutorLesson} lessonTitle={activeSubtopic.title} />
           )}
         </main>
       </div>

@@ -66,4 +66,4 @@ async function tutorChat(req, res, next) {
   }
 }
 
-module.exports = { tutorChat };
+module.exports = { tutorChat, TUTOR_LESSONS };

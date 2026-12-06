@@ -1,0 +1,5 @@
+.quiz-question { border: none; margin: 0 0 22px; padding: 0; min-width: 0; }
+.quiz-question legend { padding: 0; margin-bottom: 10px; font-size: 16px; font-weight: 700; line-height: 1.5; color: #f1f5f9; }
+.ce-root.light .quiz-question legend { color: #0f172a; }
+.ai-option.picked { border-color: #fb923c; background: rgba(251, 146, 60, 0.14); }
+.quiz-source { opacity: 0.75; }

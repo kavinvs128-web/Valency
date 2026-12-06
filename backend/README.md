@@ -34,6 +34,11 @@
   Body: { message, history?, lessonId?, research? }
   30 questions per 15 minutes per signed-in user.
 
+- POST /api/ai/quiz
+  Header: Authorization: Bearer <token>
+  Body: { lessonId, avoid? }
+  Five multiple-choice questions from one lesson. 10 quizzes per 15 minutes per signed-in user.
+
 The backend forwards the question to the separate Valency AI service, which must be running.
 `VALENCY_AI_URL` defaults to http://127.0.0.1:8000. Before putting the AI service on a server, set the same
 long random string as `VALENCY_AI_KEY` here and `AI_SERVICE_KEY` there.
