@@ -1,7 +1,7 @@
 const { askValencyAi } = require("../services/valencyAi.service");
-const { AiError } = require("../services/gemini.service");
+const { AiError } = require("../services/valencyAi.service");
 
-// Lessons the Valency AI service knows. It has more than the "Explain it simply" notes in ai/lessonContext.js.
+// Lessons the Valency AI service knows.
 const TUTOR_LESSONS = ["redox", "mole", "empirical", "quantum", "periodic"];
 const MAX_MESSAGE = 500;
 const MAX_HISTORY = 20;

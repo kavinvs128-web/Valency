@@ -1,5 +1,12 @@
 // Calls the Valency AI service (a separate Python app). Only this server talks to it; the browser never does.
-const { AiError } = require("./gemini.service");
+// An error whose message is safe to show the student, with the HTTP status to send.
+class AiError extends Error {
+  constructor(message, status = 502) {
+    super(message);
+    this.name = "AiError";
+    this.status = status;
+  }
+}
 
 // Research mode reads outside sources first, so it can take a while.
 const TIMEOUT_MS = 60000;
@@ -42,4 +49,4 @@ async function askValencyAi(path, body, isValid = isAnswer) {
   return data;
 }
 
-module.exports = { askValencyAi };
+module.exports = { askValencyAi, AiError };

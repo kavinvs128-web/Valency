@@ -2,7 +2,7 @@ import { useCallback, useEffect, useRef, useState } from "react";
 import { CheckCircle2, ListChecks, Loader2, Target, XCircle } from "lucide-react";
 import { getFocus, makeQuiz } from "../services/tutor";
 import { addAttempt } from "../services/attempts";
-import "../styles/AiExplain.css";
+import "../styles/AiPanel.css";
 import "../styles/QuizPanel.css";
 
 const LETTERS = ["A", "B", "C", "D"];

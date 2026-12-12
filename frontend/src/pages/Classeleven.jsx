@@ -2,7 +2,6 @@ import { useState, useEffect, Suspense, lazy } from "react";
 import { ChevronDown, ChevronLeft, BookOpen, FileText, ListTree } from "lucide-react";
 import "../styles/Classeleven.css";
 import PageLoader from "../components/PageLoader";
-import AiExplain from "../components/AiExplain";
 import TutorChat from "../components/TutorChat";
 import QuizPanel from "../components/QuizPanel";
 import valencyLogo from "../assets/valency-logo.svg";
@@ -17,8 +16,6 @@ const BeyondTheQuantum = lazy(() => import("../pages/BeyondTheQuantum.jsx"));
 const PeriodicClassification = lazy(() => import("../pages/PeriodicClassification.jsx"));
 const BeyondThePeriodicTable = lazy(() => import("../pages/BeyondThePeriodicTable.jsx"));
 const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1"];
-// Subtopics that have vetted notes on the backend (backend/src/ai/lessonContext.js), so the AI can explain them.
-const AI_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "3.1": "periodic" };
 // Lessons the chat tutor (the separate Valency AI service) has studied.
 const TUTOR_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic" };
 const learningPath = [
@@ -344,10 +341,6 @@ export default function ClassEleven({ onBack, darkMode = true }) {
               </div>
             )}
           </div>
-
-          {AI_LESSON_IDS[activeSubtopic.id] && (
-            <AiExplain key={activeSubtopic.id} lessonId={AI_LESSON_IDS[activeSubtopic.id]} />
-          )}
 
           {tutorLesson && (
             <QuizPanel key={`quiz-${activeSubtopic.id}`} lessonId={tutorLesson} lessonTitle={activeSubtopic.title} />

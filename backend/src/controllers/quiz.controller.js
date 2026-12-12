@@ -1,5 +1,5 @@
 const { askValencyAi } = require("../services/valencyAi.service");
-const { AiError } = require("../services/gemini.service");
+const { AiError } = require("../services/valencyAi.service");
 const { TUTOR_LESSONS } = require("./tutor.controller");
 const focusData = require("../ai/attemptFocus");
 
