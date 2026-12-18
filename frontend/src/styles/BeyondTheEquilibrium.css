@@ -1,0 +1,238 @@
+/* ===== BeyondTheEquilibrium.css ===== */
+/* Career roadmap page for the Physical and Chemical Equilibrium lesson.
+   Same layout and colours as the other Beyond pages.
+   Verification badge colours (teal/green/amber) unchanged. */
+
+.beq-root {
+  min-height: 100vh;
+  background: #140d0a;
+  color: #fdeee7;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 19px;
+}
+
+.beq-root.light {
+  background:
+    radial-gradient(circle at top right, #fed7aa60, transparent 45%),
+    radial-gradient(circle at bottom left, #fecaca55, transparent 40%),
+    #fdf8f5;
+  color: #1e293b;
+}
+
+/* ── Topbar ── */
+.beq-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 40px;
+  border-bottom: 1px solid #3a2620;
+}
+.beq-root.light .beq-topbar { border-bottom-color: #e2e8f0; }
+
+.beq-top-left { display: flex; align-items: center; gap: 20px; }
+.beq-logo-area { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.beq-logo-img { width: 150px; height: auto; display: block; filter: drop-shadow(0 0 18px rgba(251, 146, 60, 0.4)); }
+.beq-root.light .beq-logo-img { filter: drop-shadow(0 0 14px rgba(251, 146, 60, 0.4)); }
+.beq-logo-sub { font-size: 15px; color: #fb923c; letter-spacing: 1px; }
+.beq-divider { width: 2px; height: 45px; background: #3a2620; }
+.beq-root.light .beq-divider { background: #e2e8f0; }
+.beq-page-title { display: flex; align-items: center; gap: 8px; background: #1e1411; border: 1px solid #3a2620; border-radius: 20px; padding: 6px 16px; font-weight: 600; font-size: 19px; }
+.beq-root.light .beq-page-title { background: #ffffff; border-color: #e2e8f0; color: #1e293b; }
+.beq-back-btn { display: inline-flex; align-items: center; gap: 10px; background: #1e293b; border: 3px solid #334155; border-radius: 28px; color: #94a3b8; padding: 14px 28px; font-size: 22px; font-family: inherit; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.beq-back-btn:hover { background: #334155; color: #e2e8f0; }
+.beq-root.light .beq-back-btn { background: #ffffff; border-color: #e2e8f0; color: #475569; }
+.beq-root.light .beq-back-btn:hover { background: #fff7ed; color: #1e293b; }
+
+/* ── Hero ── */
+.beq-hero {
+  background: linear-gradient(135deg, #22100a 0%, #3a1a0e 100%);
+  border-bottom: 1px solid #3a2620;
+  padding: 64px 40px 52px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.beq-root.light .beq-hero { background: linear-gradient(135deg, #ffedd5 0%, #ffedd5 100%); border-bottom-color: #e2e8f0; }
+
+.beq-hero-chip { display: inline-flex; align-items: center; gap: 10px; background: #2a1a13; border: 1px solid #6b3a22; border-radius: 30px; padding: 12px 28px; font-size: 18px; color: #fb923c; margin-bottom: 26px; letter-spacing: .04em; }
+.beq-root.light .beq-hero-chip { background: #ffffff; border-color: #fed7aa; color: #c2410c; }
+.beq-hero-title { font-size: 56px; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 18px; }
+.beq-root.light .beq-hero-title { color: #1e293b; }
+.beq-hero-title span { color: #fb923c; }
+.beq-hero-sub { font-size: 24px; color: #b39c92; max-width: 900px; margin: 0 auto 36px; line-height: 1.6; }
+.beq-root.light .beq-hero-sub { color: #475569; }
+.beq-hero-stats { display: flex; justify-content: center; gap: 58px; flex-wrap: wrap; }
+.beq-stat { padding: 4px 6px; border-radius: 12px; }
+.beq-stat-num { font-size: 42px; font-weight: 800; color: #fb923c; }
+.beq-stat.search .beq-stat-num { color: #2dd4bf; }
+.beq-stat.scale .beq-stat-num { color: #4ade80; }
+.beq-stat.estimate .beq-stat-num { color: #fbbf24; }
+.beq-stat-label { font-size: 18px; color: #b39c92; margin-top: 6px; }
+.beq-root.light .beq-stat-label { color: #64748b; }
+
+/* ── Tabs ── */
+.beq-nav-tabs { display: flex; gap: 8px; padding: 20px 32px 0; background: #170f0c; border-bottom: 1px solid #3a2620; overflow-x: auto; }
+.beq-root.light .beq-nav-tabs { background: #ffffff; border-bottom-color: #e2e8f0; }
+.beq-tab { display: inline-flex; align-items: center; padding: 18px 28px; border-radius: 12px 12px 0 0; font-size: 19px; font-weight: 600; color: #b39c92; cursor: pointer; white-space: nowrap; border: none; background: none; transition: all .2s; border-bottom: 4px solid transparent; font-family: inherit; }
+.beq-tab.active { color: #fb923c; background: #1e1411; border-bottom: 4px solid #fb923c; }
+.beq-root.light .beq-tab.active { background: #fff7ed; }
+.beq-tab:hover:not(.active) { color: #f0dcd3; background: #1e1411; }
+.beq-root.light .beq-tab:hover:not(.active) { color: #475569; background: #f8fafc; }
+.beq-tab-icon { margin-right: 10px; }
+
+/* ── Section ── */
+.beq-section { padding: 40px; max-width: 1500px; margin: 0 auto; }
+.beq-sec-title { font-size: 32px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.beq-root.light .beq-sec-title { color: #1e293b; }
+.beq-sec-desc { font-size: 20px; color: #b39c92; margin-bottom: 32px; line-height: 1.5; }
+.beq-root.light .beq-sec-desc { color: #64748b; }
+.beq-accent { color: #fb923c; }
+
+/* ── Table ── */
+.beq-table-wrap { background: #1e1411; border: 1px solid #3a2620; border-radius: 22px; overflow: hidden; }
+.beq-root.light .beq-table-wrap { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06); }
+.beq-table-row { display: grid; align-items: center; padding: 26px 30px; border-bottom: 1px solid #3a2620; transition: background .15s; cursor: pointer; }
+.beq-root.light .beq-table-row { border-bottom-color: #f1f5f9; }
+.beq-table-row:last-child { border-bottom: none; }
+.beq-table-row:hover { background: #281a15; }
+.beq-root.light .beq-table-row:hover { background: #f8fafc; }
+.beq-table-header { background: #180f0c; padding: 20px 30px; display: grid; font-size: 17px; color: #b39c92; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.beq-root.light .beq-table-header { background: #f8fafc; color: #64748b; }
+.beq-col-4 { grid-template-columns: 2fr 1.2fr 1fr 1.1fr; gap: 16px; }
+.beq-col-5 { grid-template-columns: 2.2fr 1.6fr 1.2fr 1fr 1fr; gap: 16px; }
+.beq-row-main { font-size: 23px; font-weight: 600; color: #f0dcd3; display: flex; align-items: center; gap: 10px; }
+.beq-root.light .beq-row-main { color: #1e293b; }
+.beq-row-sub { font-size: 18px; color: #b39c92; margin-top: 6px; line-height: 1.4; }
+.beq-root.light .beq-row-sub { color: #64748b; }
+
+/* ── Badges ── */
+.beq-badge { display: inline-block; font-size: 16px; padding: 7px 17px; border-radius: 10px; font-weight: 600; margin: 4px 5px 0 0; background: #2a1c17; color: #c9ada0; }
+.beq-root.light .beq-badge { background: #f1f5f9; color: #475569; }
+
+/* ── Verification badges ── */
+.beq-verified { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 7px; margin-top: 8px; letter-spacing: .02em; }
+.beq-verified--search { background: rgba(45, 212, 191, 0.14); color: #2dd4bf; }
+.beq-verified--scale { background: rgba(74, 222, 128, 0.14); color: #4ade80; }
+.beq-verified--estimate { background: rgba(251, 191, 36, 0.14); color: #fbbf24; }
+.beq-verified-note { font-size: 17px; color: #b39c92; line-height: 1.6; margin-top: 14px; padding: 14px 18px; background: #180f0c; border-left: 3px solid #334155; border-radius: 0 8px 8px 0; }
+.beq-root.light .beq-verified-note { background: #f8fafc; color: #475569; }
+.beq-verified-note strong { color: #f0dcd3; }
+.beq-root.light .beq-verified-note strong { color: #334155; }
+
+/* ── Salary bars ── */
+.beq-salary-text { font-size: 22px; font-weight: 700; color: #2dd4bf; }
+.beq-salary-bar { height: 12px; border-radius: 6px; background: #2a1c17; margin-top: 10px; overflow: hidden; }
+.beq-root.light .beq-salary-bar { background: #e2e8f0; }
+.beq-salary-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #c2410c, #fb923c); }
+
+/* ── Expand panel ── */
+.beq-expand { background: #180f0c; border-top: 1px solid #3a2620; padding: 30px 32px; }
+.beq-root.light .beq-expand { background: #f8fafc; border-top-color: #e2e8f0; }
+.beq-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 18px; }
+@media (max-width: 800px) { .beq-detail-grid { grid-template-columns: 1fr; } }
+.beq-detail-item { background: #1e1411; border: 1px solid #3a2620; border-radius: 14px; padding: 20px 24px; }
+.beq-root.light .beq-detail-item { background: #ffffff; border-color: #e2e8f0; }
+.beq-detail-label { font-size: 17px; color: #b39c92; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
+.beq-detail-val { font-size: 20px; color: #f0dcd3; line-height: 1.5; }
+.beq-root.light .beq-detail-val { color: #1e293b; }
+.beq-arrow { transition: transform .2s; flex-shrink: 0; color: #b39c92; }
+.beq-arrow.open { transform: rotate(180deg); }
+
+/* ── Path layout (PG / Jobs Abroad) ── */
+.beq-path-wrap { display: flex; flex-direction: column; gap: 0; }
+.beq-path-step { display: flex; gap: 22px; align-items: flex-start; }
+.beq-path-line-col { display: flex; flex-direction: column; align-items: center; width: 58px; flex-shrink: 0; }
+.beq-path-circle { width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 23px; font-weight: 700; flex-shrink: 0; border: 4px solid rgba(251, 146, 60, 0.5); background: #2e1a10; color: #fb923c; }
+.beq-path-connector { width: 4px; flex: 1; min-height: 36px; margin: 8px 0; background: linear-gradient(#c2410c, #fb923c); }
+.beq-path-body { flex: 1; padding-bottom: 40px; }
+.beq-path-title { font-size: 26px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+.beq-root.light .beq-path-title { color: #1e293b; }
+.beq-path-entries { display: flex; flex-direction: column; gap: 14px; }
+.beq-path-entry { background: #1e1411; border: 1px solid #3a2620; border-radius: 16px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: flex-start; gap: 22px; cursor: pointer; transition: background .15s; }
+.beq-root.light .beq-path-entry { background: #ffffff; border-color: #e2e8f0; }
+.beq-path-entry:hover { background: #281a15; }
+.beq-root.light .beq-path-entry:hover { background: #f8fafc; }
+.beq-pe-left { flex: 1; }
+.beq-pe-title { font-size: 23px; font-weight: 600; color: #f0dcd3; display: flex; align-items: center; gap: 10px; }
+.beq-root.light .beq-pe-title { color: #1e293b; }
+.beq-pe-desc { font-size: 18px; color: #b39c92; margin-top: 8px; line-height: 1.6; }
+.beq-root.light .beq-pe-desc { color: #64748b; }
+.beq-pe-badges { margin-top: 12px; }
+.beq-pe-right { text-align: right; flex: 0 1 360px; max-width: 360px; min-width: 0; }
+.beq-pe-salary { font-size: 23px; font-weight: 700; color: #2dd4bf; }
+.beq-pe-tag { font-size: 17px; color: #b39c92; margin-top: 6px; }
+.beq-root.light .beq-pe-tag { color: #64748b; }
+
+/* ── Industry list ── */
+.beq-ind-list { display: flex; flex-direction: column; gap: 18px; }
+.beq-ind-row { background: #1e1411; border: 1px solid #3a2620; border-radius: 18px; padding: 28px 32px; display: flex; align-items: flex-start; gap: 22px; }
+.beq-root.light .beq-ind-row { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.beq-ind-row--compact { padding: 20px 22px; }
+.beq-ind-num { width: 48px; height: 48px; border-radius: 11px; background: #2e1a10; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; color: #fb923c; flex-shrink: 0; }
+.beq-ind-title { font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.beq-root.light .beq-ind-title { color: #1e293b; }
+.beq-ind-desc { font-size: 18px; color: #b39c92; line-height: 1.6; margin-bottom: 14px; }
+.beq-root.light .beq-ind-desc { color: #475569; }
+.beq-ind-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.beq-free-provider { color: #fb923c; font-weight: 500; font-size: 17px; }
+
+/* ── Skills ── */
+.beq-why-banner { background: linear-gradient(135deg, #26140c, #2a120c); border: 1px solid #6b3a22; border-radius: 20px; padding: 34px; margin-bottom: 30px; display: flex; gap: 22px; align-items: flex-start; }
+.beq-root.light .beq-why-banner { background: linear-gradient(135deg, #ffedd5, #ffedd5); border-color: #fed7aa; }
+.beq-why-icon { font-size: 52px; flex-shrink: 0; }
+.beq-why-title { font-size: 25px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.beq-root.light .beq-why-title { color: #1e293b; }
+.beq-why-text { font-size: 19px; color: #b39c92; line-height: 1.7; }
+.beq-root.light .beq-why-text { color: #475569; }
+.beq-skill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 900px) { .beq-skill-grid { grid-template-columns: 1fr; } }
+.beq-skill-card { background: #1e1411; border: 1px solid #3a2620; border-radius: 20px; padding: 28px; }
+.beq-root.light .beq-skill-card { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.beq-skill-top { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+.beq-skill-icon { width: 60px; height: 60px; border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid; }
+.beq-skill-name { font-size: 23px; font-weight: 700; color: #fff; }
+.beq-root.light .beq-skill-name { color: #1e293b; }
+.beq-skill-why { font-size: 17px; color: #b39c92; margin-top: 6px; }
+.beq-root.light .beq-skill-why { color: #64748b; }
+.beq-skill-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.beq-prog-row { display: flex; align-items: center; gap: 18px; }
+.beq-prog-label { font-size: 17px; color: #f0dcd3; flex: 1; }
+.beq-root.light .beq-prog-label { color: #475569; }
+.beq-prog-bar { flex: 1; height: 12px; background: #2a1c17; border-radius: 6px; overflow: hidden; }
+.beq-root.light .beq-prog-bar { background: #e2e8f0; }
+.beq-prog-fill { height: 100%; border-radius: 6px; }
+.beq-prog-val { font-size: 17px; color: #2dd4bf; min-width: 60px; text-align: right; font-weight: 600; }
+.beq-free-box { margin-top: 28px; background: #1e1411; border: 1px solid #3a2620; border-radius: 20px; padding: 28px 32px; }
+.beq-root.light .beq-free-box { background: #ffffff; border-color: #e2e8f0; }
+.beq-free-title { font-size: 25px; font-weight: 700; color: #fff; margin-bottom: 20px; }
+.beq-root.light .beq-free-title { color: #1e293b; }
+
+/* ── Exams ── */
+.beq-exam-list { display: flex; flex-direction: column; gap: 18px; }
+.beq-exam-row { background: #1e1411; border: 1px solid #3a2620; border-radius: 18px; padding: 26px 30px; display: flex; align-items: flex-start; gap: 22px; }
+.beq-root.light .beq-exam-row { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.beq-exam-badge-box { min-width: 160px; }
+.beq-exam-name-badge { font-size: 17px; font-weight: 700; padding: 8px 18px; border-radius: 11px; display: inline-block; border: 1px solid; }
+.beq-exam-title { font-size: 24px; font-weight: 600; color: #f0dcd3; margin-bottom: 8px; }
+.beq-root.light .beq-exam-title { color: #1e293b; }
+.beq-exam-desc { font-size: 18px; color: #b39c92; line-height: 1.6; }
+.beq-root.light .beq-exam-desc { color: #475569; }
+.beq-exam-meta { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .beq-col-4, .beq-col-5 { grid-template-columns: 1fr; gap: 10px; }
+  .beq-table-header { display: none; }
+}
+@media (max-width: 700px) {
+  .beq-topbar { padding: 16px 20px; flex-wrap: wrap; gap: 14px; }
+  .beq-hero { padding: 36px 20px 30px; }
+  .beq-hero-title { font-size: 34px; }
+  .beq-hero-sub { font-size: 18px; }
+  .beq-hero-stats { gap: 26px; }
+  .beq-section { padding: 22px; }
+  .beq-path-entry { flex-direction: column; }
+  .beq-pe-right { text-align: left; flex: 0 1 auto; max-width: 100%; }
+  .beq-exam-row { flex-direction: column; gap: 12px; padding: 22px; }
+  .beq-exam-badge-box { min-width: 0; }
+}

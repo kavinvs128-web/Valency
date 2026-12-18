@@ -22,8 +22,10 @@ const BeyondTheAlkali = lazy(() => import("../pages/BeyondTheAlkali.jsx"));
 const GaseousLesson = lazy(() => import("../pages/GaseousLesson.jsx"));
 const BeyondTheGaseous = lazy(() => import("../pages/BeyondTheGaseous.jsx"));
 const BeyondTheThermo = lazy(() => import("../pages/BeyondTheThermo.jsx"));
+const BeyondTheEquilibrium = lazy(() => import("../pages/BeyondTheEquilibrium.jsx"));
 const ThermodynamicsLesson = lazy(() => import("../pages/ThermodynamicsLesson.jsx"));
-const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1", "4.1", "5.1", "6.1", "7.1"];
+const EquilibriumLesson = lazy(() => import("../pages/EquilibriumLesson.jsx"));
+const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1", "4.1", "5.1", "6.1", "7.1", "8.1"];
 // Lessons the chat tutor (the separate Valency AI service) has studied.
 const TUTOR_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic" };
 const learningPath = [
@@ -102,6 +104,16 @@ const learningPath = [
       {
         id: "7.1",
         title: "Thermodynamics",
+      },
+    ],
+    },
+    {
+    id: 8,
+    title: "Physical and Chemical Equilibrium",
+    subtopics: [
+      {
+        id: "8.1",
+        title: "Physical and Chemical Equilibrium",
       },
     ],
     },
@@ -278,6 +290,26 @@ export default function ClassEleven({ onBack, darkMode = true }) {
           onBack={() => window.history.back()}
           onViewBeyond={openBeyond}
         />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "8.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <EquilibriumLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "8.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheEquilibrium darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
     );
   }
