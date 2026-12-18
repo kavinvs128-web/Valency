@@ -15,7 +15,15 @@ const QuantumMechanics = lazy(() => import("../pages/QuantumMechanics.jsx"));
 const BeyondTheQuantum = lazy(() => import("../pages/BeyondTheQuantum.jsx"));
 const PeriodicClassification = lazy(() => import("../pages/PeriodicClassification.jsx"));
 const BeyondThePeriodicTable = lazy(() => import("../pages/BeyondThePeriodicTable.jsx"));
-const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1"];
+const HydrogenLesson = lazy(() => import("../pages/HydrogenLesson.jsx"));
+const BeyondTheHydrogen = lazy(() => import("../pages/BeyondTheHydrogen.jsx"));
+const AlkaliLesson = lazy(() => import("../pages/AlkaliLesson.jsx"));
+const BeyondTheAlkali = lazy(() => import("../pages/BeyondTheAlkali.jsx"));
+const GaseousLesson = lazy(() => import("../pages/GaseousLesson.jsx"));
+const BeyondTheGaseous = lazy(() => import("../pages/BeyondTheGaseous.jsx"));
+const BeyondTheThermo = lazy(() => import("../pages/BeyondTheThermo.jsx"));
+const ThermodynamicsLesson = lazy(() => import("../pages/ThermodynamicsLesson.jsx"));
+const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1", "4.1", "5.1", "6.1", "7.1"];
 // Lessons the chat tutor (the separate Valency AI service) has studied.
 const TUTOR_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic" };
 const learningPath = [
@@ -57,9 +65,45 @@ const learningPath = [
       },
     ],
   },
+  {
+    id: 4,
+    title: "Hydrogen",
+    subtopics: [
+      {
+        id: "4.1",
+        title: "Hydrogen",
+      },
+    ],
+  },
+  {
+    id: 5,
+    title: "Alkali and Alkaline Earth Metals",
+    subtopics: [
+      {
+        id: "5.1",
+        title: "Alkali and Alkaline Earth Metals",
+      },
+    ],
+  },
     {
     id: 6,
     title: "Gaseous State",
+    subtopics: [
+      {
+        id: "6.1",
+        title: "Gaseous State",
+      },
+    ],
+    },
+    {
+    id: 7,
+    title: "Thermodynamics",
+    subtopics: [
+      {
+        id: "7.1",
+        title: "Thermodynamics",
+      },
+    ],
     },
     {
      id: 12,
@@ -184,6 +228,55 @@ export default function ClassEleven({ onBack, darkMode = true }) {
         <PeriodicClassification
           darkMode={darkMode}
           onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "4.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <HydrogenLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "5.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <AlkaliLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "6.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <GaseousLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "7.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <ThermodynamicsLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
         />
       </Suspense>
     );
@@ -217,6 +310,38 @@ export default function ClassEleven({ onBack, darkMode = true }) {
     return withTutor(
       <Suspense fallback={<PageLoader />}>
         <BeyondThePeriodicTable darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "4.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheHydrogen darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "5.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheAlkali darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "7.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheThermo darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "6.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheGaseous darkMode={darkMode} onBack={() => window.history.back()} />
       </Suspense>
     );
   }

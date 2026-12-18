@@ -1,0 +1,238 @@
+/* ===== BeyondTheAlkali.css ===== */
+/* Career roadmap page for the Alkali and Alkaline Earth Metals lesson.
+   Same layout as the other Beyond pages, with a rose accent for the s-block.
+   Verification badge colours (teal/green/amber) unchanged. */
+
+.bal-root {
+  min-height: 100vh;
+  background: #0b0e1f;
+  color: #e2e6ff;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 19px;
+}
+
+.bal-root.light {
+  background:
+    radial-gradient(circle at top right, #fecdd360, transparent 45%),
+    radial-gradient(circle at bottom left, #fbcfe855, transparent 40%),
+    #f4f7fd;
+  color: #1e293b;
+}
+
+/* ── Topbar ── */
+.bal-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 40px;
+  border-bottom: 1px solid #1f2448;
+}
+.bal-root.light .bal-topbar { border-bottom-color: #e2e8f0; }
+
+.bal-top-left { display: flex; align-items: center; gap: 20px; }
+.bal-logo-area { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.bal-logo-img { width: 150px; height: auto; display: block; filter: drop-shadow(0 0 18px rgba(251, 113, 133, 0.4)); }
+.bal-root.light .bal-logo-img { filter: drop-shadow(0 0 14px rgba(251, 113, 133, 0.4)); }
+.bal-logo-sub { font-size: 15px; color: #fb7185; letter-spacing: 1px; }
+.bal-divider { width: 2px; height: 45px; background: #1f2448; }
+.bal-root.light .bal-divider { background: #e2e8f0; }
+.bal-page-title { display: flex; align-items: center; gap: 8px; background: #12152e; border: 1px solid #1f2448; border-radius: 20px; padding: 6px 16px; font-weight: 600; font-size: 19px; }
+.bal-root.light .bal-page-title { background: #ffffff; border-color: #e2e8f0; color: #1e293b; }
+.bal-back-btn { display: inline-flex; align-items: center; gap: 10px; background: #1e293b; border: 3px solid #334155; border-radius: 28px; color: #94a3b8; padding: 14px 28px; font-size: 22px; font-family: inherit; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.bal-back-btn:hover { background: #334155; color: #e2e8f0; }
+.bal-root.light .bal-back-btn { background: #ffffff; border-color: #e2e8f0; color: #475569; }
+.bal-root.light .bal-back-btn:hover { background: #eef2ff; color: #1e293b; }
+
+/* ── Hero ── */
+.bal-hero {
+  background: linear-gradient(135deg, #220b1c 0%, #34102a 100%);
+  border-bottom: 1px solid #1f2448;
+  padding: 64px 40px 52px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.bal-root.light .bal-hero { background: linear-gradient(135deg, #ffe4e6 0%, #fce7f3 100%); border-bottom-color: #e2e8f0; }
+
+.bal-hero-chip { display: inline-flex; align-items: center; gap: 10px; background: #1a1d40; border: 1px solid #2e3270; border-radius: 30px; padding: 12px 28px; font-size: 18px; color: #fb7185; margin-bottom: 26px; letter-spacing: .04em; }
+.bal-root.light .bal-hero-chip { background: #ffffff; border-color: #fecdd3; color: #be123c; }
+.bal-hero-title { font-size: 56px; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 18px; }
+.bal-root.light .bal-hero-title { color: #1e293b; }
+.bal-hero-title span { color: #fb7185; }
+.bal-hero-sub { font-size: 24px; color: #7b82b4; max-width: 900px; margin: 0 auto 36px; line-height: 1.6; }
+.bal-root.light .bal-hero-sub { color: #475569; }
+.bal-hero-stats { display: flex; justify-content: center; gap: 58px; flex-wrap: wrap; }
+.bal-stat { padding: 4px 6px; border-radius: 12px; }
+.bal-stat-num { font-size: 42px; font-weight: 800; color: #fb7185; }
+.bal-stat.search .bal-stat-num { color: #2dd4bf; }
+.bal-stat.scale .bal-stat-num { color: #4ade80; }
+.bal-stat.estimate .bal-stat-num { color: #fbbf24; }
+.bal-stat-label { font-size: 18px; color: #7b82b4; margin-top: 6px; }
+.bal-root.light .bal-stat-label { color: #64748b; }
+
+/* ── Tabs ── */
+.bal-nav-tabs { display: flex; gap: 8px; padding: 20px 32px 0; background: #0e1127; border-bottom: 1px solid #1f2448; overflow-x: auto; }
+.bal-root.light .bal-nav-tabs { background: #ffffff; border-bottom-color: #e2e8f0; }
+.bal-tab { display: inline-flex; align-items: center; padding: 18px 28px; border-radius: 12px 12px 0 0; font-size: 19px; font-weight: 600; color: #7b82b4; cursor: pointer; white-space: nowrap; border: none; background: none; transition: all .2s; border-bottom: 4px solid transparent; font-family: inherit; }
+.bal-tab.active { color: #fb7185; background: #12152e; border-bottom: 4px solid #fb7185; }
+.bal-root.light .bal-tab.active { background: #fff1f2; }
+.bal-tab:hover:not(.active) { color: #c5c9ef; background: #12152e; }
+.bal-root.light .bal-tab:hover:not(.active) { color: #475569; background: #f8fafc; }
+.bal-tab-icon { margin-right: 10px; }
+
+/* ── Section ── */
+.bal-section { padding: 40px; max-width: 1500px; margin: 0 auto; }
+.bal-sec-title { font-size: 32px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.bal-root.light .bal-sec-title { color: #1e293b; }
+.bal-sec-desc { font-size: 20px; color: #7b82b4; margin-bottom: 32px; line-height: 1.5; }
+.bal-root.light .bal-sec-desc { color: #64748b; }
+.bal-accent { color: #fb7185; }
+
+/* ── Table ── */
+.bal-table-wrap { background: #12152e; border: 1px solid #1f2448; border-radius: 22px; overflow: hidden; }
+.bal-root.light .bal-table-wrap { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06); }
+.bal-table-row { display: grid; align-items: center; padding: 26px 30px; border-bottom: 1px solid #1f2448; transition: background .15s; cursor: pointer; }
+.bal-root.light .bal-table-row { border-bottom-color: #f1f5f9; }
+.bal-table-row:last-child { border-bottom: none; }
+.bal-table-row:hover { background: #181c38; }
+.bal-root.light .bal-table-row:hover { background: #f8fafc; }
+.bal-table-header { background: #0d1028; padding: 20px 30px; display: grid; font-size: 17px; color: #7b82b4; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.bal-root.light .bal-table-header { background: #f8fafc; color: #64748b; }
+.bal-col-4 { grid-template-columns: 2fr 1.2fr 1fr 1.1fr; gap: 16px; }
+.bal-col-5 { grid-template-columns: 2.2fr 1.6fr 1.2fr 1fr 1fr; gap: 16px; }
+.bal-row-main { font-size: 23px; font-weight: 600; color: #c5c9ef; display: flex; align-items: center; gap: 10px; }
+.bal-root.light .bal-row-main { color: #1e293b; }
+.bal-row-sub { font-size: 18px; color: #7b82b4; margin-top: 6px; line-height: 1.4; }
+.bal-root.light .bal-row-sub { color: #64748b; }
+
+/* ── Badges ── */
+.bal-badge { display: inline-block; font-size: 16px; padding: 7px 17px; border-radius: 10px; font-weight: 600; margin: 4px 5px 0 0; background: #1a1d30; color: #8b91cc; }
+.bal-root.light .bal-badge { background: #f1f5f9; color: #475569; }
+
+/* ── Verification badges ── */
+.bal-verified { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 7px; margin-top: 8px; letter-spacing: .02em; }
+.bal-verified--search { background: rgba(45, 212, 191, 0.14); color: #2dd4bf; }
+.bal-verified--scale { background: rgba(74, 222, 128, 0.14); color: #4ade80; }
+.bal-verified--estimate { background: rgba(251, 191, 36, 0.14); color: #fbbf24; }
+.bal-verified-note { font-size: 17px; color: #7b82b4; line-height: 1.6; margin-top: 14px; padding: 14px 18px; background: #0d1028; border-left: 3px solid #334155; border-radius: 0 8px 8px 0; }
+.bal-root.light .bal-verified-note { background: #f8fafc; color: #475569; }
+.bal-verified-note strong { color: #c5c9ef; }
+.bal-root.light .bal-verified-note strong { color: #334155; }
+
+/* ── Salary bars ── */
+.bal-salary-text { font-size: 22px; font-weight: 700; color: #2dd4bf; }
+.bal-salary-bar { height: 12px; border-radius: 6px; background: #1a1d30; margin-top: 10px; overflow: hidden; }
+.bal-root.light .bal-salary-bar { background: #e2e8f0; }
+.bal-salary-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #be123c, #fb7185); }
+
+/* ── Expand panel ── */
+.bal-expand { background: #0d1028; border-top: 1px solid #1f2448; padding: 30px 32px; }
+.bal-root.light .bal-expand { background: #f8fafc; border-top-color: #e2e8f0; }
+.bal-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 18px; }
+@media (max-width: 800px) { .bal-detail-grid { grid-template-columns: 1fr; } }
+.bal-detail-item { background: #12152e; border: 1px solid #1f2448; border-radius: 14px; padding: 20px 24px; }
+.bal-root.light .bal-detail-item { background: #ffffff; border-color: #e2e8f0; }
+.bal-detail-label { font-size: 17px; color: #7b82b4; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
+.bal-detail-val { font-size: 20px; color: #c5c9ef; line-height: 1.5; }
+.bal-root.light .bal-detail-val { color: #1e293b; }
+.bal-arrow { transition: transform .2s; flex-shrink: 0; color: #7b82b4; }
+.bal-arrow.open { transform: rotate(180deg); }
+
+/* ── Path layout (PG / Jobs Abroad) ── */
+.bal-path-wrap { display: flex; flex-direction: column; gap: 0; }
+.bal-path-step { display: flex; gap: 22px; align-items: flex-start; }
+.bal-path-line-col { display: flex; flex-direction: column; align-items: center; width: 58px; flex-shrink: 0; }
+.bal-path-circle { width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 23px; font-weight: 700; flex-shrink: 0; border: 4px solid rgba(251, 113, 133, 0.5); background: #33101c; color: #fb7185; }
+.bal-path-connector { width: 4px; flex: 1; min-height: 36px; margin: 8px 0; background: linear-gradient(#be123c, #fb7185); }
+.bal-path-body { flex: 1; padding-bottom: 40px; }
+.bal-path-title { font-size: 26px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+.bal-root.light .bal-path-title { color: #1e293b; }
+.bal-path-entries { display: flex; flex-direction: column; gap: 14px; }
+.bal-path-entry { background: #12152e; border: 1px solid #1f2448; border-radius: 16px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: flex-start; gap: 22px; cursor: pointer; transition: background .15s; }
+.bal-root.light .bal-path-entry { background: #ffffff; border-color: #e2e8f0; }
+.bal-path-entry:hover { background: #181c38; }
+.bal-root.light .bal-path-entry:hover { background: #f8fafc; }
+.bal-pe-left { flex: 1; }
+.bal-pe-title { font-size: 23px; font-weight: 600; color: #c5c9ef; display: flex; align-items: center; gap: 10px; }
+.bal-root.light .bal-pe-title { color: #1e293b; }
+.bal-pe-desc { font-size: 18px; color: #7b82b4; margin-top: 8px; line-height: 1.6; }
+.bal-root.light .bal-pe-desc { color: #64748b; }
+.bal-pe-badges { margin-top: 12px; }
+.bal-pe-right { text-align: right; flex: 0 1 360px; max-width: 360px; min-width: 0; }
+.bal-pe-salary { font-size: 23px; font-weight: 700; color: #2dd4bf; }
+.bal-pe-tag { font-size: 17px; color: #7b82b4; margin-top: 6px; }
+.bal-root.light .bal-pe-tag { color: #64748b; }
+
+/* ── Industry list ── */
+.bal-ind-list { display: flex; flex-direction: column; gap: 18px; }
+.bal-ind-row { background: #12152e; border: 1px solid #1f2448; border-radius: 18px; padding: 28px 32px; display: flex; align-items: flex-start; gap: 22px; }
+.bal-root.light .bal-ind-row { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.bal-ind-row--compact { padding: 20px 22px; }
+.bal-ind-num { width: 48px; height: 48px; border-radius: 11px; background: #33101c; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; color: #fb7185; flex-shrink: 0; }
+.bal-ind-title { font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.bal-root.light .bal-ind-title { color: #1e293b; }
+.bal-ind-desc { font-size: 18px; color: #7b82b4; line-height: 1.6; margin-bottom: 14px; }
+.bal-root.light .bal-ind-desc { color: #475569; }
+.bal-ind-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.bal-free-provider { color: #fb7185; font-weight: 500; font-size: 17px; }
+
+/* ── Skills ── */
+.bal-why-banner { background: linear-gradient(135deg, #2a0d22, #1c0e26); border: 1px solid #2e3270; border-radius: 20px; padding: 34px; margin-bottom: 30px; display: flex; gap: 22px; align-items: flex-start; }
+.bal-root.light .bal-why-banner { background: linear-gradient(135deg, #ffe4e6, #fce7f3); border-color: #fecdd3; }
+.bal-why-icon { font-size: 52px; flex-shrink: 0; }
+.bal-why-title { font-size: 25px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.bal-root.light .bal-why-title { color: #1e293b; }
+.bal-why-text { font-size: 19px; color: #7b82b4; line-height: 1.7; }
+.bal-root.light .bal-why-text { color: #475569; }
+.bal-skill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 900px) { .bal-skill-grid { grid-template-columns: 1fr; } }
+.bal-skill-card { background: #12152e; border: 1px solid #1f2448; border-radius: 20px; padding: 28px; }
+.bal-root.light .bal-skill-card { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.bal-skill-top { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+.bal-skill-icon { width: 60px; height: 60px; border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid; }
+.bal-skill-name { font-size: 23px; font-weight: 700; color: #fff; }
+.bal-root.light .bal-skill-name { color: #1e293b; }
+.bal-skill-why { font-size: 17px; color: #7b82b4; margin-top: 6px; }
+.bal-root.light .bal-skill-why { color: #64748b; }
+.bal-skill-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.bal-prog-row { display: flex; align-items: center; gap: 18px; }
+.bal-prog-label { font-size: 17px; color: #c5c9ef; flex: 1; }
+.bal-root.light .bal-prog-label { color: #475569; }
+.bal-prog-bar { flex: 1; height: 12px; background: #1a1d30; border-radius: 6px; overflow: hidden; }
+.bal-root.light .bal-prog-bar { background: #e2e8f0; }
+.bal-prog-fill { height: 100%; border-radius: 6px; }
+.bal-prog-val { font-size: 17px; color: #2dd4bf; min-width: 60px; text-align: right; font-weight: 600; }
+.bal-free-box { margin-top: 28px; background: #12152e; border: 1px solid #1f2448; border-radius: 20px; padding: 28px 32px; }
+.bal-root.light .bal-free-box { background: #ffffff; border-color: #e2e8f0; }
+.bal-free-title { font-size: 25px; font-weight: 700; color: #fff; margin-bottom: 20px; }
+.bal-root.light .bal-free-title { color: #1e293b; }
+
+/* ── Exams ── */
+.bal-exam-list { display: flex; flex-direction: column; gap: 18px; }
+.bal-exam-row { background: #12152e; border: 1px solid #1f2448; border-radius: 18px; padding: 26px 30px; display: flex; align-items: flex-start; gap: 22px; }
+.bal-root.light .bal-exam-row { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.bal-exam-badge-box { min-width: 160px; }
+.bal-exam-name-badge { font-size: 17px; font-weight: 700; padding: 8px 18px; border-radius: 11px; display: inline-block; border: 1px solid; }
+.bal-exam-title { font-size: 24px; font-weight: 600; color: #c5c9ef; margin-bottom: 8px; }
+.bal-root.light .bal-exam-title { color: #1e293b; }
+.bal-exam-desc { font-size: 18px; color: #7b82b4; line-height: 1.6; }
+.bal-root.light .bal-exam-desc { color: #475569; }
+.bal-exam-meta { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .bal-col-4, .bal-col-5 { grid-template-columns: 1fr; gap: 10px; }
+  .bal-table-header { display: none; }
+}
+@media (max-width: 700px) {
+  .bal-topbar { padding: 16px 20px; flex-wrap: wrap; gap: 14px; }
+  .bal-hero { padding: 36px 20px 30px; }
+  .bal-hero-title { font-size: 34px; }
+  .bal-hero-sub { font-size: 18px; }
+  .bal-hero-stats { gap: 26px; }
+  .bal-section { padding: 22px; }
+  .bal-path-entry { flex-direction: column; }
+  .bal-pe-right { text-align: left; flex: 0 1 auto; max-width: 100%; }
+  .bal-exam-row { flex-direction: column; gap: 12px; padding: 22px; }
+  .bal-exam-badge-box { min-width: 0; }
+}

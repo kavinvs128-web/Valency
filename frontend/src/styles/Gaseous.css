@@ -1,0 +1,197 @@
+/* ===== Gaseous.css ===== */
+/* Lesson 6 — Gaseous State. Loaded after PeriodicClassification.css (.pc-* base), Hydrogen.css
+   (.hy-* widget pieces) and Alkali.css (.al-pop / .al-sheet). Only gas-lab pieces live here (.gs-*). */
+
+.gs-root { --hy-h: #22d3ee; }
+.gs-root .pc-hero-title .o { color: var(--cy); }
+.gs-root .pc-hero-title .c { color: var(--or); }
+
+/* ---------- hero ---------- */
+.gs-hero-visual { flex: 0 0 440px; min-width: 0; }
+.gs-hero-caption { font-family: 'JetBrains Mono', monospace; font-size: 19px; color: var(--tx2); text-align: center; min-height: 30px; }
+@media (max-width: 1000px) {
+  .gs-root .pc-hero-inner { flex-direction: column; align-items: stretch; }
+  .gs-hero-visual { flex-basis: auto; width: 100%; max-width: 520px; align-self: center; }
+}
+
+/* ---------- particle chamber ---------- */
+.gs-chamber {
+  display: block; width: 100%; aspect-ratio: 600 / 340; border-radius: 14px; border: 3px solid var(--bd);
+  background: radial-gradient(circle at 30% 20%, rgba(34, 211, 238, .12), transparent 60%), var(--card);
+}
+.gs-sealed .gs-chamber { border-color: #94a3b8; border-width: 6px; transition: border-color .4s; }
+.gs-sealed.danger .gs-chamber { border-color: #fb7185; animation: gsShake .25s linear infinite; }
+@keyframes gsShake { 25% { transform: translateX(-2px); } 75% { transform: translateX(2px); } }
+
+/* ---------- shared lab layout ---------- */
+.gs-lab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; align-items: center; }
+@media (max-width: 900px) { .gs-lab { grid-template-columns: minmax(0, 1fr); } }
+
+.gs-slider { display: block; margin: 16px 0; }
+.gs-slider-top { display: flex; justify-content: space-between; gap: 14px; font-size: 21px; color: var(--tx2); margin-bottom: 8px; }
+.gs-slider-top b { color: var(--c); font-family: 'JetBrains Mono', monospace; white-space: nowrap; }
+.gs-slider input { width: 100%; accent-color: var(--c); cursor: pointer; height: 30px; }
+
+.gs-readout { display: flex; flex-wrap: wrap; gap: 12px; margin: 18px 0; }
+.gs-readout > div { flex: 1 1 160px; background: var(--card); border: 1px solid var(--bd); border-top: 4px solid var(--c); border-radius: 12px; padding: 12px 16px; }
+.gs-readout span { display: block; font-size: 16px; color: var(--mut); }
+.gs-readout b { font-family: 'JetBrains Mono', monospace; font-size: 24px; color: var(--c); overflow-wrap: anywhere; }
+.gs-root.light .gs-readout b, .gs-root.light .gs-slider-top b { color: var(--tx); }
+
+.gs-graph { width: 100%; height: auto; display: block; }
+.gs-graph text { font-size: 12px; fill: var(--mut); font-family: 'JetBrains Mono', monospace; }
+.gs-graph .gs-axis-name { font-size: 13px; fill: var(--tx2); }
+.gs-grid { stroke: var(--bd); stroke-width: 1; }
+.gs-axis { fill: none; stroke: var(--dim); stroke-width: 2; }
+.gs-dot { fill: #facc15; stroke: var(--card); stroke-width: 3; transition: cx .25s, cy .25s; }
+.gs-wide-graph { max-width: 760px; margin: 0 auto; }
+.gs-svg-text { font-size: 14px; fill: var(--tx2); font-family: 'JetBrains Mono', monospace; }
+.gs-swatch { display: inline-block; width: 12px; height: 12px; border-radius: 50%; margin-right: 8px; }
+
+/* ---------- predict first ---------- */
+.gs-predict { border: 2px dashed rgba(167, 139, 250, .6); border-radius: 16px; padding: 20px 24px; margin: 22px 0; background: rgba(167, 139, 250, .07); }
+.gs-predict-tag { font-family: 'JetBrains Mono', monospace; font-size: 15px; letter-spacing: 2px; color: var(--pu); margin-bottom: 6px; }
+.gs-root .gs-predict p { margin: 0 0 14px; }
+.gs-opt.right { background: rgba(74, 222, 128, .2); border-color: #4ade80; color: var(--tx); }
+.gs-opt.wrong { background: rgba(248, 113, 113, .2); border-color: #f87171; color: var(--tx); }
+.gs-predict-fb { margin-top: 14px; font-size: 21px; color: var(--tx2); line-height: 1.55; }
+
+/* ---------- law banner ---------- */
+.gs-law { background: linear-gradient(135deg, rgba(34, 211, 238, .12), rgba(251, 146, 60, .1)); border: 1px solid var(--bd); border-radius: 16px; padding: 24px 28px; margin: 20px 0; text-align: center; }
+.gs-root .gs-law p { margin: 0 auto 14px; max-width: 820px; }
+.gs-law-f, .gs-hero-eq { font-family: 'JetBrains Mono', monospace; font-weight: 800; color: var(--tx); }
+.gs-law-f { font-size: 40px; margin-bottom: 10px; }
+.gs-law-c { font-size: 18px; color: var(--mut); }
+.gs-hero-eq { font-size: 68px; text-align: center; margin: 14px 0; animation: gsGlow 3s ease-in-out infinite; }
+@keyframes gsGlow { 50% { text-shadow: 0 0 26px rgba(34, 211, 238, .8); } }
+@media (max-width: 700px) { .gs-law-f { font-size: 26px; } .gs-hero-eq { font-size: 44px; } }
+
+/* ---------- states of matter ---------- */
+.gs-state { position: relative; height: 240px; border: 3px solid var(--bd); border-radius: 14px; background: var(--card); overflow: hidden; }
+.gs-state i { position: absolute; width: 18px; height: 18px; border-radius: 50%; background: #22d3ee; transition: left .9s, top .9s; }
+.gs-state--solid i { animation: gsBuzz .18s linear infinite; }
+.gs-state--liquid i { animation: gsSlosh 2.4s ease-in-out infinite; }
+.gs-state--gas i { animation: gsFly 2.6s ease-in-out infinite alternate; }
+@keyframes gsBuzz { 50% { transform: translate(1px, -1px); } }
+@keyframes gsSlosh { 50% { transform: translate(10px, -4px); } }
+@keyframes gsFly { 33% { transform: translate(46px, -34px); } 66% { transform: translate(-40px, -12px); } 100% { transform: translate(18px, 38px); } }
+.gs-big-tag { display: inline-block; margin: 0 10px 12px 0; padding: 8px 18px; border-radius: 30px; font-size: 20px; font-weight: 700; background: rgba(34, 211, 238, .16); color: var(--tx); }
+.gs-big-tag.alt { background: rgba(251, 146, 60, .18); }
+
+/* ---------- variables ---------- */
+.gs-var-ic { font-size: 34px; }
+.gs-sym { font-family: 'JetBrains Mono', monospace; color: var(--c); margin-left: 8px; }
+.gs-root .gs-units { font-family: 'JetBrains Mono', monospace; font-size: 17px; margin-top: 8px; color: var(--dim); }
+
+.gs-inp { width: 130px; max-width: 100%; }
+.gs-fields { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 16px; }
+.gs-field { display: flex; flex-direction: column; gap: 6px; font-size: 17px; color: var(--mut); }
+.gs-rq { flex: 1 1 260px; font-size: 21px; color: var(--tx2); }
+.gs-unit { font-family: 'JetBrains Mono', monospace; font-size: 20px; color: var(--mut); }
+
+.gs-steps { list-style: none; padding: 0; margin: 18px 0; }
+.gs-steps li { background: var(--card); border-left: 4px solid #22d3ee; border-radius: 10px; padding: 14px 18px; margin-bottom: 10px; font-size: 21px; color: var(--tx2); line-height: 1.5; animation: pcPop .4s ease backwards; animation-delay: calc(var(--i, 0) * .35s); overflow-wrap: anywhere; }
+.gs-steps li.ans { border-left-color: #4ade80; background: rgba(74, 222, 128, .14); color: var(--tx); font-weight: 700; }
+
+.gs-answer-card { text-align: center; border-radius: 18px; padding: 30px 20px; background: linear-gradient(150deg, rgba(34, 211, 238, .18), rgba(167, 139, 250, .14)); border: 1px solid var(--bd); }
+.gs-answer-card .f { font-family: 'JetBrains Mono', monospace; font-size: 22px; color: var(--mut); }
+.gs-answer-card .v { font-size: 56px; font-weight: 900; color: var(--tx); margin: 10px 0; font-family: 'JetBrains Mono', monospace; }
+.gs-answer-card .v small { font-size: 24px; }
+.gs-answer-card .r { font-size: 15px; color: var(--dim); }
+
+/* ---------- balloon, gauge, cube ---------- */
+.gs-balloon-stage svg { width: 100%; max-width: 320px; display: block; margin: 0 auto; }
+.gs-balloon { transition: fill .5s; }
+.gs-balloon-stage svg g { transition: transform .35s; }
+.gs-gauge > svg:first-child { width: 100%; max-width: 230px; display: block; margin: 0 auto; }
+.gs-gauge-face { fill: var(--card); stroke: var(--dim); stroke-width: 6; }
+.gs-cube-stage { display: flex; justify-content: center; padding: 26px 0; }
+.gs-cube { position: relative; width: 210px; height: 210px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; border: 3px solid #22d3ee; border-radius: 12px; background: rgba(34, 211, 238, .1); box-shadow: 18px -18px 0 -3px rgba(34, 211, 238, .08), 18px -18px 0 0 rgba(34, 211, 238, .45); animation: gsFloat 4s ease-in-out infinite; }
+.gs-cube span { font-size: 42px; font-weight: 900; color: var(--tx); font-family: 'JetBrains Mono', monospace; }
+.gs-cube small { font-size: 14px; color: var(--mut); }
+@keyframes gsFloat { 50% { transform: translateY(-8px); } }
+
+/* ---------- Dalton / water ---------- */
+.gs-stack { display: flex; height: 26px; border-radius: 13px; overflow: hidden; background: var(--card); border: 1px solid var(--bd); margin-top: 18px; }
+.gs-stack span { transition: width .4s; }
+.gs-water-svg { width: 100%; height: auto; display: block; }
+.gs-jitter { animation: gsJit 1.2s ease-in-out infinite alternate; }
+@keyframes gsJit { 33% { transform: translate(8px, -6px); } 66% { transform: translate(-7px, 4px); } 100% { transform: translate(4px, 8px); } }
+.gs-bubble { animation: gsRise 2.1s ease-in infinite; }
+@keyframes gsRise { from { transform: translateY(0); opacity: 1; } to { transform: translateY(-74px); opacity: 0; } }
+
+/* ---------- kinetic theory cards ---------- */
+.gs-kmt { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; margin: 20px 0; }
+.gs-kmt-card { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; text-align: left; background: var(--card); border: 1px solid var(--bd); border-radius: 16px; padding: 22px; cursor: pointer; font-family: inherit; color: var(--tx2); font-size: 18px; line-height: 1.55; transition: transform .2s, border-color .2s; animation: pcPop .4s ease backwards; animation-delay: calc(var(--i) * 80ms); }
+.gs-kmt-card:hover { transform: translateY(-4px); border-color: #22d3ee; }
+.gs-kmt-card.on { border-color: #fb923c; background: rgba(251, 146, 60, .09); }
+.gs-kmt-card .ic { font-size: 34px; line-height: 1; }
+.gs-kmt-card b { font-size: 21px; color: var(--tx); }
+.gs-kmt-card em { font-style: normal; font-size: 17px; color: var(--or); }
+
+/* ---------- effusion race and tube ---------- */
+.gs-vs { font-weight: 900; color: var(--or); font-size: 22px; }
+.gs-lane { display: flex; align-items: center; margin: 14px 0; }
+.gs-tank { position: relative; overflow: hidden; width: 130px; height: 90px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; border: 3px solid var(--c); border-radius: 12px; }
+.gs-tank b { font-size: 26px; color: var(--tx); }
+.gs-tank i { position: absolute; left: 55%; width: 9px; height: 9px; border-radius: 50%; background: var(--c); animation: gsEscape linear infinite; }
+@keyframes gsEscape { to { left: 100%; top: 46%; } }
+.gs-hole { width: 26px; height: 6px; flex-shrink: 0; background: var(--dim); }
+.gs-track { position: relative; flex: 1; min-width: 0; height: 40px; border-radius: 10px; background: var(--card); border: 1px solid var(--bd); overflow: hidden; }
+.gs-track span { position: absolute; inset: 0 auto 0 0; opacity: .55; }
+.gs-track em { position: relative; display: block; padding: 7px 14px; font-style: normal; font-family: 'JetBrains Mono', monospace; font-size: 17px; color: var(--tx); }
+
+.gs-tube { position: relative; height: 80px; margin: 14px 0 22px; border: 3px solid var(--dim); border-radius: 40px; background: var(--card); overflow: hidden; }
+.gs-plug { position: absolute; top: 0; bottom: 0; width: 66px; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 17px; color: #0f172a; z-index: 2; }
+.gs-plug.l { left: 0; background: #7dd3fc; }
+.gs-plug.r { right: 0; background: #fda4af; }
+.gs-cloud { position: absolute; top: 0; bottom: 0; width: 0; opacity: .45; transition: width 4s linear; }
+.gs-cloud.l { left: 66px; background: linear-gradient(90deg, #7dd3fc, transparent); }
+.gs-cloud.r { right: 66px; background: linear-gradient(270deg, #fda4af, transparent); }
+.gs-tube.go .gs-cloud.l { width: calc((100% - 132px) * .594); }
+.gs-tube.go .gs-cloud.r { width: calc((100% - 132px) * .406); }
+.gs-ring { position: absolute; top: 0; bottom: 0; width: 10px; left: calc(66px + (100% - 132px) * .594 - 5px); background: #fff; box-shadow: 0 0 18px 6px rgba(255, 255, 255, .7); opacity: 0; transition: opacity .6s; }
+.gs-root.light .gs-ring { background: #64748b; box-shadow: 0 0 18px 6px rgba(100, 116, 139, .6); }
+.gs-tube.go .gs-ring { opacity: 1; transition-delay: 4s; }
+.gs-late { font-size: 19px; color: var(--tx2); animation: pcPop .4s ease 4.2s backwards; }
+
+/* ---------- real gases ---------- */
+.gs-zkey { display: flex; flex-wrap: wrap; gap: 10px 26px; justify-content: center; font-size: 17px; color: var(--mut); margin-top: 10px; }
+.gs-zkey b { color: var(--tx); }
+.gs-hbar { display: flex; align-items: center; gap: 14px; margin: 12px 0; font-size: 19px; color: var(--tx2); }
+.gs-hbar > span { width: 170px; flex-shrink: 0; }
+.gs-hbar > div { flex: 1; min-width: 0; height: 22px; border-radius: 11px; background: var(--card); border: 1px solid var(--bd); overflow: hidden; }
+.gs-hbar i { display: block; height: 100%; transition: width .35s; }
+.gs-hbar b { min-width: 100px; text-align: right; font-family: 'JetBrains Mono', monospace; }
+@media (max-width: 700px) { .gs-hbar { flex-wrap: wrap; } .gs-hbar > span { width: 100%; } }
+
+.gs-liq { position: relative; height: 270px; max-width: 260px; width: 100%; margin: 0 auto; border: 4px solid var(--dim); border-radius: 24px 24px 40px 40px; overflow: hidden; background: var(--card); }
+.gs-liq-fill { position: absolute; left: 0; right: 0; bottom: 0; height: 0; background: linear-gradient(#38bdf8, #0369a1); transition: height 1s; }
+.gs-liq.liquid .gs-liq-fill { height: 52%; }
+.gs-liq.super { background: linear-gradient(rgba(167, 139, 250, .35), rgba(56, 189, 248, .35)); }
+.gs-liq i { position: absolute; width: 11px; height: 11px; border-radius: 50%; background: #7dd3fc; animation: gsJit .9s ease-in-out infinite alternate; transition: top .9s; }
+.gs-liq b { position: absolute; bottom: 14px; left: 0; right: 0; text-align: center; font-size: 17px; letter-spacing: 2px; color: var(--tx); }
+.gs-liq.liquid b { color: #fff; }
+
+/* ---------- practice, match, checklist ---------- */
+.gs-question { font-size: 24px; color: var(--tx); line-height: 1.55; margin: 18px 0; }
+.gs-score { display: flex; flex-wrap: wrap; gap: 10px 22px; font-size: 19px; color: var(--tx2); font-family: 'JetBrains Mono', monospace; }
+.gs-score .law { margin-left: auto; color: var(--pu); }
+.gs-arena { border-color: rgba(251, 146, 60, .5); }
+
+.gs-match { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 16px; }
+.gs-match > div { display: flex; flex-direction: column; gap: 10px; }
+.gs-match-btn { min-height: 58px; padding: 10px 14px; border-radius: 12px; border: 2px solid var(--bd); background: var(--card); color: var(--tx); font-family: inherit; font-size: 19px; cursor: pointer; overflow-wrap: anywhere; }
+.gs-match-btn.mono { font-family: 'JetBrains Mono', monospace; }
+.gs-match-btn.on { border-color: #22d3ee; background: rgba(34, 211, 238, .15); }
+.gs-match-btn.done { border-color: #4ade80; background: rgba(74, 222, 128, .15); cursor: default; }
+.gs-match-btn.miss { border-color: #f87171; animation: gsShake .25s linear 2; }
+
+.gs-check { display: flex; align-items: center; gap: 14px; padding: 12px 16px; margin-bottom: 8px; border-radius: 12px; border: 1px solid var(--bd); background: var(--card); font-size: 20px; color: var(--tx2); cursor: pointer; }
+.gs-check.on { border-color: #4ade80; background: rgba(74, 222, 128, .12); color: var(--tx); }
+.gs-check input { width: 20px; height: 20px; accent-color: #4ade80; flex-shrink: 0; }
+
+@media (prefers-reduced-motion: reduce) {
+  .gs-root .gs-state i, .gs-root .gs-jitter, .gs-root .gs-liq i, .gs-root .gs-cube, .gs-root .gs-hero-eq, .gs-root .gs-sealed.danger .gs-chamber { animation: none; }
+}
+.gs-root .hy-beyond-card { border-left: 6px solid #818cf8; }
