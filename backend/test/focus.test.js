@@ -15,7 +15,9 @@ test('finds the lesson from the attempt name', () => {
   assert.equal(focus.lessonOf('AI Quiz — Mole Concept'), 'mole');
   assert.equal(focus.lessonOf('AI Quiz — Oxidation And Reduction'), 'redox');
   assert.equal(focus.lessonOf('Weekly Test — Oxidation and Reduction (Practice)'), 'redox');
-  assert.equal(focus.lessonOf('Weekly Test — Gaseous State'), null);
+  assert.equal(focus.lessonOf('AI Quiz — Gaseous State'), 'gaseous');
+  assert.equal(focus.lessonOf('AI Quiz — Fundamentals of Organic Chemistry'), 'organic');
+  assert.equal(focus.lessonOf('Weekly Test — Nuclear Chemistry'), null);
   assert.equal(focus.lessonOf(undefined), null);
 });
 

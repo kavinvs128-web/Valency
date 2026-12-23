@@ -10,6 +10,14 @@ const LESSON_BY_TITLE = {
   "quantum mechanics of an atom": "quantum",
   "quantum mechanical model of the atom": "quantum",
   "periodic classification of elements": "periodic",
+  hydrogen: "hydrogen",
+  "alkali and alkaline earth metals": "sblock",
+  "gaseous state": "gaseous",
+  thermodynamics: "thermodynamics",
+  "physical and chemical equilibrium": "equilibrium",
+  solutions: "solutions",
+  "chemical bonding": "bonding",
+  "fundamentals of organic chemistry": "organic",
 };
 
 const RECENT_ATTEMPTS = 60;

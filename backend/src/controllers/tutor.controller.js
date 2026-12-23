@@ -2,7 +2,10 @@ const { askValencyAi } = require("../services/valencyAi.service");
 const { AiError } = require("../services/valencyAi.service");
 
 // Lessons the Valency AI service knows.
-const TUTOR_LESSONS = ["redox", "mole", "empirical", "quantum", "periodic"];
+const TUTOR_LESSONS = [
+  "redox", "mole", "empirical", "quantum", "periodic",
+  "hydrogen", "sblock", "gaseous", "thermodynamics", "equilibrium", "solutions", "bonding", "organic",
+];
 const MAX_MESSAGE = 500;
 const MAX_HISTORY = 20;
 const MAX_HISTORY_TEXT = 4000;

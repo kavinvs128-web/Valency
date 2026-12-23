@@ -27,7 +27,11 @@ const ThermodynamicsLesson = lazy(() => import("../pages/ThermodynamicsLesson.js
 const EquilibriumLesson = lazy(() => import("../pages/EquilibriumLesson.jsx"));
 const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1", "4.1", "5.1", "6.1", "7.1", "8.1"];
 // Lessons the chat tutor (the separate Valency AI service) has studied.
-const TUTOR_LESSON_IDS = { "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic" };
+const TUTOR_LESSON_IDS = {
+  "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic",
+  "4.1": "hydrogen", "5.1": "sblock", "6.1": "gaseous", "7.1": "thermodynamics",
+  "8.1": "equilibrium", "9.1": "solutions", "10.1": "bonding", "11.1": "organic",
+};
 const learningPath = [
   {
     id: 1,
