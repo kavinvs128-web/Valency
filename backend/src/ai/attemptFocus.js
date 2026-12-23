@@ -18,6 +18,10 @@ const LESSON_BY_TITLE = {
   solutions: "solutions",
   "chemical bonding": "bonding",
   "fundamentals of organic chemistry": "organic",
+  "basic concepts of organic reactions": "reactions",
+  hydrocarbons: "hydrocarbons",
+  "haloalkanes and haloarenes": "haloalkanes",
+  "environmental chemistry": "environment",
 };
 
 const RECENT_ATTEMPTS = 60;

@@ -5,6 +5,7 @@ const { AiError } = require("../services/valencyAi.service");
 const TUTOR_LESSONS = [
   "redox", "mole", "empirical", "quantum", "periodic",
   "hydrogen", "sblock", "gaseous", "thermodynamics", "equilibrium", "solutions", "bonding", "organic",
+  "reactions", "hydrocarbons", "haloalkanes", "environment",
 ];
 const MAX_MESSAGE = 500;
 const MAX_HISTORY = 20;
