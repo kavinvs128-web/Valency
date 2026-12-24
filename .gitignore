@@ -1,6 +1,5 @@
-
-# videos too large for GitHub
-frontend/public/Videos/Aufbau, Pauli and Hund.mp4
-frontend/public/Videos/Energy Jump.mp4
-frontend/public/Videos/Orbit vs Orbital.mp4
-frontend/public/Videos/Orbital Shapes in 3D.mp4
+# Lesson videos are hosted on YouTube (see frontend/src/data/youtubeVideos.js).
+# Keep the video files on your own computer, not in git.
+frontend/public/Videos/**/*.mp4
+frontend/public/Videos/**/*.webm
+frontend/public/Videos/**/*.mov
