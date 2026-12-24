@@ -68,7 +68,7 @@ async function updateAttempt(req, res, next) {
     const attempt = await Attempt.findOneAndUpdate(
       { _id: id, user: req.user._id },
       { assessment, score, scorePct, breakdown },
-      { new: true, runValidators: true }
+      { returnDocument: 'after', runValidators: true }
     );
 
     if (!attempt) {
