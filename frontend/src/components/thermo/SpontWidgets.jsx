@@ -1,6 +1,6 @@
 import { useState, useEffect, useRef } from "react";
 import { RotateCcw } from "lucide-react";
-import { Slider, Readout, Graph } from "../gaseous/LawWidgets.jsx";
+import { Slider, Readout, Graph, Sci } from "../gaseous/LawWidgets.jsx";
 import { ENTROPY_CHANGES, GIBBS_CASES, R_SI } from "../../data/thermoData.js";
 
 const fmt = (x, d = 1) => (Number.isFinite(x) ? x.toFixed(d).replace("-", "−") : "—");
@@ -243,7 +243,7 @@ export function EquilibriumLab() {
   const G = (x) => dG0 * x + RT * (x * Math.log(x) + (1 - x) * Math.log(1 - x));
   const pts = Array.from({ length: 140 }, (_, i) => { const x = 0.0005 + (0.999 * i) / 139; return [x, G(x)]; });
   const dG = dG0 + RT * Math.log(xi / (1 - xi));
-  const kText = K >= 1000 || K < 0.001 ? K.toExponential(1) : K.toFixed(K < 1 ? 3 : 2);
+  const kText = K >= 1000 || K < 0.001 ? <Sci value={K} digits={1} /> : K.toFixed(K < 1 ? 3 : 2);
   const dir = Math.abs(dG) < 0.4 ? { t: "At equilibrium: ΔG ≈ 0", c: "#facc15" } : dG < 0 ? { t: "ΔG < 0: the reaction runs forward →", c: "#4ade80" } : { t: "ΔG > 0: the reaction runs backward ←", c: "#fb7185" };
   const kv = K > 1.05 ? "K > 1  →  ΔG° is negative" : K < 0.95 ? "K < 1  →  ΔG° is positive" : "K = 1  →  ΔG° = 0";
   return (

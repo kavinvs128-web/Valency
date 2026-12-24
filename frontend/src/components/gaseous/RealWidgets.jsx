@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { RotateCcw } from "lucide-react";
 import { Slider, Graph } from "./LawWidgets.jsx";
+import { NumericalArena as PracticeSet } from "../thermo/StudyBits.jsx";
 import { R_ATM, VDW, CO2_VP, vdwP, EXAMPLES, MATCH_PAIRS, selfChecks } from "../../data/gaseousData.js";
 
 /* ---------- compressibility graph ---------- */
@@ -148,7 +149,7 @@ export function SolvedExamples() {
   );
 }
 
-/* ---------- endless numerical practice ---------- */
+/* ---------- numerical practice ---------- */
 
 const rnd = (lo, hi) => lo + Math.floor(Math.random() * (hi - lo + 1));
 
@@ -163,40 +164,11 @@ const MAKERS = [
 
 const FIRST = { law: "Boyle", q: "A gas occupies 6 L at 2 atm. What is its volume (in L) at 3 atm, at constant temperature?", ans: 4, unit: "L", hint: "P₁V₁ = P₂V₂" };
 
-export function NumericalArena() {
-  const [prob, setProb] = useState(FIRST);
-  const [text, setText] = useState("");
-  const [result, setResult] = useState(null);
-  const [hint, setHint] = useState(false);
-  const [stats, setStats] = useState({ right: 0, streak: 0 });
+// Answers here are accepted to the same margin as in the other lessons.
+const SET_MAKERS = MAKERS.map((make) => () => ({ ...make(), tol: 0.005 }));
 
-  const check = (e) => {
-    e.preventDefault();
-    if (result === "right" || text.trim() === "") return;
-    const ok = Math.abs(Number(text) - prob.ans) <= Math.abs(prob.ans) * 0.02;
-    setResult(ok ? "right" : "wrong");
-    setStats((s) => (ok ? { right: s.right + 1, streak: s.streak + 1 } : { ...s, streak: 0 }));
-  };
-  const next = () => {
-    setProb(MAKERS[rnd(0, MAKERS.length - 1)]());
-    setText(""); setResult(null); setHint(false);
-  };
-  return (
-    <div className="pc-panel gs-arena">
-      <div className="gs-score"><span>✅ {stats.right} solved</span><span>🔥 {stats.streak} in a row</span><span className="law">{prob.law}</span></div>
-      <div className="gs-question">{prob.q}</div>
-      <form className="pc-row" onSubmit={check}>
-        <input className={`hy-inp gs-inp${result === "right" ? " ok" : result === "wrong" ? " bad" : ""}`} inputMode="decimal" value={text} onChange={(e) => { setText(e.target.value); if (result === "wrong") setResult(null); }} aria-label="Your answer" />
-        <span className="gs-unit">{prob.unit}</span>
-        <button className="pc-btn" type="submit">Check</button>
-        <button className="pc-btn ghost" type="button" onClick={() => setHint(true)}>💡 Hint</button>
-        <button className="pc-btn ghost" type="button" onClick={next}>New problem</button>
-      </form>
-      {hint && <div className="hy-eqline al-pop">{prob.hint}</div>}
-      {result === "right" && <p className="pc-note al-pop" style={{ color: "var(--gr)" }}>Correct! Take a new problem and keep the streak going.</p>}
-      {result === "wrong" && <p className="pc-note al-pop" style={{ color: "var(--or)" }}>Not yet — check your units and try again (answers within 2% are accepted).</p>}
-    </div>
-  );
+export function NumericalArena() {
+  return <PracticeSet makers={SET_MAKERS} first={{ ...FIRST, tol: 0.005 }} />;
 }
 
 /* ---------- match law and formula ---------- */

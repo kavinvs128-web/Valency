@@ -389,7 +389,7 @@ export default function ThermodynamicsLesson({ onBack, onViewBeyond, darkMode = 
           <p>Try each one in your notebook first, then open the solution step by step.</p>
           <SolvedExamples />
           <h3>Practice arena</h3>
-          <p>Unlimited problems with new numbers each time. Build a streak.</p>
+          <p>10 questions in each set. Every new set has new numbers. Build a streak.</p>
           <NumericalArena />
           <h3>Match the quantity to its formula</h3>
           <FormulaMatch />

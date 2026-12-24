@@ -26,7 +26,9 @@ export function SolvedExamples({ examples = EXAMPLES }) {
   );
 }
 
-/* ---------- endless numerical practice ---------- */
+/* ---------- numerical practice, one set of questions at a time ---------- */
+
+const SET_SIZE = 10;
 
 const rnd = (lo, hi) => lo + Math.floor(Math.random() * (hi - lo + 1));
 const r2 = (x) => Math.round(x * 100) / 100;
@@ -43,12 +45,31 @@ const MAKERS = [
 
 const FIRST = { law: "First law", q: "A system absorbs 400 J of heat and does 150 J of work on the surroundings. Find ΔU (in J, with sign).", ans: 250, unit: "J", hint: "ΔU = q + w. Work done by the system is negative." };
 
+// Uses every kind of problem once before repeating any.
+function makeSet(makers, first) {
+  const set = first ? [first] : [];
+  while (set.length < SET_SIZE) {
+    const round = makers.map((make) => ({ order: Math.random(), p: make() })).sort((a, b) => a.order - b.order).map((x) => x.p);
+    // The opening question already covered its own topic, so that topic goes last in the first round.
+    if (first && set.length === 1) round.sort((a, b) => (a.law === first.law) - (b.law === first.law));
+    set.push(...round);
+  }
+  return set.slice(0, SET_SIZE);
+}
+
 export function NumericalArena({ makers = MAKERS, first = FIRST }) {
-  const [prob, setProb] = useState(first);
+  const [questions, setQuestions] = useState(() => makeSet(makers, first));
+  const [index, setIndex] = useState(0);
+  const [marks, setMarks] = useState([]); // marks[i] is true once question i is solved
   const [text, setText] = useState("");
   const [result, setResult] = useState(null);
   const [hint, setHint] = useState(false);
-  const [stats, setStats] = useState({ right: 0, streak: 0 });
+  const [streak, setStreak] = useState(0);
+
+  const prob = questions[index];
+  const solved = marks.filter(Boolean).length;
+  const done = index === SET_SIZE;
+  const clear = () => { setText(""); setResult(null); setHint(false); };
 
   const check = (e) => {
     e.preventDefault();
@@ -56,25 +77,52 @@ export function NumericalArena({ makers = MAKERS, first = FIRST }) {
     const val = Number(text.replace("−", "-"));
     const ok = Number.isFinite(val) && Math.abs(val - prob.ans) <= Math.max(Math.abs(prob.ans) * 0.02, prob.tol ?? 0.05);
     setResult(ok ? "right" : "wrong");
-    setStats((s) => (ok ? { right: s.right + 1, streak: s.streak + 1 } : { ...s, streak: 0 }));
+    setStreak((s) => (ok ? s + 1 : 0));
+    if (ok) setMarks((m) => { const n = [...m]; n[index] = true; return n; });
   };
   const next = () => {
-    setProb(makers[rnd(0, makers.length - 1)]());
-    setText(""); setResult(null); setHint(false);
+    if (result !== "right") setStreak(0);
+    setIndex((i) => i + 1);
+    clear();
   };
+  const restart = () => {
+    setQuestions(makeSet(makers));
+    setIndex(0); setMarks([]); setStreak(0);
+    clear();
+  };
+
+  const bar = (
+    <div className="gs-dots" aria-hidden="true">
+      {questions.map((_, i) => <span key={i} className={marks[i] ? "done" : i < index ? "missed" : i === index ? "now" : ""} />)}
+    </div>
+  );
+
+  if (done) {
+    return (
+      <div className="pc-panel gs-arena">
+        <div className="gs-score"><span>🏁 Set complete</span></div>
+        {bar}
+        <div className="gs-question">You solved {solved} of {SET_SIZE} questions.</div>
+        <p className="pc-note">{solved === SET_SIZE ? "Full marks. Brilliant!" : "Start a new set, with new numbers, and try to beat your score."}</p>
+        <button className="pc-btn" type="button" onClick={restart}><RotateCcw size={16} /> Start a new set</button>
+      </div>
+    );
+  }
+
   return (
     <div className="pc-panel gs-arena">
-      <div className="gs-score"><span>✅ {stats.right} solved</span><span>🔥 {stats.streak} in a row</span><span className="law">{prob.law}</span></div>
+      <div className="gs-score"><span>📝 Question {index + 1} of {SET_SIZE}</span><span>✅ {solved} solved</span><span>🔥 {streak} in a row</span><span className="law">{prob.law}</span></div>
+      {bar}
       <div className="gs-question">{prob.q}</div>
       <form className="pc-row" onSubmit={check}>
         <input className={`hy-inp gs-inp${result === "right" ? " ok" : result === "wrong" ? " bad" : ""}`} inputMode="decimal" value={text} onChange={(e) => { setText(e.target.value); if (result === "wrong") setResult(null); }} aria-label="Your answer" />
         <span className="gs-unit">{prob.unit}</span>
         <button className="pc-btn" type="submit">Check</button>
         <button className="pc-btn ghost" type="button" onClick={() => setHint(true)}>💡 Hint</button>
-        <button className="pc-btn ghost" type="button" onClick={next}>New problem</button>
+        <button className="pc-btn ghost" type="button" onClick={next}>{index === SET_SIZE - 1 ? "See my score" : result === "right" ? "Next question" : "Skip question"}</button>
       </form>
       {hint && <div className="hy-eqline al-pop">{prob.hint}</div>}
-      {result === "right" && <p className="pc-note al-pop" style={{ color: "var(--gr)" }}>Correct! Take a new problem and keep the streak going.</p>}
+      {result === "right" && <p className="pc-note al-pop" style={{ color: "var(--gr)" }}>Correct! {index === SET_SIZE - 1 ? "That was the last question." : "Go to the next question and keep the streak going."}</p>}
       {result === "wrong" && <p className="pc-note al-pop" style={{ color: "var(--or)" }}>Not yet — check the sign and the units (answers within 2% are accepted).</p>}
     </div>
   );

@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { RotateCcw } from "lucide-react";
-import { Slider, Readout, Graph } from "../gaseous/LawWidgets.jsx";
+import { Slider, Readout, Graph, Sci } from "../gaseous/LawWidgets.jsx";
 import { equilibrate, haberKc, haberQ, haberYield, haberReached, no2Mixture, vantHoff, spread, HABER_START } from "./model.js";
 
 const fmt = (x, d = 2) => (Number.isFinite(x) ? x.toFixed(d).replace("-", "−") : "—");
@@ -254,7 +254,7 @@ export function VantHoffLab() {
         <li><b>Start:</b> K₁ = 1.00 at T₁ = 298 K</li>
         <li><b>Formula:</b> ln(K₂/K₁) = (ΔH°/R)(1/T₁ − 1/T₂)</li>
         <li><b>Value:</b> ln K₂ = {fmt(Math.log(K2), 2)}</li>
-        <li className="ans"><b>K₂:</b> {K2 >= 1000 || K2 < 0.01 ? K2.toExponential(2) : K2.toFixed(2)} — {Math.abs(K2 - 1) < 0.005 ? "no change" : K2 > 1 ? "K went up" : "K went down"}</li>
+        <li className="ans"><b>K₂:</b> {K2 >= 1000 || K2 < 0.01 ? <Sci value={K2} digits={2} /> : K2.toFixed(2)} — {Math.abs(K2 - 1) < 0.005 ? "no change" : K2 > 1 ? "K went up" : "K went down"}</li>
       </ol>
       <Graph label="ln K against 1000 over T" xMin={1.4} xMax={4} yMin={-span} yMax={span} xTicks={4} xLabel="1000 / T (K⁻¹) — hotter is to the left" yLabel="ln K"
         curves={[{ pts, color: dH < 0 ? "#fb7185" : "#22d3ee" }]} dot={[1000 / T2, Math.log(K2)]} />

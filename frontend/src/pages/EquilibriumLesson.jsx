@@ -365,7 +365,7 @@ export default function EquilibriumLesson({ onBack, onViewBeyond, darkMode = tru
           <p>Try each one in your notebook first, then open the solution step by step.</p>
           <SolvedExamples examples={EXAMPLES} />
           <h3>Practice arena</h3>
-          <p>Unlimited problems with new numbers each time. Build a streak.</p>
+          <p>10 questions in each set. Every new set has new numbers. Build a streak.</p>
           <NumericalArena makers={PROBLEMS} first={FIRST_PROBLEM} />
           <h3>Match the idea to its formula</h3>
           <FormulaMatch pairs={MATCH_PAIRS} />

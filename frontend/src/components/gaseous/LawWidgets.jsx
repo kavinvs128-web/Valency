@@ -130,13 +130,19 @@ const UNITS = {
 };
 const START = { temperature: ["°C", "27"], pressure: ["atm", "1"], volume: ["L", "1"] };
 
+// Very large or small numbers as powers of ten: 1000 -> 1 × 10³
+export function Sci({ value, digits = 3 }) {
+  const [mantissa, power] = value.toExponential(digits).split("e");
+  return <span style={{ whiteSpace: "nowrap" }}>{Number(mantissa)} × 10<sup>{String(Number(power)).replace("-", "−")}</sup></span>;
+}
+
 export function UnitConverter() {
   const [kind, setKind] = useState("temperature");
   const [from, setFrom] = useState("°C");
   const [text, setText] = useState("27");
   const num = text.trim() === "" ? NaN : Number(text);
   const base = Number.isFinite(num) ? UNITS[kind][from][0](num) : NaN;
-  const show = (x) => (!Number.isFinite(x) ? "—" : Math.abs(x) >= 1000 || (Math.abs(x) < 0.01 && x !== 0) ? x.toExponential(3) : String(Number(x.toFixed(3))));
+  const show = (x) => (!Number.isFinite(x) ? "—" : Math.abs(x) >= 1000 || (Math.abs(x) < 0.01 && x !== 0) ? <Sci value={x} /> : String(Number(x.toFixed(3))));
   const choose = (k) => { setKind(k); setFrom(START[k][0]); setText(START[k][1]); };
   return (
     <div className="pc-panel">
