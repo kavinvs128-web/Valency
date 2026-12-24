@@ -1,0 +1,148 @@
+/* ===== Solutions.css ===== */
+/* Lesson 9 — Solutions. Loaded after the .pc-*, .hy-*, .gs-*, .td-* and .eq-* sheets; only new pieces (.so-*) live here. */
+
+.so-root .hy-beyond-card { border-left: 6px solid #fb923c; }
+
+.so-root .pc-panel .hy-eqline { font-size: clamp(16px, 2.4vw, 22px); overflow-wrap: anywhere; }
+.so-root .pc-two .hy-eqline { font-size: clamp(15px, 1.9vw, 19px); }
+
+/* ---------- shared particles ---------- */
+.so-dot { position: absolute; width: 9px; height: 9px; border-radius: 50%; transform: translate(-50%, -50%); transition: left .9s ease, top .9s ease; }
+.so-dot.w { background: #22d3ee; opacity: .55; }
+.so-dot.s { width: 13px; height: 13px; background: #fb923c; box-shadow: 0 0 8px rgba(251, 146, 60, .7); }
+.so-dot.g { width: 10px; height: 10px; }
+
+/* ---------- hero beaker ---------- */
+.so-beaker { max-width: 380px; margin: 0 auto 14px; border: 4px solid var(--dim); border-top: none; border-radius: 4px 4px 34px 34px; background: var(--card); overflow: hidden; }
+.so-water { position: relative; height: 300px; background: linear-gradient(rgba(56, 189, 248, .14), rgba(56, 189, 248, .34)); }
+.so-band { position: absolute; left: 0; right: 0; height: 33.33%; border: 3px dashed #facc15; background: rgba(250, 204, 21, .12); pointer-events: none; transition: top .3s; }
+
+/* ---------- nine kinds ---------- */
+.so-kinds { display: grid; grid-template-columns: 84px repeat(3, 1fr); gap: 10px; align-items: stretch; margin-bottom: 16px; }
+.so-kind-head { display: flex; align-items: center; justify-content: center; text-align: center; font-size: 17px; color: var(--mut); font-family: 'JetBrains Mono', monospace; }
+.so-kind { position: relative; padding: 16px 8px; border: 2px solid var(--bd); border-radius: 12px; background: var(--card); color: var(--tx2); font-family: inherit; font-size: 19px; line-height: 1.3; cursor: pointer; transition: background .2s, border-color .2s; }
+.so-kind:hover { border-color: var(--cy); }
+.so-kind.on { border-color: var(--cy); background: rgba(34, 211, 238, .16); color: var(--tx); font-weight: 700; }
+.so-kind i { position: absolute; top: 4px; right: 6px; font-size: 11px; font-style: normal; color: var(--dim); }
+
+/* ---------- inputs ---------- */
+.so-input { width: 150px; padding: 12px 14px; border-radius: 10px; border: 2px solid var(--bd); background: var(--card); color: var(--tx); font-family: 'JetBrains Mono', monospace; font-size: 22px; }
+.so-input:focus { outline: none; border-color: var(--cy); }
+.so-dep { font-weight: 800; }
+.so-dep.yes { color: #fb923c; }
+.so-dep.no { color: #22d3ee; }
+
+/* ---------- heated flask ---------- */
+.so-tank-row { display: flex; gap: 24px; align-items: center; flex-wrap: wrap; }
+.so-tank { position: relative; flex: 0 0 150px; width: 150px; height: 220px; margin: 0 auto; border: 4px solid var(--dim); border-top: none; border-radius: 0 0 22px 22px; overflow: hidden; background: var(--card); }
+.so-tank-liquid { position: absolute; left: 0; right: 0; bottom: 0; transition: height .4s, background .4s; }
+.so-tank-line { position: absolute; left: 0; right: 0; border-top: 2px dashed #facc15; padding: 2px 6px 0; font-size: 12px; text-align: right; color: #facc15; font-family: 'JetBrains Mono', monospace; }
+.so-tank-side { flex: 1 1 300px; min-width: 0; }
+
+/* ---------- making a solution ---------- */
+.so-flask { position: relative; width: 150px; height: 230px; margin: 18px auto 8px; border: 4px solid var(--dim); border-top: none; border-radius: 0 0 64px 64px; overflow: hidden; background: var(--card); }
+.so-flask-liquid { position: absolute; left: 0; right: 0; bottom: 0; background: linear-gradient(#7dd3fc, #38bdf8); transition: height .7s ease, opacity .4s; }
+.so-flask-mark { position: absolute; left: 0; right: 0; top: 26%; border-top: 3px solid #facc15; padding: 2px 8px 0; font-size: 12px; text-align: right; color: #facc15; font-family: 'JetBrains Mono', monospace; }
+.so-powder { position: absolute; bottom: 8px; left: 50%; width: 58px; height: 24px; margin-left: -29px; border-radius: 50% 50% 4px 4px; background: #e2e8f0; animation: pcPop .4s ease; }
+
+/* ---------- dilution ---------- */
+.so-trio { display: flex; align-items: flex-end; justify-content: center; gap: 14px; flex-wrap: wrap; margin: 22px 0; }
+.so-trio > em { align-self: center; font-style: normal; font-size: 38px; color: var(--mut); }
+.so-vessel { width: 160px; text-align: center; }
+.so-vessel b { display: block; font-size: 19px; color: var(--tx); }
+.so-vessel span { display: block; font-size: 15px; color: var(--mut); overflow-wrap: anywhere; }
+.so-vessel-glass { position: relative; height: 150px; margin-bottom: 8px; border: 4px solid var(--dim); border-top: none; border-radius: 0 0 20px 20px; overflow: hidden; background: var(--card); }
+.so-vessel-fill { position: absolute; left: 0; right: 0; bottom: 0; transition: height .4s, background .4s; }
+.so-vessel-dots { position: absolute; inset: 0; display: flex; flex-wrap: wrap; align-content: flex-end; gap: 5px; padding: 10px; }
+.so-vessel-dots i { width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 2px #c2410c; }
+
+/* ---------- solubility, Henry's law ---------- */
+.so-solub { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; }
+.so-solub .gs-graph { flex: 1 1 320px; min-width: 0; margin: 0; }
+.so-jar { position: relative; flex: 0 0 180px; width: 180px; height: 210px; margin: 0 auto; border: 4px solid var(--dim); border-top: none; border-radius: 0 0 26px 26px; overflow: hidden; background: var(--card); }
+.so-jar-liquid { position: absolute; inset: 14% 0 0 0; background: rgba(56, 189, 248, .25); }
+.so-pile { position: absolute; left: 10%; right: 10%; bottom: 0; border-radius: 50% 50% 0 0 / 30% 30% 0 0; background: repeating-linear-gradient(45deg, #fb923c, #fb923c 8px, #fdba74 8px, #fdba74 14px); transition: height .4s; }
+.so-jar-warn { position: absolute; top: 4px; right: 8px; font-size: 26px; animation: pcPop .4s ease; }
+.so-chamber { position: relative; flex: 0 0 190px; width: 190px; height: 300px; margin: 0 auto; border: 4px solid var(--dim); border-radius: 12px 12px 26px 26px; overflow: hidden; background: var(--card); }
+.so-gas { position: absolute; left: 0; right: 0; transition: top .3s, height .3s; }
+.so-gasliquid { position: absolute; left: 0; right: 0; bottom: 0; height: 38%; background: rgba(56, 189, 248, .28); }
+.so-piston { position: absolute; left: 0; right: 0; z-index: 2; display: flex; align-items: center; justify-content: center; height: 22px; margin-top: -22px; background: var(--dim); color: #0b1220; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 800; transition: top .3s; }
+.so-vein { position: relative; height: 96px; margin: 16px 0; border: 3px solid #fb7185; border-radius: 48px; background: rgba(251, 113, 133, .14); overflow: hidden; }
+.so-vein-tag { position: absolute; left: 18px; top: 6px; font-size: 14px; color: #fb7185; font-family: 'JetBrains Mono', monospace; z-index: 1; }
+.so-bubble { position: absolute; width: 17px; height: 17px; border-radius: 50%; border: 2px solid #fff; background: rgba(255, 255, 255, .3); transform: translate(-50%, -50%); animation: eqBob 1s ease-in-out infinite alternate, pcPop .4s ease; }
+
+/* ---------- Raoult ---------- */
+.so-vapour { position: relative; height: 96px; margin-top: 12px; }
+.so-vap { position: absolute; bottom: 0; width: 10px; height: 10px; border-radius: 50%; background: #7dd3fc; animation: soRise 2.4s linear infinite; }
+@keyframes soRise { from { transform: translateY(0); opacity: .9; } to { transform: translateY(-84px); opacity: 0; } }
+.so-surface { display: grid; grid-template-columns: repeat(24, 1fr); gap: 4px; padding: 8px; border-radius: 12px; border: 1px solid var(--bd); background: var(--card); }
+.so-surface .eq-cell { max-width: 18px; }
+
+/* ---------- boiling and freezing scales ---------- */
+.so-scale { position: relative; height: 76px; margin: 12px 4px 18px; }
+.so-scale-bar { position: absolute; left: 0; right: 0; top: 28px; height: 8px; border-radius: 4px; background: linear-gradient(90deg, #22d3ee, #facc15, #fb923c); }
+.so-scale-mark { position: absolute; top: 0; height: 64px; padding: 0 8px; white-space: nowrap; border: 0 solid var(--c, var(--tx)); }
+.so-scale-mark.l { transform: translateX(-100%); text-align: right; border-right-width: 4px; }
+.so-scale-mark.r { text-align: left; border-left-width: 4px; }
+.so-scale-mark b { display: block; font-size: 15px; color: var(--mut); }
+.so-scale-mark i { display: block; margin-top: 30px; font-style: normal; font-size: 16px; font-family: 'JetBrains Mono', monospace; color: var(--tx); }
+
+/* ---------- osmosis ---------- */
+.so-osmo { display: flex; align-items: stretch; height: 230px; margin: 16px 0; border: 3px solid var(--dim); border-radius: 14px; overflow: hidden; }
+.so-osmo-side { position: relative; flex: 1; background: rgba(56, 189, 248, .18); }
+.so-osmo-side.sol { background: rgba(251, 146, 60, .12); }
+.so-osmo-side > b { position: absolute; left: 10px; top: 8px; z-index: 1; font-size: 16px; color: var(--tx2); }
+.so-membrane { position: relative; flex: 0 0 40px; display: flex; align-items: center; justify-content: center; background: repeating-linear-gradient(0deg, var(--bd), var(--bd) 8px, transparent 8px, transparent 14px); }
+.so-membrane-label { position: absolute; top: 8px; left: 4px; writing-mode: vertical-rl; transform: rotate(180deg); font-size: 12px; color: var(--mut); }
+.so-flow { display: flex; flex-direction: column; gap: 10px; z-index: 1; font-size: 24px; }
+.so-flow em { font-style: normal; color: #4ade80; animation: soNudge 1s ease-in-out infinite alternate; }
+.so-flow.out em { color: #fb7185; }
+@keyframes soNudge { from { translate: -5px 0; } to { translate: 5px 0; } }
+.so-press { position: absolute; left: 6%; right: 6%; top: 0; z-index: 2; height: 14px; border-radius: 0 0 6px 6px; background: var(--dim); transition: transform .2s; }
+.so-press span { position: absolute; top: 16px; right: 0; font-size: 14px; font-family: 'JetBrains Mono', monospace; color: var(--tx2); white-space: nowrap; }
+
+/* ---------- cell ---------- */
+.so-cell-stage { display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 240px; }
+.so-cell { display: flex; align-items: center; justify-content: center; border: 6px solid; border-radius: 50%; background: rgba(251, 113, 133, .22); font-size: 38px; transition: width .6s, height .6s, border-color .4s; }
+.so-cell.burst { border-style: dashed; }
+.so-cell-arrows { margin-top: 14px; font-family: 'JetBrains Mono', monospace; font-size: 18px; }
+
+/* ---------- reverse osmosis plant ---------- */
+.so-ro { display: flex; align-items: stretch; margin: 18px 0; }
+.so-ro-tank { flex: 1; padding: 18px 10px; border: 2px solid var(--bd); border-radius: 14px; text-align: center; background: var(--card); }
+.so-ro-tank.feed { background: rgba(251, 146, 60, .12); }
+.so-ro-tank.clean { background: rgba(56, 189, 248, .14); }
+.so-ro-tank b { display: block; font-size: 22px; color: var(--tx); }
+.so-ro-tank span, .so-ro-tank em { display: block; margin-top: 4px; font-size: 18px; font-style: normal; color: var(--mut); }
+.so-ro-mem { flex: 0 0 84px; display: flex; flex-direction: column; align-items: center; justify-content: center; font-size: 12px; color: var(--mut); background: repeating-linear-gradient(0deg, var(--bd), var(--bd) 8px, transparent 8px, transparent 14px); }
+.so-ro-mem i { font-style: normal; font-size: 30px; }
+.so-ro-mem.none i { color: #fb7185; }
+.so-ro-mem.low i { color: #facc15; }
+.so-ro-mem.good i { color: #4ade80; }
+.so-ro-drops { display: flex; justify-content: center; gap: 6px; min-height: 24px; margin-top: 8px; }
+.so-ro-drops i { width: 10px; height: 14px; border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%; background: #38bdf8; animation: soDrip 1s ease-in infinite; }
+@keyframes soDrip { from { transform: translateY(-6px); opacity: 0; } 50% { opacity: 1; } to { transform: translateY(8px); opacity: 0; } }
+
+/* ---------- van't Hoff factor ---------- */
+.so-ibox { display: flex; align-items: center; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 16px 0; }
+.so-ibox > div { padding: 12px 24px; border: 2px solid var(--bd); border-radius: 14px; text-align: center; background: var(--card); }
+.so-ibox span { display: block; font-size: 16px; color: var(--mut); }
+.so-ibox b { font-family: 'JetBrains Mono', monospace; font-size: 28px; color: var(--tx); }
+.so-ibox em { font-style: normal; font-size: 34px; color: var(--mut); }
+
+@media (max-width: 600px) {
+  .so-kinds { grid-template-columns: 56px repeat(3, 1fr); gap: 6px; }
+  .so-kind { padding: 12px 4px; font-size: 14px; }
+  .so-kind-head { font-size: 13px; }
+  .so-trio > em { display: none; }
+  .so-vessel { width: 100%; }
+  .so-ro-mem { flex-basis: 52px; }
+  .so-ro-tank b { font-size: 17px; }
+  .so-ro-tank span, .so-ro-tank em { font-size: 14px; }
+  .so-osmo { height: 250px; }
+  .so-press span { display: none; }
+  .so-scale-mark i { font-size: 13px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .so-vap, .so-flow em, .so-ro-drops i, .so-bubble { animation: none; }
+}

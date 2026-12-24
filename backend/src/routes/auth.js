@@ -1,6 +1,7 @@
 const express = require('express');
 const passport = require('passport');
 const { buildToken, sanitizeUser } = require('../controllers/auth.controller');
+const { frontendUrl } = require('../config/urls');
 const router = express.Router();
 
 // Step 1: Redirect user to Google
@@ -12,7 +13,7 @@ router.get(
 // Step 2: Google redirects here after login
 router.get(
   '/oauth/google/callback',
-  passport.authenticate('google', { session: false, failureRedirect: 'http://localhost:5173/signin' }),
+  passport.authenticate('google', { session: false, failureRedirect: `${frontendUrl()}/signin` }),
   (req, res) => {
     const user = req.user;
     const token = buildToken(user);
@@ -25,7 +26,7 @@ router.get(
     });
 
     // Redirect back to frontend with token
-    res.redirect(`http://localhost:5173/oauth-success?${params.toString()}`);
+    res.redirect(`${frontendUrl()}/oauth-success?${params.toString()}`);
   }
 );
 

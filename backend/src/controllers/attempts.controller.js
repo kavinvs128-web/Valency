@@ -105,8 +105,6 @@ async function deleteAttempt(req, res, next) {
 
 async function getStats(req, res, next) {
   try {
-    // The two queries do not depend on each other, so start both at once and wait for both
-    // with Promise.all. Awaiting them one after the other would take the sum of the two times.
     const [totalAttempts, summary] = await Promise.all([
       Attempt.countDocuments({ user: req.user._id }),
       Attempt.aggregate([

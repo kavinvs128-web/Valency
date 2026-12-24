@@ -1,0 +1,40 @@
+1
+00:00:00,750 --> 00:00:04,086
+Every mole problem is a journey between mass,
+
+2
+00:00:04,086 --> 00:00:07,799
+moles and particles, and moles sit in the middle.
+
+3
+00:00:10,750 --> 00:00:13,850
+Start with twenty-two grams of carbon dioxide.
+
+4
+00:00:14,100 --> 00:00:16,768
+Its molar mass is forty-four.
+
+5
+00:00:20,750 --> 00:00:23,088
+Divide mass by molar mass.
+
+6
+00:00:23,338 --> 00:00:26,934
+Twenty-two divided by forty-four is half a mole.
+
+7
+00:00:30,750 --> 00:00:34,826
+Multiply by Avogadro's number and you get three point
+
+8
+00:00:34,826 --> 00:00:39,002
+zero one one times ten to the twenty-three molecules.
+
+9
+00:00:40,750 --> 00:00:43,957
+Balanced equations speak in moles too:
+
+10
+00:00:43,957 --> 00:00:48,126
+one nitrogen and three hydrogen make two ammonia.
+

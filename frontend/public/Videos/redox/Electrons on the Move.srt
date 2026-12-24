@@ -1,0 +1,52 @@
+1
+00:00:00,750 --> 00:00:03,375
+Dip zinc into blue copper sulphate
+
+2
+00:00:03,375 --> 00:00:06,453
+solution and something curious happens.
+
+3
+00:00:06,703 --> 00:00:07,948
+Let us zoom in.
+
+4
+00:00:10,575 --> 00:00:12,887
+Each zinc atom gives away two
+
+5
+00:00:12,887 --> 00:00:15,586
+electrons and becomes a zinc ion.
+
+6
+00:00:15,836 --> 00:00:18,642
+Losing electrons is oxidation.
+
+7
+00:00:20,476 --> 00:00:22,694
+A copper ion catches those two
+
+8
+00:00:22,694 --> 00:00:25,345
+electrons and becomes copper metal.
+
+9
+00:00:25,595 --> 00:00:28,134
+Gaining electrons is reduction.
+
+10
+00:00:30,342 --> 00:00:34,668
+In time, brown copper coats the strip and the blue fades.
+
+11
+00:00:34,918 --> 00:00:40,175
+Remember OIL RIG: oxidation is loss, reduction is gain.
+
+12
+00:00:40,975 --> 00:00:43,557
+One cannot happen without the other,
+
+13
+00:00:43,557 --> 00:00:46,502
+so together we call it a redox reaction.
+

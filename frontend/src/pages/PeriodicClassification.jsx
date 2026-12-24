@@ -1,3 +1,4 @@
+import LessonPlayer from "../components/LessonPlayer";
 import { useState, useEffect, useRef, useCallback } from "react";
 import {
   ArrowLeft,
@@ -85,14 +86,7 @@ function VideoBlock({ title, desc, file }) {
             <span>public/Videos/{file}</span>
           </div>
         ) : (
-          <video
-            ref={videoRef}
-            className="pc-video"
-            controls
-            playsInline
-            preload="metadata"
-            src={encodeURI(`/Videos/${file}`)}
-            onError={() => setMissing(true)}          />
+          <LessonPlayer file={file} title={title} className="pc-video" videoRef={videoRef} onError={() => setMissing(true)} />
         )}
       </div>
     </div>
@@ -1065,7 +1059,7 @@ const trendRows = [
 
 /* ---------- main component ---------- */
 
-export default function PeriodicClassification({ onBack, darkMode = true }) {
+export default function PeriodicClassification({ onBack, onViewBeyond, darkMode = true }) {
   const [activeNav, setActiveNav] = useState("pc-hero");
   const [progress, setProgress] = useState(0);
   const [showQuiz, setShowQuiz] = useState(false);
@@ -1230,6 +1224,14 @@ export default function PeriodicClassification({ onBack, darkMode = true }) {
             <div className="pc-callout-label">Mendeleev's contribution</div>
             <p>He left blank spaces for elements not yet discovered, predicted properties of some missing elements, and later discoveries — including gallium and scandium — supported several predictions.</p>
           </div>
+          <figure className="pc-figure">
+            <img
+              src="/images/PeriodicClassification/Mendeleev's gaps table.png"
+              alt="Table in the style of Mendeleev's, with question marks for gaps and notes for eka-boron, eka-aluminium and eka-silicon"
+              loading="lazy"
+            />
+            <figcaption>Mendeleev left gaps for eka-aluminium, eka-boron and eka-silicon, later found as gallium, scandium and germanium.</figcaption>
+          </figure>
           <GapPredictor />
 
           <h3>Moseley — why atomic number wins</h3>
@@ -1258,8 +1260,8 @@ export default function PeriodicClassification({ onBack, darkMode = true }) {
           <div className="pc-block-grid">
             <div className="pc-block-card" style={{ "--c": BLOCK_META.s.c }}><div className="big">s</div><h4>Groups 1 and 2</h4><p>The differentiating electron enters an s subshell.</p></div>
             <div className="pc-block-card" style={{ "--c": BLOCK_META.p.c }}><div className="big">p</div><h4>Groups 13 to 18</h4><p>The differentiating electron enters a p subshell.</p></div>
-            <div className="pc-block-card" style={{ "--c": BLOCK_META.d.c }}><div className="big">d</div><h4>Groups 3 to 12</h4><p>Includes the transition elements.</p></div>
-            <div className="pc-block-card" style={{ "--c": BLOCK_META.f.c }}><div className="big">f</div><h4>Lanthanoids and actinoids</h4><p>Usually shown separately below the main table.</p></div>
+            <div className="pc-block-card" style={{ "--c": BLOCK_META.d.c }}><div className="big">d</div><h4>Groups 3 to 12</h4><p>Includes the transition elements.The differentiating electron enters an d subshell.</p></div>
+            <div className="pc-block-card" style={{ "--c": BLOCK_META.f.c }}><div className="big">f</div><h4>Lanthanoids and actinoids</h4><p>Usually shown separately below the main table.The differentiating electron enters an f subshell.</p></div>
           </div>
 
           <h3>Important families</h3>
@@ -1348,6 +1350,16 @@ export default function PeriodicClassification({ onBack, darkMode = true }) {
           <div className="pc-row">
             {skills.map((s) => <span key={s} className="pc-chipbtn active" style={{ cursor: "default" }}>{s}</span>)}
           </div>
+          {onViewBeyond && (
+            <div className="pc-beyond-card">
+              <div className="pc-beyond-icon">🧭</div>
+              <div className="pc-beyond-body">
+                <h3>Beyond the Bond</h3>
+                <p>See the full roadmap after Class 12 — courses, entrance exams, jobs in India and abroad, industries and skills linked to periodic classification. Every figure carries a verification tag.</p>
+                <button className="pc-btn" onClick={onViewBeyond}>Explore careers <ArrowRight size={18} /></button>
+              </div>
+            </div>
+          )}
         </section>
 
         {/* 10. Activity */}

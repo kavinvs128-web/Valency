@@ -1,0 +1,192 @@
+1
+00:00:03,955 --> 00:00:06,905
+A solution is a homogeneous mixture,
+
+2
+00:00:06,905 --> 00:00:11,088
+which means its composition is the same throughout.
+
+3
+00:00:11,315 --> 00:00:15,795
+The substance present in the larger amount is the solvent,
+
+4
+00:00:15,795 --> 00:00:20,073
+and the substance in the smaller amount is the solute.
+
+5
+00:00:20,300 --> 00:00:22,613
+So a sip from the top of the
+
+6
+00:00:22,613 --> 00:00:26,518
+glass tastes exactly like a sip from the bottom.
+
+7
+00:00:28,336 --> 00:00:33,084
+The solute and the solvent can each be a gas, a liquid,
+
+8
+00:00:33,084 --> 00:00:37,345
+or a solid, so there are nine kinds of solution.
+
+9
+00:00:37,573 --> 00:00:44,618
+Air is a gas in a gas. Soda water is a gas in a liquid. Salt
+
+10
+00:00:44,618 --> 00:00:51,982
+water is a solid in a liquid. And brass is a solid in a solid.
+
+11
+00:00:53,800 --> 00:00:56,730
+To say how strong a solution is,
+
+12
+00:00:56,730 --> 00:00:59,159
+we use its concentration.
+
+13
+00:00:59,386 --> 00:01:05,208
+Mass percentage is the mass of solute divided by the mass of solution,
+
+14
+00:01:05,208 --> 00:01:06,956
+times one hundred.
+
+15
+00:01:07,184 --> 00:01:09,690
+Mole fraction is the moles of
+
+16
+00:01:09,690 --> 00:01:13,236
+one component divided by the total moles.
+
+17
+00:01:13,464 --> 00:01:18,996
+Molarity is the moles of solute in one litre of solution.
+
+18
+00:01:18,996 --> 00:01:24,806
+Molality is the moles of solute in one kilogram of solvent.
+
+19
+00:01:26,625 --> 00:01:31,536
+Let us try an example. Dissolve 5.85 grams
+
+20
+00:01:31,536 --> 00:01:37,982
+of sodium chloride to make 500 millilitres of solution.
+
+21
+00:01:38,209 --> 00:01:46,553
+The molar mass is 58.5, so we have 5.85 ÷ 58.5,
+
+22
+00:01:46,553 --> 00:01:50,199
+which is 0.10 mole.
+
+23
+00:01:50,426 --> 00:01:56,647
+Divide by 0.5 litre, and the molarity is 0.20 molar.
+
+24
+00:01:58,465 --> 00:02:04,406
+Now dissolve 18 grams of glucose in 500 grams of water.
+
+25
+00:02:04,634 --> 00:02:09,805
+The molar mass is 180, so we have 0.10 mole,
+
+26
+00:02:09,805 --> 00:02:13,502
+in half a kilogram of solvent.
+
+27
+00:02:13,729 --> 00:02:18,411
+So the molality is 0.20 mole per kilogram.
+
+28
+00:02:20,229 --> 00:02:24,141
+Now, what happens if we heat the solution?
+
+29
+00:02:24,368 --> 00:02:27,821
+It expands, so its volume increases,
+
+30
+00:02:27,821 --> 00:02:30,199
+and the molarity falls.
+
+31
+00:02:30,426 --> 00:02:33,885
+But mass does not change with temperature,
+
+32
+00:02:33,885 --> 00:02:36,585
+so the molality stays the same.
+
+33
+00:02:36,812 --> 00:02:38,725
+That is why molality is
+
+34
+00:02:38,725 --> 00:02:41,915
+preferred when the temperature changes.
+
+35
+00:02:43,733 --> 00:02:46,316
+Often, we prepare a solution
+
+36
+00:02:46,316 --> 00:02:49,075
+by diluting a stock solution.
+
+37
+00:02:49,302 --> 00:02:51,279
+We add only solvent,
+
+38
+00:02:51,279 --> 00:02:54,837
+so the moles of solute do not change.
+
+39
+00:02:55,065 --> 00:02:59,077
+That gives M₁V₁ = M₂V₂.
+
+40
+00:02:59,304 --> 00:03:06,984
+To make 500 millilitres of 0.40 molar solution from a 2.0 molar stock,
+
+41
+00:03:06,984 --> 00:03:10,824
+we need 100 millilitres of stock.
+
+42
+00:03:11,051 --> 00:03:13,609
+Take the stock, and add water
+
+43
+00:03:13,609 --> 00:03:16,338
+up to the 500 millilitre mark.
+
+44
+00:03:18,156 --> 00:03:20,815
+Let us remember the key points.
+
+45
+00:03:21,043 --> 00:03:24,066
+A solution is a homogeneous mixture
+
+46
+00:03:24,066 --> 00:03:26,378
+of a solute in a solvent.
+
+47
+00:03:26,605 --> 00:03:31,955
+Molarity depends on temperature, but molality does not.
+
+48
+00:03:32,182 --> 00:03:36,708
+And on dilution, the moles of solute stay the same.
+

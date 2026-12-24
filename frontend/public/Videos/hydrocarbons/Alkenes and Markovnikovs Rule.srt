@@ -1,0 +1,264 @@
+1
+00:00:03,955 --> 00:00:06,758
+A ripening banana, and a plastic bag.
+
+2
+00:00:06,985 --> 00:00:11,103
+Surprisingly, both come from the same kind of molecule:
+
+3
+00:00:11,103 --> 00:00:12,112
+an alkene.
+
+4
+00:00:12,339 --> 00:00:16,653
+Alkenes have at least one carbon–carbon double bond,
+
+5
+00:00:16,653 --> 00:00:19,717
+and their general formula is CₙH₂ₙ.
+
+6
+00:00:19,945 --> 00:00:22,055
+Ethene is the simplest.
+
+7
+00:00:22,282 --> 00:00:24,886
+That one extra bond makes alkenes
+
+8
+00:00:24,886 --> 00:00:27,436
+far more reactive than alkanes.
+
+9
+00:00:29,255 --> 00:00:33,433
+Each carbon in the double bond is sp² hybridised,
+
+10
+00:00:33,433 --> 00:00:38,430
+with three sigma bonds in a flat plane, 120 degrees apart.
+
+11
+00:00:38,657 --> 00:00:41,820
+The fourth electron sits in a p orbital,
+
+12
+00:00:41,820 --> 00:00:45,067
+and the sideways overlap makes the pi bond,
+
+13
+00:00:45,067 --> 00:00:47,878
+a cloud above and below the plane.
+
+14
+00:00:48,105 --> 00:00:51,812
+To rotate a double bond you would have to break the pi bond,
+
+15
+00:00:51,812 --> 00:00:53,210
+so it cannot twist.
+
+16
+00:00:53,437 --> 00:00:56,162
+That is why but-2-ene has two forms:
+
+17
+00:00:56,162 --> 00:00:59,030
+cis, with both methyls on the same side,
+
+18
+00:00:59,030 --> 00:01:01,356
+and trans, on opposite sides.
+
+19
+00:01:03,175 --> 00:01:07,245
+How are alkenes made? Three routes, all elimination.
+
+20
+00:01:07,472 --> 00:01:11,067
+Heat an alcohol with concentrated sulphuric acid,
+
+21
+00:01:11,067 --> 00:01:12,816
+and water is removed.
+
+22
+00:01:13,044 --> 00:01:17,942
+Heat a haloalkane with alcoholic potassium hydroxide,
+
+23
+00:01:17,942 --> 00:01:19,933
+and HBr is removed.
+
+24
+00:01:20,160 --> 00:01:23,703
+Or treat a vicinal dibromide with zinc dust,
+
+25
+00:01:23,703 --> 00:01:26,731
+and the two bromines are lifted off.
+
+26
+00:01:28,549 --> 00:01:30,064
+Alkenes mostly add.
+
+27
+00:01:30,064 --> 00:01:33,667
+The pi bond opens, and two new sigma bonds form.
+
+28
+00:01:33,895 --> 00:01:37,164
+Hydrogen with a nickel catalyst gives an alkane.
+
+29
+00:01:37,391 --> 00:01:39,285
+Bromine gives a dibromide,
+
+30
+00:01:39,285 --> 00:01:42,670
+which is why orange bromine water turns colourless:
+
+31
+00:01:42,670 --> 00:01:45,631
+it is the classic test for a double bond.
+
+32
+00:01:45,858 --> 00:01:47,905
+Hydrogen halides add too,
+
+33
+00:01:47,905 --> 00:01:52,539
+and so does water with an acid catalyst, giving an alcohol.
+
+34
+00:01:54,357 --> 00:01:57,674
+With an unsymmetrical alkene like propene,
+
+35
+00:01:57,674 --> 00:01:59,675
+which way does HBr add?
+
+36
+00:01:59,903 --> 00:02:01,392
+Markovnikov's rule:
+
+37
+00:02:01,392 --> 00:02:03,556
+the hydrogen goes to the carbon
+
+38
+00:02:03,556 --> 00:02:06,016
+that already has more hydrogens.
+
+39
+00:02:06,244 --> 00:02:08,719
+The reason is the carbocation.
+
+40
+00:02:08,946 --> 00:02:11,131
+If H⁺ adds to the CH₂ end,
+
+41
+00:02:11,131 --> 00:02:14,695
+the positive charge sits on the middle carbon,
+
+42
+00:02:14,695 --> 00:02:16,592
+a secondary carbocation,
+
+43
+00:02:16,592 --> 00:02:19,929
+which is stabilised by two alkyl groups.
+
+44
+00:02:20,156 --> 00:02:23,244
+The other route gives a primary carbocation,
+
+45
+00:02:23,244 --> 00:02:25,242
+which is much less stable.
+
+46
+00:02:25,469 --> 00:02:28,478
+So bromide attacks the middle carbon,
+
+47
+00:02:28,478 --> 00:02:31,805
+and 2-bromopropane is the major product.
+
+48
+00:02:33,623 --> 00:02:36,939
+But add a peroxide, and the result flips.
+
+49
+00:02:37,166 --> 00:02:40,990
+This is the peroxide effect, or Kharasch effect.
+
+50
+00:02:41,217 --> 00:02:44,225
+Now the mechanism is a free-radical chain.
+
+51
+00:02:44,453 --> 00:02:47,358
+A bromine radical attacks the CH₂ end,
+
+52
+00:02:47,358 --> 00:02:51,420
+because that makes the more stable secondary radical.
+
+53
+00:02:51,647 --> 00:02:54,431
+It then takes a hydrogen from HBr,
+
+54
+00:02:54,431 --> 00:02:58,515
+giving 1-bromopropane and a fresh bromine radical.
+
+55
+00:02:58,742 --> 00:03:03,727
+Remember: this anti-Markovnikov addition happens only
+
+56
+00:03:03,727 --> 00:03:06,649
+with HBr, not with HCl or HI.
+
+57
+00:03:08,467 --> 00:03:10,002
+Two more reactions.
+
+58
+00:03:10,229 --> 00:03:12,266
+Ozone cuts the double bond,
+
+59
+00:03:12,266 --> 00:03:14,778
+and the carbonyl compounds that form
+
+60
+00:03:14,778 --> 00:03:17,245
+show exactly where the bond was.
+
+61
+00:03:17,473 --> 00:03:19,989
+And under pressure with a catalyst,
+
+62
+00:03:19,989 --> 00:03:23,587
+thousands of ethene molecules join into polythene.
+
+63
+00:03:25,405 --> 00:03:27,045
+So: alkenes add,
+
+64
+00:03:27,045 --> 00:03:31,378
+hydrogen goes to the carbon with more hydrogens,
+
+65
+00:03:31,378 --> 00:03:35,143
+and peroxide reverses it, for HBr only.
+
+66
+00:03:35,370 --> 00:03:36,975
+Next, a triple bond.
+

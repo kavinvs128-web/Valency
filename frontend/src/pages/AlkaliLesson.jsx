@@ -12,7 +12,7 @@ import { MiniQuiz, TrueFalse, Flashcards, QuizPage } from "../components/hydroge
 import { HeroShells, SBlockTable, ElectronStripper, TrendExplorer, AnomalyCards } from "../components/alkali/ElementWidgets.jsx";
 import { FlameLab, FlameGame, WaterTank, MineralExplorer, ElectrolysisCell } from "../components/alkali/ReactionWidgets.jsx";
 import {
-  SodiumShelf, BakingSoda, CompoundCards, LimeCycle, PlasterSet, CalciumTable, NameMatch, BioMap, ChartBuilder,
+  SodiumShelf, BakingSoda, CompoundCards, LimeCycle, PlasterSet, SulphateUses, CalciumTable, NameMatch, BioMap, ChartBuilder,
 } from "../components/alkali/CompoundWidgets.jsx";
 
 const Img = (props) => <Figure folder="alkali" {...props} />;
@@ -279,6 +279,8 @@ export default function AlkaliLesson({ onBack, onViewBeyond, darkMode = true }) 
           <LimeCycle />
           <h3>How plaster sets</h3>
           <PlasterSet />
+          <h3>Uses of gypsum and plaster of Paris</h3>
+          <SulphateUses />
           <h3>Name it!</h3>
           <NameMatch />
           <Img file="alkali-lime-cycle.webp" alt="Limestone, quicklime and slaked lime cycle" caption="The lime cycle" />

@@ -1,4 +1,6 @@
-const API = "http://localhost:4000/api/auth";
+import { API_URL } from "./config";
+
+const API = `${API_URL}/api/auth`;
 
 // CREATE ACCOUNT
 export async function createAccount(data) {

@@ -11,6 +11,7 @@ import {
   EyeOff,
 } from "lucide-react";
 import "../styles/QuantumMechanics.css";
+import LessonPlayer from "../components/LessonPlayer";
 
 /* ---------- helpers ---------- */
 
@@ -53,7 +54,7 @@ const objectives = [
   "Calculate radial, angular and total nodes.",
   "Understand s, p, d and f orbital shapes and orientations.",
   "Write electronic configurations using Aufbau, Pauli and Hund rules.",
-  "Use simple hydrogen-like formulas for orbital energy and radius.",
+  "Apply simplified hydrogenic approximations to determine the orbital energy and radius.",
   "Connect the topic with daily life, higher education, industry and careers.",
 ];
 
@@ -66,7 +67,7 @@ const models = [
 ];
 
 const shapeInfo = {
-  s: { orbs: 1, e: 2, shape: "Spherical", text: "The same in every direction — a sphere that grows larger as n increases." },
+  s: { orbs: 1, e: 2, shape: "Spherical", text: "The orientation is same in all direction — a sphere that grows larger as n increases." },
   p: { orbs: 3, e: 6, shape: "Dumbbell", text: "Dumbbell-shaped with three orientations along the x, y and z axes." },
   d: { orbs: 5, e: 10, shape: "Mostly four-lobed", text: "Five orbitals, mostly four-lobed shapes in different orientations." },
   f: { orbs: 7, e: 14, shape: "Complex", text: "Seven orbitals with even more complex, many-lobed shapes." },
@@ -211,10 +212,7 @@ function VideoBlock({ title, desc, file }) {
       <h3>{title}</h3>
       <p>{desc}</p>
       <div className="qm-video-wrap">
-        <video className="qm-video" controls playsInline preload="metadata">
-          <source src={encodeURI(`/Videos/${file}`)} type="video/mp4" />
-          Your browser does not support the video tag.
-        </video>
+        <LessonPlayer file={file} title={title} className="qm-video" />
       </div>
     </div>
   );
@@ -404,12 +402,77 @@ function Lobe({ a, off = 58, rx = 56, ry = 34, c }) {
   );
 }
 
+/* ----- 3D view of the p and d orbitals -----
+   The three axes are seen from slightly above and to the side:
+   z points up, y points right, x comes towards the viewer (down-left).
+   Every lobe is placed from its real 3D direction, so each orbital lies along the axis (or between the
+   two axes) that its name says, and the labels on the axes always match the picture. */
+const YAW = (38 * Math.PI) / 180;
+const PITCH = (36 * Math.PI) / 180;
+const AXIS_LEN = 120;
+const H = Math.SQRT1_2;
+
+// x = horizontal (right), y = vertical (up), z = diagonal depth (down-left)
+function project([x, y, z]) {
+  const sx = x - z * Math.cos(YAW);
+  const up = y - z * Math.sin(YAW);
+  const out = z;
+  return { sx, sy: -up, out };
+}
+
+const AXES = [
+  { name: "x", dir: [1, 0, 0] },
+  { name: "y", dir: [0, 1, 0] },
+  { name: "z", dir: [0, 0, 1], dashed: true },
+];
+
+// Each lobe: [direction from the nucleus, colour]. r = positive phase (red), b = negative phase (blue).
+const P_LOBES = {
+  px: [[[1, 0, 0], "r"], [[-1, 0, 0], "b"]],
+  py: [[[0, 1, 0], "r"], [[0, -1, 0], "b"]],
+  pz: [[[0, 0, 1], "r"], [[0, 0, -1], "b"]],
+};
+const D_LOBES = {
+  dxy: [[[H, H, 0], "r"], [[-H, -H, 0], "r"], [[H, -H, 0], "b"], [[-H, H, 0], "b"]],
+  dyz: [[[0, H, H], "r"], [[0, -H, -H], "r"], [[0, H, -H], "b"], [[0, -H, H], "b"]],
+  dzx: [[[H, 0, H], "r"], [[-H, 0, -H], "r"], [[H, 0, -H], "b"], [[-H, 0, H], "b"]],
+  dx2: [[[1, 0, 0], "r"], [[-1, 0, 0], "r"], [[0, 1, 0], "b"], [[0, -1, 0], "b"]],
+};
+
+// One lobe drawn as the outline of an egg-shaped 3D blob seen from the side:
+// a lobe pointing at the viewer looks rounder, a lobe pointing across the screen looks longer.
+function Lobe3D({ dir, c, off = 58, rx = 56, ry = 34 }) {
+  const { sx, sy } = project(dir);
+  const len = Math.hypot(sx, sy);
+  const angle = (Math.atan2(sy, sx) * 180) / Math.PI;
+  const cx = 150 + off * sx;
+  const cy = 150 + off * sy;
+  const rxView = Math.sqrt((rx * len) ** 2 + (ry ** 2) * Math.max(0, 1 - len * len));
+  return (
+    <ellipse
+      cx={cx}
+      cy={cy}
+      rx={rxView}
+      ry={ry}
+      fill={c === "r" ? "url(#qmRed)" : "url(#qmBlue)"}
+      opacity="0.93"
+      transform={`rotate(${angle} ${cx} ${cy})`}
+    />
+  );
+}
+
+// Draw the far lobes first so the near lobes sit on top of them.
+function Lobes3D({ list, ...size }) {
+  return [...list]
+    .sort((a, b) => project(a[0]).out - project(b[0]).out)
+    .map(([dir, c], i) => <Lobe3D key={i} dir={dir} c={c} {...size} />);
+}
+
 function OrbitalShapes() {
   const [kind, setKind] = useState("p");
   const [pOr, setPOr] = useState("px");
   const [dOr, setDOr] = useState("dxy");
   const info = shapeInfo[kind];
-  const pRot = { px: 0, py: -38, pz: 90 }[pOr];
 
   let body;
   if (kind === "s") {
@@ -421,27 +484,24 @@ function OrbitalShapes() {
     );
   } else if (kind === "p") {
     body = (
-      <g className="qm-lobe-rot" style={{ transform: `rotate(${pRot}deg)` }}>
-        <Lobe a={0} c="r" />
-        <Lobe a={180} c="b" />
+      <g key={pOr} className="qm-orb-in">
+        <Lobes3D list={P_LOBES[pOr]} />
       </g>
     );
   } else if (kind === "d") {
     if (dOr === "dz2") {
+      // two positive lobes along z, with a negative ring around the nucleus in the xy plane
       body = (
-        <g>
-          <ellipse cx="150" cy="150" rx="54" ry="16" fill="url(#qmBlue)" opacity="0.9" />
-          <Lobe a={90} off={62} rx={58} ry={28} c="r" />
-          <Lobe a={270} off={62} rx={58} ry={28} c="r" />
+        <g key={dOr} className="qm-orb-in">
+          <Lobe3D dir={[0, 0, -1]} c="r" off={62} rx={58} ry={28} />
+          <ellipse cx="150" cy="150" rx="54" ry={54 * Math.sin(PITCH)} fill="none" stroke="url(#qmBlue)" strokeWidth="18" opacity="0.92" />
+          <Lobe3D dir={[0, 0, 1]} c="r" off={62} rx={58} ry={28} />
         </g>
       );
     } else {
       body = (
-        <g className="qm-lobe-rot" style={{ transform: `rotate(${dOr === "dxy" ? 0 : 45}deg)` }}>
-          <Lobe a={45} off={62} rx={50} ry={24} c="r" />
-          <Lobe a={135} off={62} rx={50} ry={24} c="b" />
-          <Lobe a={225} off={62} rx={50} ry={24} c="r" />
-          <Lobe a={315} off={62} rx={50} ry={24} c="b" />
+        <g key={dOr} className="qm-orb-in">
+          <Lobes3D list={D_LOBES[dOr]} off={62} rx={50} ry={24} />
         </g>
       );
     }
@@ -477,12 +537,27 @@ function OrbitalShapes() {
               </radialGradient>
             </defs>
             <g stroke="rgba(148,163,184,.4)" strokeWidth="1.5">
-              <line x1="150" y1="14" x2="150" y2="286" />
-              <line x1="14" y1="150" x2="286" y2="150" />
-              <line x1="50" y1="250" x2="250" y2="50" strokeDasharray="4 5" />
+              {AXES.map(({ name, dir, dashed }) => {
+                const { sx, sy } = project(dir);
+                return (
+                  <line
+                    key={name}
+                    x1={150 - AXIS_LEN * sx} y1={150 - AXIS_LEN * sy}
+                    x2={150 + AXIS_LEN * sx} y2={150 + AXIS_LEN * sy}
+                    strokeDasharray={dashed ? "4 5" : undefined}
+                  />
+                );
+              })}
             </g>
-            <g fill="#94a3b8" fontSize="13" fontFamily="JetBrains Mono, monospace">
-              <text x="156" y="22">z</text><text x="270" y="144">y</text><text x="40" y="262">x</text>
+            {/* each label sits just past the positive end of its own axis */}
+            <g fill="#94a3b8" fontSize="13" fontFamily="JetBrains Mono, monospace" textAnchor="middle" dominantBaseline="central">
+              {AXES.map(({ name, dir }) => {
+                const { sx, sy } = project(dir);
+                const len = Math.hypot(sx, sy);
+                return (
+                  <text key={name} x={150 + AXIS_LEN * sx + (14 * sx) / len} y={150 + AXIS_LEN * sy + (14 * sy) / len}>{name}</text>
+                );
+              })}
             </g>
             <g className="qm-shape-g">{body}</g>
             <circle cx="150" cy="150" r="4" fill="#fde68a" />
@@ -500,7 +575,7 @@ function OrbitalShapes() {
           )}
           {kind === "d" && (
             <div className="qm-ctl-chips" style={{ marginBottom: 14 }}>
-              {[["dxy", <>d<sub>xy</sub></>], ["dx2", <>d<sub>x²−y²</sub></>], ["dz2", <>d<sub>z²</sub></>]].map(([id, lb]) => (
+              {[["dxy", <>d<sub>xy</sub></>], ["dyz", <>d<sub>yz</sub></>], ["dzx", <>d<sub>zx</sub></>], ["dx2", <>d<sub>x²−y²</sub></>], ["dz2", <>d<sub>z²</sub></>]].map(([id, lb]) => (
                 <button key={id} className={`qm-chipbtn${dOr === id ? " active" : ""}`} onClick={() => setDOr(id)}>{lb}</button>
               ))}
             </div>
@@ -513,7 +588,6 @@ function OrbitalShapes() {
             <span><i style={{ background: "#ef4444" }} />positive phase</span>
             <span><i style={{ background: "#3b82f6" }} />negative phase</span>
           </div>
-          {kind === "d" && <p style={{ fontSize: 17, marginTop: 12, color: "var(--dim)" }}>Showing 3 of the 5 d orientations.</p>}
         </div>
       </div>
     </div>
@@ -1139,7 +1213,7 @@ function HigherEdMap() {
 
 /* ---------- main component ---------- */
 
-export default function QuantumMechanics({ onBack, darkMode = true }) {
+export default function QuantumMechanics({ onBack, onViewBeyond, darkMode = true }) {
   const [activeNav, setActiveNav] = useState("qm-hero");
   const [progress, setProgress] = useState(0);
   const [showQuiz, setShowQuiz] = useState(false);
@@ -1268,7 +1342,7 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
           <SectionHead num="2" tag="The story so far" title="Atomic models — why quantum mechanics?" />
           <p>Each model fixed a problem with the one before it. Tap a scientist to see their idea.</p>
           <ModelTimeline />
-          <Figure src="atomic-models-timeline.webp" alt="Timeline of atomic models from Dalton to the quantum model" caption="Fig 1 · Atomic models timeline" onZoom={setZoom} />
+          <Figure src="atomic-models-timeline.webp" alt="Timeline of atomic models from Dalton to the quantum model"  onZoom={setZoom} />
           <div className="qm-callout">
             <div className="qm-callout-label">Key distinction</div>
             <p>An <b>orbit</b> is a definite path in the old Bohr model; an <b>orbital</b> is a region of high probability of finding an electron.</p>
@@ -1290,7 +1364,7 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
               </tbody>
             </table>
           </div>
-          <Figure src="shell-subshell-orbital.webp" alt="The n = 3 shell contains 3s, 3p and 3d subshells" caption="Fig 2 · Shell, subshell and orbital (n = 3)" onZoom={setZoom} />
+          <Figure src="shell-subshell-orbital.webp" alt="The n = 3 shell contains 3s, 3p and 3d subshells"  onZoom={setZoom} />
         </section>
 
         {/* 4. Four quantum numbers */}
@@ -1307,7 +1381,7 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
               </tbody>
             </table>
           </div>
-          <Figure src="electron-address.webp" alt="Electron address: city, street, house and direction for n, l, ml and ms" caption="Fig 3 · The electron address — city → street → house → direction" onZoom={setZoom} />
+          <Figure src="electron-address.webp" alt="Electron address: city, street, house and direction for n, l, ml and ms"  onZoom={setZoom} />
           <h3>Build an electron's address</h3>
           <p>Choose the four numbers. Notice how l is limited by n, and m<sub>l</sub> by l.</p>
           <QuantumExplorer />
@@ -1356,7 +1430,7 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
         {/* 6. Orbital shapes */}
         <section className="qm-section qm-reveal" id="qm-sec-shapes">
           <SectionHead num="6" tag="See the clouds" title="Orbital shapes and orientation" />
-          <p><b>s:</b> spherical, 1 orbital. <b>p:</b> dumbbell-shaped, 3 orientations: p<sub>x</sub>, p<sub>y</sub>, p<sub>z</sub>. <b>d:</b> 5 orbitals, mostly four-lobed shapes. <b>f:</b> 7 orbitals with more complex shapes.</p>
+          <p><b>s:</b> spherical, 1- orbital. <b>p:</b> dumbbell-shaped, 3 - orientations: p<sub>x</sub>, p<sub>y</sub>, p<sub>z</sub>.<br></br> <b>d:</b> 5 - orbitals (d<sub>xy</sub>,d<sub>yz</sub>,d<sub>zx</sub>,d<sub>x<sup>2</sup>−y<sup>2</sup></sub>,d<sub>z<sup>2</sup></sub> ). <b>f:</b> 7 - orbitals with more complex shapes.</p>
           <OrbitalShapes />
           <div className="qm-table-wrap">
             <table className="qm-table">
@@ -1398,7 +1472,7 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
               </tbody>
             </table>
           </div>
-          <Figure src="nodes-in-orbitals.webp" alt="2s radial node and 2p angular node" caption="Fig 5 · Nodes in atomic orbitals — 2s (radial) and 2p (angular)" onZoom={setZoom} />
+          <Figure src="nodes-in-orbitals.webp" alt="2s radial node and 2p angular node"  onZoom={setZoom} />
         </section>
 
         {/* 8. Electronic configuration */}
@@ -1418,9 +1492,9 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
               </span>
             ))}
           </div>
-          <Figure src="aufbau-filling-order.webp" alt="Aufbau filling order diagram" caption="Fig 6 · Filling order (Aufbau principle)" onZoom={setZoom} />
+          <Figure src="aufbau-filling-order.webp" alt="Aufbau filling order diagram"  onZoom={setZoom} />
           <h3>Hund's rule in action</h3>
-          <Figure narrow src="hunds-rule.webp" alt="Hund's rule for nitrogen and oxygen" caption="Fig 7 · Hund's rule — N (p³) fills singly; O (p⁴) pairs only after each orbital has one electron" onZoom={setZoom} />
+          <Figure narrow src="hunds-rule.webp" alt="Hund's rule for nitrogen and oxygen"  onZoom={setZoom} />
           <VideoBlock title="Aufbau, Pauli and Hund" desc="Watch electrons fill orbitals following the three rules, step by step." file="Aufbau, Pauli and Hund.mp4" />
           <h3>Build any configuration yourself</h3>
           <p>Pick an element (or drag Z) and press <b>Fill electrons</b> — each electron explains which rule placed it.</p>
@@ -1451,13 +1525,13 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
           </div>
           <div className="qm-callout purple">
             <div className="qm-callout-label">Example</div>
-            <p>H at n = 2: E = −13.6(1)² / 2² = <b>−3.40 eV</b></p>
+            <p>Hydrogen(H) at n = 2: E = −13.6(1)² / 2² = <b>−3.40 eV</b></p>
           </div>
           <div className="qm-callout">
             <div className="qm-callout-label">Important</div>
             <p>This simple equation is exact for hydrogen-like one-electron species, not an exact multi-electron formula.</p>
           </div>
-          <Figure src="hydrogen-energy-levels.webp" alt="Hydrogen energy level diagram" caption="Fig 8 · Hydrogen energy levels — closer together as n increases" onZoom={setZoom} />
+          <Figure src="hydrogen-energy-levels.webp" alt="Hydrogen energy level diagram"  onZoom={setZoom} />
           <h3>Make the electron jump</h3>
           <EnergyJump />
           <VideoBlock title="Energy Jump" desc="See an electron jump between energy levels and give out or take in light." file="Energy Jump.mp4" />
@@ -1467,13 +1541,13 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
         <section className="qm-section qm-reveal" id="qm-sec-radius">
           <SectionHead num="10" tag="Hydrogen-like species" title="Orbital radius" />
           <div className="qm-formula-grid">
-            <div className="qm-formula-card c"><div className="lbl">Radius of orbit n</div><div className="f">r<sub>n</sub> = a<sub>0</sub> n² / Z</div><div className="s">a<sub>0</sub> = 0.529 Å (≈ 5.29 × 10⁻¹¹ m)</div></div>
+            <div className="qm-formula-card c"><div className="lbl">Radius of orbit </div><div className="f">r<sub>n</sub> = a<sub>0</sub> n² / Z</div><div className="s">a<sub>0</sub> = 0.529 Å (≈ 5.29 × 10⁻¹¹ m)</div></div>
           </div>
           <div className="qm-callout purple">
             <div className="qm-callout-label">Examples</div>
-            <p>H at n = 2: r = 0.529 × 4 = <b>2.116 Å</b> &nbsp;·&nbsp; He⁺ at n = 2: r = 0.529 × 4 / 2 = <b>1.058 Å</b></p>
+            <p>Hydrgen(H) at n = 2: r = 0.529 × 4 = <b>2.116 Å</b> &nbsp;·&nbsp; <br></br>He⁺ at n = 2: r = 0.529 × 4 / 2 = <b>1.058 Å</b></p>
           </div>
-          <Figure src="atomic-radius-hydrogen.webp" alt="Hydrogen orbit radii for n = 1, 2 and 3" caption="Fig 9 · Atomic radius of hydrogen — r ∝ n²" onZoom={setZoom} />
+          <Figure src="atomic-radius-hydrogen.webp" alt="Hydrogen orbit radii for n = 1, 2 and 3"  onZoom={setZoom} />
           <h3>Explore the radii</h3>
           <RadiusRings />
         </section>
@@ -1546,6 +1620,16 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
               <div className="qm-global-item" key={g.t}><span className="qm-global-ic">{g.i}</span><p>{g.t}</p></div>
             ))}
           </div>
+          {onViewBeyond && (
+            <div className="qm-beyond-card">
+              <div className="qm-beyond-icon">🧭</div>
+              <div className="qm-beyond-body">
+                <h3>Beyond the Bond</h3>
+                <p>See the full roadmap after Class 12 — courses, entrance exams, jobs in India and abroad, industries and skills linked to quantum mechanics. Every figure carries a verification tag.</p>
+                <button className="qm-btn" onClick={onViewBeyond}>Explore careers <ArrowRight size={18} /></button>
+              </div>
+            </div>
+          )}
         </section>
 
         {/* 18. Practice */}
@@ -1581,7 +1665,6 @@ export default function QuantumMechanics({ onBack, darkMode = true }) {
             ))}
           </div>
           <div className="qm-teacher">
-            <p>Teacher note: The energy and radius equations are hydrogen-like formulas. Multi-electron atoms require fuller quantum-mechanical treatment because electron–electron interactions affect orbital energies.</p>
           </div>
         </section>
 

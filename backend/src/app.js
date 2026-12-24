@@ -8,11 +8,17 @@ const authRoutes = require('./routes/auth.routes');
 const googleAuthRoutes = require('./routes/auth');
 const attemptsRoutes = require('./routes/attempts.routes');
 const aiRoutes = require('./routes/ai.routes');
+const { allowedOrigins } = require('./config/urls');
 
 
 function createApp() {
 
   const app = express();
+
+  // Behind a host's proxy (Render sets RENDER), take the visitor's address from the proxy.
+  // Without this every student looks like one visitor and they all share one request limit.
+  const proxies = Number(process.env.TRUST_PROXY || (process.env.RENDER ? 1 : 0));
+  if (proxies > 0) app.set('trust proxy', proxies);
 
 
   // Security
@@ -26,14 +32,7 @@ function createApp() {
   // FIXED CORS
   app.use(
   cors({
-    origin: [
-      "http://localhost:5173",
-      "http://127.0.0.1:5173",
-      "http://127.0.0.1:5500",
-      "http://localhost:5500",
-      "http://127.0.0.1:8080",
-      "http://localhost:8080"
-    ],
+    origin: allowedOrigins(),
     methods: ["GET", "POST", "PUT", "DELETE"],
     allowedHeaders: ["Content-Type", "Authorization"],
     credentials: true
@@ -58,7 +57,9 @@ function createApp() {
   app.use(
     rateLimit({
       windowMs:15*60*1000,
-      limit:200,
+      // A whole class can share one school network, so this is generous.
+      // Wrong passwords have their own stricter limit in routes/auth.routes.js.
+      limit:Number(process.env.RATE_LIMIT_PER_15_MIN) || 1000,
       standardHeaders:true,
       legacyHeaders:false
     })

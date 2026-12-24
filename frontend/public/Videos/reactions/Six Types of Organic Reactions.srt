@@ -1,0 +1,260 @@
+1
+00:00:03,955 --> 00:00:06,426
+There are hundreds of organic reactions,
+
+2
+00:00:06,426 --> 00:00:08,078
+but only a few patterns.
+
+3
+00:00:08,305 --> 00:00:10,874
+For any equation, ask one question:
+
+4
+00:00:10,874 --> 00:00:13,060
+what happened to the pieces?
+
+5
+00:00:13,287 --> 00:00:16,947
+There are six types: substitution, addition,
+
+6
+00:00:16,947 --> 00:00:21,324
+elimination, rearrangement, oxidation and reduction.
+
+7
+00:00:21,551 --> 00:00:24,002
+The first four are about pieces moving.
+
+8
+00:00:24,002 --> 00:00:27,064
+The last two are about counting bonds on carbon.
+
+9
+00:00:28,882 --> 00:00:33,547
+In substitution, one atom or group is replaced by another.
+
+10
+00:00:33,775 --> 00:00:37,378
+Methane reacts with chlorine in ultraviolet light.
+
+11
+00:00:37,378 --> 00:00:40,914
+A chlorine atom takes the place of a hydrogen atom,
+
+12
+00:00:40,914 --> 00:00:44,133
+giving chloromethane and hydrogen chloride.
+
+13
+00:00:44,360 --> 00:00:47,764
+The hydrogen leaves, and the chlorine moves in.
+
+14
+00:00:47,764 --> 00:00:50,917
+The carbon is still joined to four things.
+
+15
+00:00:51,145 --> 00:00:53,110
+Here is another example.
+
+16
+00:00:53,110 --> 00:00:56,036
+Bromoethane reacts with hydroxide ions.
+
+17
+00:00:56,036 --> 00:01:00,360
+The hydroxide replaces the bromine, and we get ethanol.
+
+18
+00:01:00,587 --> 00:01:03,783
+Because one group takes the place of another,
+
+19
+00:01:03,783 --> 00:01:05,606
+both are substitutions.
+
+20
+00:01:07,425 --> 00:01:11,545
+In addition, pieces join across a double or triple bond.
+
+21
+00:01:11,772 --> 00:01:15,646
+Ethene reacts with bromine. The double bond opens,
+
+22
+00:01:15,646 --> 00:01:19,018
+and one bromine atom attaches to each carbon.
+
+23
+00:01:19,018 --> 00:01:21,517
+We get one, two dibromoethane.
+
+24
+00:01:21,745 --> 00:01:23,916
+Ethene also adds hydrogen,
+
+25
+00:01:23,916 --> 00:01:27,160
+with a nickel catalyst, to give ethane.
+
+26
+00:01:27,387 --> 00:01:32,075
+The multiple bond is used up, and two molecules become one.
+
+27
+00:01:33,893 --> 00:01:37,021
+Elimination is the opposite of addition.
+
+28
+00:01:37,021 --> 00:01:40,094
+Pieces leave, and a double bond forms.
+
+29
+00:01:40,321 --> 00:01:44,485
+When ethanol is heated with concentrated sulphuric acid,
+
+30
+00:01:44,485 --> 00:01:45,842
+it loses water.
+
+31
+00:01:46,069 --> 00:01:48,695
+A hydrogen leaves from one carbon,
+
+32
+00:01:48,695 --> 00:01:51,684
+and OH leaves from the carbon next to it.
+
+33
+00:01:51,684 --> 00:01:53,761
+Together they make water.
+
+34
+00:01:53,988 --> 00:01:58,017
+The two carbons are left with a double bond. We get ethene.
+
+35
+00:01:58,245 --> 00:02:00,199
+One molecule becomes two.
+
+36
+00:02:00,199 --> 00:02:04,062
+A small molecule leaves, and a double bond appears.
+
+37
+00:02:05,880 --> 00:02:07,365
+In rearrangement,
+
+38
+00:02:07,365 --> 00:02:09,539
+a piece moves from one place
+
+39
+00:02:09,539 --> 00:02:12,539
+to another inside the same molecule.
+
+40
+00:02:12,766 --> 00:02:14,774
+Carbocations often do this.
+
+41
+00:02:14,774 --> 00:02:17,112
+Take a primary carbocation next to
+
+42
+00:02:17,112 --> 00:02:19,344
+a carbon that has a hydrogen.
+
+43
+00:02:19,571 --> 00:02:23,513
+A hydrogen, together with its bonding pair of electrons,
+
+44
+00:02:23,513 --> 00:02:25,850
+slides to the neighbouring carbon.
+
+45
+00:02:25,850 --> 00:02:28,214
+This is called a hydride shift.
+
+46
+00:02:28,441 --> 00:02:32,030
+The positive charge ends up on the neighbouring carbon,
+
+47
+00:02:32,030 --> 00:02:33,201
+which is tertiary.
+
+48
+00:02:33,201 --> 00:02:36,079
+And a tertiary carbocation is more stable.
+
+49
+00:02:36,306 --> 00:02:40,507
+No atoms are lost or gained. Only the connections change.
+
+50
+00:02:42,325 --> 00:02:45,223
+Oxidation and reduction in organic chemistry
+
+51
+00:02:45,223 --> 00:02:47,904
+are judged by counting bonds on carbon.
+
+52
+00:02:48,131 --> 00:02:53,182
+Look at ethanol, ethanal, and ethanoic acid.
+
+53
+00:02:53,182 --> 00:02:56,239
+On the carbon that changes,
+
+54
+00:02:56,239 --> 00:03:01,045
+ethanol has one C–O bond and two C–H bonds.
+
+55
+00:03:01,045 --> 00:03:05,849
+Ethanal has two C–O bonds and one C–H bond.
+
+56
+00:03:05,849 --> 00:03:11,755
+Ethanoic acid has three C–O bonds and no C–H bonds.
+
+57
+00:03:11,983 --> 00:03:18,339
+More C–O bonds, or fewer C–H bonds, is oxidation.
+
+58
+00:03:18,566 --> 00:03:25,680
+Going down is reduction: more C–H bonds, or fewer C–O bonds.
+
+59
+00:03:25,907 --> 00:03:28,747
+Ethene plus hydrogen gives ethane.
+
+60
+00:03:28,747 --> 00:03:32,992
+The carbons gain C–H bonds, so that is a reduction.
+
+61
+00:03:34,810 --> 00:03:36,739
+Let us remember the key points.
+
+62
+00:03:36,966 --> 00:03:38,807
+Substitution, addition,
+
+63
+00:03:38,807 --> 00:03:42,942
+elimination and rearrangement are about pieces moving.
+
+64
+00:03:43,169 --> 00:03:49,332
+Oxidation means more C–O bonds, or fewer C–H bonds.
+
+65
+00:03:49,559 --> 00:03:55,350
+And reduction means more C–H bonds, or fewer C–O bonds.
+

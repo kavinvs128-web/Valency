@@ -1,0 +1,180 @@
+1
+00:00:03,955 --> 00:00:06,145
+Osmosis is the movement of
+
+2
+00:00:06,145 --> 00:00:09,566
+solvent through a semipermeable membrane.
+
+3
+00:00:09,794 --> 00:00:14,146
+It goes from the dilute solution, or pure solvent,
+
+4
+00:00:14,146 --> 00:00:17,681
+towards the more concentrated solution.
+
+5
+00:00:17,908 --> 00:00:21,869
+Small water molecules pass through the membrane,
+
+6
+00:00:21,869 --> 00:00:25,218
+but the larger solute particles cannot.
+
+7
+00:00:25,445 --> 00:00:28,769
+So the concentrated side gains water,
+
+8
+00:00:28,769 --> 00:00:30,758
+and its level rises.
+
+9
+00:00:32,576 --> 00:00:35,721
+A living cell behaves in the same way.
+
+10
+00:00:35,948 --> 00:00:40,822
+In pure water, water enters the cell, and it swells.
+
+11
+00:00:41,049 --> 00:00:43,434
+In a strong salt solution,
+
+12
+00:00:43,434 --> 00:00:46,907
+water leaves the cell, and it shrinks.
+
+13
+00:00:47,135 --> 00:00:50,306
+In a solution of equal concentration,
+
+14
+00:00:50,306 --> 00:00:52,610
+there is no net movement.
+
+15
+00:00:52,837 --> 00:00:57,282
+That is why a saline drip is made 0.9 percent,
+
+16
+00:00:57,282 --> 00:00:59,343
+to match our blood.
+
+17
+00:01:01,161 --> 00:01:04,815
+A shrivelled raisin dropped in water swells up.
+
+18
+00:01:05,043 --> 00:01:08,065
+Its skin is a semipermeable membrane,
+
+19
+00:01:08,065 --> 00:01:12,164
+and water flows into the more concentrated raisin.
+
+20
+00:01:12,391 --> 00:01:16,231
+Pickles and jam use the same idea: strong
+
+21
+00:01:16,231 --> 00:01:20,249
+salt or sugar draws water out of microbes.
+
+22
+00:01:22,067 --> 00:01:25,372
+Osmotic pressure is the minimum external
+
+23
+00:01:25,372 --> 00:01:28,149
+pressure needed to stop osmosis.
+
+24
+00:01:28,376 --> 00:01:35,755
+It is given by π = CRT, where C is the molar concentration,
+
+25
+00:01:35,755 --> 00:01:40,085
+R is 0.08206, and T is in kelvin.
+
+26
+00:01:40,313 --> 00:01:47,368
+For a 0.10 molar solution at 300 kelvin,
+
+27
+00:01:47,368 --> 00:01:51,984
+π = 0.10 × 0.08206 × 300.
+
+28
+00:01:52,211 --> 00:01:56,249
+That is about 2.46 atmospheres.
+
+29
+00:01:58,067 --> 00:02:00,766
+Now apply a pressure greater than
+
+30
+00:02:00,766 --> 00:02:04,235
+the osmotic pressure on the solution side.
+
+31
+00:02:04,462 --> 00:02:08,549
+The flow reverses, and solvent is pushed out
+
+32
+00:02:08,549 --> 00:02:12,904
+through the membrane. This is reverse osmosis.
+
+33
+00:02:13,131 --> 00:02:17,776
+The salts are left behind, and pure water comes out.
+
+34
+00:02:19,595 --> 00:02:23,159
+Seawater has an osmotic pressure of
+
+35
+00:02:23,159 --> 00:02:26,244
+roughly 25 to 30 atmospheres.
+
+36
+00:02:26,471 --> 00:02:31,370
+So a desalination plant applies about 40 atmospheres,
+
+37
+00:02:31,370 --> 00:02:35,477
+which is above that, and makes fresh water.
+
+38
+00:02:35,705 --> 00:02:39,865
+A pressure of only 10 atmospheres would not work,
+
+39
+00:02:39,865 --> 00:02:43,474
+because it is below the osmotic pressure.
+
+40
+00:02:45,292 --> 00:02:47,951
+Let us remember the key points.
+
+41
+00:02:48,178 --> 00:02:50,544
+Osmosis moves solvent from
+
+42
+00:02:50,544 --> 00:02:53,495
+dilute to concentrated solution.
+
+43
+00:02:53,722 --> 00:02:58,380
+Osmotic pressure is given by π = CRT.
+
+44
+00:02:58,607 --> 00:03:01,468
+And reverse osmosis needs a pressure
+
+45
+00:03:01,468 --> 00:03:04,273
+greater than the osmotic pressure.
+

@@ -279,10 +279,10 @@ function QuizView({ test, practice, onExit, onFinish, darkMode = true }) {
     if (secondsLeft <= 0) {
       handleSubmit();
       return;
-    }
+    }10
     const t = setTimeout(() => setSecondsLeft((s) => s - 1), 1000);
     return () => clearTimeout(t);
-    // eslint-disable-next-line react-hooks/exhaustive-deps
+    // s is the latest value from React
   }, [secondsLeft]);
 
   const q = questions[qIndex];
@@ -308,6 +308,7 @@ function QuizView({ test, practice, onExit, onFinish, darkMode = true }) {
               animation: urgent ? "pulse-ring 1s ease-in-out infinite" : "none",
             }}
           >
+            //The effect function remembers secondsLeft from its render.
             ⏱ {formatClock(secondsLeft)}
           </div>
         </div>

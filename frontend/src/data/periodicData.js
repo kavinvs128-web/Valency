@@ -149,7 +149,7 @@ export const models = [
   },
   {
     nm: "Newlands", yr: "Law of Octaves", year: 1864,
-    idea: "When elements were arranged in increasing atomic mass, every eighth element showed similar properties.",
+    idea: "When elements were arranged in increasing atomic mass, every eighth element showed similar properties. (eg: music notes)",
     limit: "Worked reasonably well only for lighter elements; did not leave gaps for undiscovered elements.",
   },
   {

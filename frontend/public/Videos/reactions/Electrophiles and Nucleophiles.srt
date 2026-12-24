@@ -1,0 +1,252 @@
+1
+00:00:03,955 --> 00:00:07,813
+Most organic reactions are an electron pair hand-over.
+
+2
+00:00:08,040 --> 00:00:10,831
+One species gives a pair of electrons.
+
+3
+00:00:10,831 --> 00:00:12,737
+Another species accepts it.
+
+4
+00:00:12,737 --> 00:00:15,960
+And a new covalent bond forms between them.
+
+5
+00:00:16,187 --> 00:00:18,930
+The giver and the taker have names.
+
+6
+00:00:20,748 --> 00:00:23,847
+An electrophile is an electron pair acceptor.
+
+7
+00:00:23,847 --> 00:00:26,071
+The name means electron-lover.
+
+8
+00:00:26,298 --> 00:00:28,118
+It is electron-deficient,
+
+9
+00:00:28,118 --> 00:00:31,195
+so it is attracted to electron-rich places.
+
+10
+00:00:31,422 --> 00:00:36,351
+The hydrogen ion, H⁺, and the nitronium ion,
+
+11
+00:00:36,351 --> 00:00:39,241
+NO₂⁺, are electrophiles.
+
+12
+00:00:39,468 --> 00:00:42,285
+But an electrophile need not be positive.
+
+13
+00:00:42,285 --> 00:00:45,731
+Boron trifluoride and aluminium chloride are neutral,
+
+14
+00:00:45,731 --> 00:00:48,539
+yet they have room for a pair of electrons,
+
+15
+00:00:48,539 --> 00:00:50,745
+so they are electrophiles too.
+
+16
+00:00:50,971 --> 00:00:54,265
+The carbon of a carbonyl group, C double bond O,
+
+17
+00:00:54,265 --> 00:00:55,877
+is also an electrophile,
+
+18
+00:00:55,877 --> 00:00:59,069
+because it carries a partial positive charge.
+
+19
+00:01:00,887 --> 00:01:03,868
+A nucleophile is an electron pair donor.
+
+20
+00:01:03,868 --> 00:01:06,177
+The name means nucleus-lover.
+
+21
+00:01:06,405 --> 00:01:10,237
+It is electron-rich, so it seeks positive centres.
+
+22
+00:01:10,465 --> 00:01:15,729
+Hydroxide, cyanide and chloride ions are nucleophiles,
+
+23
+00:01:15,729 --> 00:01:18,847
+and so are alkoxide ions, RO⁻.
+
+24
+00:01:19,075 --> 00:01:21,795
+A nucleophile can also be neutral.
+
+25
+00:01:21,795 --> 00:01:24,822
+Ammonia and water both have a lone pair,
+
+26
+00:01:24,822 --> 00:01:26,741
+so they are nucleophiles.
+
+27
+00:01:26,741 --> 00:01:31,176
+Molecules with pi electrons can act as nucleophiles too.
+
+28
+00:01:31,404 --> 00:01:32,696
+Ask one question.
+
+29
+00:01:32,696 --> 00:01:36,585
+Does it have a pair to give, or room for a pair to take?
+
+30
+00:01:38,403 --> 00:01:41,364
+Chemists show the hand-over with a curved arrow.
+
+31
+00:01:41,591 --> 00:01:44,336
+The arrow starts at a lone pair or a bond,
+
+32
+00:01:44,336 --> 00:01:45,854
+where the electrons are.
+
+33
+00:01:45,854 --> 00:01:48,872
+And it points to the atom that receives them.
+
+34
+00:01:49,099 --> 00:01:52,155
+Look at ammonia and a hydrogen ion.
+
+35
+00:01:52,155 --> 00:01:56,679
+The lone pair on nitrogen moves to the hydrogen ion.
+
+36
+00:01:56,906 --> 00:02:02,012
+A new N–H bond forms, and we get the ammonium ion, NH₄⁺.
+
+37
+00:02:02,012 --> 00:02:04,453
+Ammonia is the nucleophile,
+
+38
+00:02:04,453 --> 00:02:08,342
+and the hydrogen ion is the electrophile.
+
+39
+00:02:10,160 --> 00:02:14,803
+Now a real reaction: hydroxide ion and bromomethane.
+
+40
+00:02:15,030 --> 00:02:18,313
+Bromine is more electronegative than carbon,
+
+41
+00:02:18,313 --> 00:02:20,271
+so it pulls electrons away.
+
+42
+00:02:20,271 --> 00:02:23,626
+The carbon becomes partly positive, delta plus.
+
+43
+00:02:23,626 --> 00:02:25,742
+That carbon is the target.
+
+44
+00:02:25,969 --> 00:02:29,628
+Hydroxide uses a lone pair to attack the carbon.
+
+45
+00:02:29,628 --> 00:02:32,155
+This is the first curved arrow.
+
+46
+00:02:32,383 --> 00:02:36,521
+As the new C–O bond forms, the carbon–bromine bond breaks,
+
+47
+00:02:36,521 --> 00:02:40,749
+and the pair moves onto bromine. This is the second arrow.
+
+48
+00:02:40,976 --> 00:02:44,073
+The products are methanol and a bromide ion.
+
+49
+00:02:45,891 --> 00:02:48,108
+Where does a nucleophile attack?
+
+50
+00:02:48,108 --> 00:02:50,227
+Look for the delta plus atom.
+
+51
+00:02:50,455 --> 00:02:53,251
+Electronegative atoms such as oxygen,
+
+52
+00:02:53,251 --> 00:02:56,821
+chlorine and bromine pull on the shared electrons.
+
+53
+00:02:56,821 --> 00:02:59,918
+Their carbon partner becomes delta plus.
+
+54
+00:03:00,145 --> 00:03:03,684
+In a C–Br bond, carbon is delta plus.
+
+55
+00:03:03,684 --> 00:03:07,085
+In a C=O group, carbon is delta plus.
+
+56
+00:03:07,085 --> 00:03:12,773
+And in the C–O bond of an alcohol, carbon is delta plus too.
+
+57
+00:03:13,000 --> 00:03:16,150
+That carbon is the target for a nucleophile.
+
+58
+00:03:17,968 --> 00:03:19,897
+Let us remember the key points.
+
+59
+00:03:20,125 --> 00:03:23,160
+An electrophile accepts an electron pair,
+
+60
+00:03:23,160 --> 00:03:25,527
+and a nucleophile donates one.
+
+61
+00:03:25,755 --> 00:03:28,252
+A curved arrow starts at the electrons,
+
+62
+00:03:28,252 --> 00:03:31,017
+and points to the atom that receives them.
+
+63
+00:03:31,245 --> 00:03:34,840
+And a nucleophile attacks the delta plus atom.
+

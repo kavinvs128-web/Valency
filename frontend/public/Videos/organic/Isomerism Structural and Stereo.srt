@@ -1,0 +1,232 @@
+1
+00:00:03,955 --> 00:00:07,305
+Isomers are compounds with the same molecular formula,
+
+2
+00:00:07,305 --> 00:00:09,754
+but a different arrangement of atoms.
+
+3
+00:00:09,981 --> 00:00:15,905
+Ethanol and methoxymethane both have the formula C₂H₆O.
+
+4
+00:00:16,133 --> 00:00:19,819
+Ethanol is a liquid that mixes with water.
+
+5
+00:00:19,819 --> 00:00:22,111
+Methoxymethane is a gas.
+
+6
+00:00:22,337 --> 00:00:25,454
+A different arrangement means different properties.
+
+7
+00:00:27,272 --> 00:00:30,391
+Isomerism has two big families.
+
+8
+00:00:30,618 --> 00:00:32,409
+In structural isomers,
+
+9
+00:00:32,409 --> 00:00:35,717
+the atoms are connected in a different order.
+
+10
+00:00:35,717 --> 00:00:38,523
+There are five kinds: chain, position,
+
+11
+00:00:38,523 --> 00:00:41,627
+functional, metamerism and tautomerism.
+
+12
+00:00:41,855 --> 00:00:45,580
+In stereoisomers, the connections are the same,
+
+13
+00:00:45,580 --> 00:00:49,617
+but the arrangement in three dimensions is different.
+
+14
+00:00:49,617 --> 00:00:52,159
+There are two kinds: geometrical,
+
+15
+00:00:52,159 --> 00:00:55,078
+also called cis–trans, and optical.
+
+16
+00:00:56,896 --> 00:01:01,481
+Chain isomers have different carbon skeletons.
+
+17
+00:01:01,481 --> 00:01:05,777
+Butane and 2-methylpropane are both C₄H₁₀.
+
+18
+00:01:06,005 --> 00:01:11,411
+Position isomers have the same group on different carbons.
+
+19
+00:01:11,411 --> 00:01:15,568
+Propan-1-ol and propan-2-ol are both C₃H₈O.
+
+20
+00:01:15,795 --> 00:01:19,779
+Functional isomers have different functional groups.
+
+21
+00:01:19,779 --> 00:01:23,998
+Ethanol is an alcohol, and methoxymethane is an ether.
+
+22
+00:01:25,816 --> 00:01:28,055
+Metamerism is a special case.
+
+23
+00:01:28,055 --> 00:01:30,788
+The same functional atom has different
+
+24
+00:01:30,788 --> 00:01:32,767
+groups on its two sides.
+
+25
+00:01:32,995 --> 00:01:37,728
+Ethoxyethane has two ethyl groups around the oxygen.
+
+26
+00:01:37,728 --> 00:01:41,892
+Methoxypropane has a methyl and a propyl group.
+
+27
+00:01:41,892 --> 00:01:43,594
+Both are C₄H₁₀O.
+
+28
+00:01:43,821 --> 00:01:47,785
+In tautomerism, two forms change into each other quickly,
+
+29
+00:01:47,785 --> 00:01:49,729
+as a hydrogen atom moves.
+
+30
+00:01:49,956 --> 00:01:53,264
+Propanone, a ketone, and prop-1-en-2-ol,
+
+31
+00:01:53,264 --> 00:01:55,346
+an enol, are tautomers.
+
+32
+00:01:57,165 --> 00:02:00,061
+Stereoisomers have the same connections,
+
+33
+00:02:00,061 --> 00:02:02,375
+but different shapes in space.
+
+34
+00:02:02,602 --> 00:02:05,285
+A single bond rotates freely.
+
+35
+00:02:05,285 --> 00:02:09,926
+But a C=C double bond is locked, and cannot rotate.
+
+36
+00:02:10,154 --> 00:02:13,641
+If each carbon of the double bond has two different groups,
+
+37
+00:02:13,641 --> 00:02:14,818
+two forms exist.
+
+38
+00:02:15,045 --> 00:02:16,382
+In the cis isomer,
+
+39
+00:02:16,382 --> 00:02:19,161
+the two methyl groups are on the same side.
+
+40
+00:02:19,161 --> 00:02:22,483
+In the trans isomer, they are on opposite sides.
+
+41
+00:02:22,710 --> 00:02:26,885
+That is but-2-ene. Propene has no cis–trans isomers,
+
+42
+00:02:26,885 --> 00:02:30,771
+because one carbon has two identical hydrogens.
+
+43
+00:02:32,589 --> 00:02:35,750
+Optical isomerism needs a chiral centre:
+
+44
+00:02:35,750 --> 00:02:39,150
+a carbon that holds four different groups.
+
+45
+00:02:39,377 --> 00:02:41,800
+Lactic acid has one.
+
+46
+00:02:41,800 --> 00:02:47,253
+The carbon holds hydrogen, OH, methyl and COOH.
+
+47
+00:02:47,480 --> 00:02:50,970
+Such a molecule has two forms that are mirror images.
+
+48
+00:02:50,970 --> 00:02:53,702
+They cannot be placed on top of each other,
+
+49
+00:02:53,702 --> 00:02:56,227
+just like your left and right hands.
+
+50
+00:02:56,455 --> 00:02:59,319
+These two forms are called enantiomers.
+
+51
+00:02:59,546 --> 00:03:01,461
+An equal mixture of the two
+
+52
+00:03:01,461 --> 00:03:03,620
+enantiomers is a racemic mixture,
+
+53
+00:03:03,620 --> 00:03:06,769
+and it does not rotate plane polarised light.
+
+54
+00:03:08,587 --> 00:03:10,516
+Let us remember the key points.
+
+55
+00:03:10,744 --> 00:03:14,835
+Isomers share a molecular formula, but not a structure.
+
+56
+00:03:15,062 --> 00:03:18,476
+Structural isomers differ in connections.
+
+57
+00:03:18,476 --> 00:03:21,123
+Stereoisomers differ in space.
+
+58
+00:03:21,350 --> 00:03:24,398
+Look for a locked double bond, or a chiral carbon.
+

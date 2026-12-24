@@ -309,7 +309,7 @@ export default function HydrogenLesson({ onBack, onViewBeyond, darkMode = true }
           <ul className="hy-list">{waterFacts.map((f) => <li key={f}>{f}</li>)}</ul>
           <h3>Why does ice float?</h3>
           <IceVsLiquid />
-          <Figure file="hydrogen-water-structure.webp" alt="Bent, polar water molecule and ice versus liquid water" caption="Structure of water" />
+          
           <h3>Water as a reactant</h3>
           <div className="pc-table-wrap">
             <table className="pc-table">
@@ -383,7 +383,7 @@ export default function HydrogenLesson({ onBack, onViewBeyond, darkMode = true }
           <h3>What it explains</h3>
           <ul className="hy-list">{hbondExplains.map((p) => <li key={p}>{p}</li>)}</ul>
           <Figure file="hydrogen-bonding-water.webp" alt="Hydrogen bonds between water molecules" caption="Hydrogen bonds in water" />
-          <VideoBlock title="Water and Hydrogen Bonding" desc="Why water is bent, polar and so much stickier than its size suggests." file="hydrogen/Water and Hydrogen Bonding.mp4" />
+          
         </section>
 
         {/* 14. Everyday + industrial */}

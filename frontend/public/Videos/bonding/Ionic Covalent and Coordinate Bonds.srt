@@ -1,0 +1,164 @@
+1
+00:00:03,955 --> 00:00:06,704
+A chemical bond is the attractive
+
+2
+00:00:06,704 --> 00:00:09,467
+force that holds atoms together.
+
+3
+00:00:09,695 --> 00:00:14,038
+As two atoms approach, they attract each other,
+
+4
+00:00:14,038 --> 00:00:16,194
+and the energy falls.
+
+5
+00:00:16,421 --> 00:00:19,445
+Then the nuclei begin to repel,
+
+6
+00:00:19,445 --> 00:00:26,078
+and the energy rises again. The lowest point on the curve is the bond.
+
+7
+00:00:26,305 --> 00:00:29,466
+So bonded atoms have lower energy,
+
+8
+00:00:29,466 --> 00:00:33,409
+and are more stable, than separated atoms.
+
+9
+00:00:35,227 --> 00:00:39,231
+The Kossel and Lewis idea explains bonding by
+
+10
+00:00:39,231 --> 00:00:43,326
+the transfer or sharing of valence electrons.
+
+11
+00:00:43,554 --> 00:00:46,226
+A Lewis symbol shows the valence
+
+12
+00:00:46,226 --> 00:00:49,297
+electrons as dots around the symbol.
+
+13
+00:00:49,525 --> 00:00:54,438
+Atoms tend to gain, lose or share electrons until they
+
+14
+00:00:54,438 --> 00:00:59,617
+have eight in the valence shell. This is the octet rule.
+
+15
+00:00:59,845 --> 00:01:03,655
+Hydrogen and helium follow the duplet rule,
+
+16
+00:01:03,655 --> 00:01:05,554
+with two electrons.
+
+17
+00:01:07,372 --> 00:01:11,727
+An ionic bond forms by the transfer of electrons,
+
+18
+00:01:11,727 --> 00:01:15,415
+usually between a metal and a non-metal.
+
+19
+00:01:15,642 --> 00:01:22,859
+Sodium loses one electron to become Na⁺. Chlorine gains it,
+
+20
+00:01:22,859 --> 00:01:24,856
+to become Cl⁻.
+
+21
+00:01:25,084 --> 00:01:27,611
+The opposite charges attract,
+
+22
+00:01:27,611 --> 00:01:31,186
+and the ions pack into a crystal lattice.
+
+23
+00:01:31,414 --> 00:01:39,197
+Ionic compounds have high melting points, and they conduct electricity when molten or dissolved,
+
+24
+00:01:39,197 --> 00:01:41,553
+because the ions can move.
+
+25
+00:01:43,371 --> 00:01:46,134
+A covalent bond forms when two
+
+26
+00:01:46,134 --> 00:01:49,072
+atoms share pairs of electrons.
+
+27
+00:01:49,299 --> 00:01:57,060
+One shared pair makes a single bond, as in H–H. Two pairs make a double bond,
+
+28
+00:01:57,060 --> 00:02:02,565
+as in O=O. Three pairs make a triple bond, as in N≡N.
+
+29
+00:02:02,793 --> 00:02:07,075
+More shared pairs mean a shorter, stronger bond.
+
+30
+00:02:08,893 --> 00:02:14,075
+In a coordinate bond, both shared electrons come from one atom,
+
+31
+00:02:14,075 --> 00:02:15,722
+called the donor.
+
+32
+00:02:15,949 --> 00:02:18,267
+Ammonia has a lone pair,
+
+33
+00:02:18,267 --> 00:02:22,074
+and a hydrogen ion has an empty orbital.
+
+34
+00:02:22,301 --> 00:02:25,284
+The nitrogen donates its lone pair,
+
+35
+00:02:25,284 --> 00:02:27,962
+and an ammonium ion is formed.
+
+36
+00:02:28,189 --> 00:02:32,050
+We draw an arrow from the donor to the acceptor.
+
+37
+00:02:33,868 --> 00:02:36,527
+Let us remember the key points.
+
+38
+00:02:36,755 --> 00:02:40,018
+Ionic bonds transfer electrons.
+
+39
+00:02:40,245 --> 00:02:43,748
+Covalent bonds share electron pairs.
+
+40
+00:02:43,975 --> 00:02:46,439
+And coordinate bonds are shared
+
+41
+00:02:46,439 --> 00:02:48,630
+pairs donated by one atom.
+

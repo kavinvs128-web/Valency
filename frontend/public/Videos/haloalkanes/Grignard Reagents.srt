@@ -1,0 +1,188 @@
+1
+00:00:03,955 --> 00:00:05,743
+Can a carbon that gets attacked
+
+2
+00:00:05,743 --> 00:00:08,085
+become a carbon that does the attacking?
+
+3
+00:00:08,313 --> 00:00:10,994
+A French chemist, Victor Grignard,
+
+4
+00:00:10,994 --> 00:00:13,329
+showed how, using magnesium.
+
+5
+00:00:13,556 --> 00:00:17,373
+It earned him a share of the Nobel Prize in 1912.
+
+6
+00:00:19,191 --> 00:00:24,229
+Take bromomethane and add magnesium in completely dry ether.
+
+7
+00:00:24,456 --> 00:00:27,965
+The magnesium slips in between the carbon and the bromine.
+
+8
+00:00:28,193 --> 00:00:32,935
+The product is methylmagnesium bromide, a Grignard reagent.
+
+9
+00:00:33,163 --> 00:00:36,232
+In general it is written RMgX.
+
+10
+00:00:36,459 --> 00:00:39,164
+Ether surrounds the magnesium and
+
+11
+00:00:39,164 --> 00:00:41,505
+keeps the reagent in solution.
+
+12
+00:00:41,505 --> 00:00:45,358
+It also catches fire very easily, so no flames.
+
+13
+00:00:47,176 --> 00:00:48,745
+Now look at the charges.
+
+14
+00:00:48,973 --> 00:00:52,083
+In bromomethane, bromine pulls the electrons,
+
+15
+00:00:52,083 --> 00:00:54,637
+so the carbon is slightly positive.
+
+16
+00:00:54,865 --> 00:00:58,827
+Magnesium is much less electronegative than carbon.
+
+17
+00:00:58,827 --> 00:01:00,815
+So in the Grignard reagent
+
+18
+00:01:00,815 --> 00:01:03,838
+the carbon becomes slightly negative.
+
+19
+00:01:04,065 --> 00:01:07,497
+The same carbon now behaves like a nucleophile.
+
+20
+00:01:07,497 --> 00:01:09,921
+This is a reversal of polarity.
+
+21
+00:01:11,739 --> 00:01:15,307
+But there is a catch. Even a little water destroys it.
+
+22
+00:01:15,535 --> 00:01:18,945
+The negative carbon grabs a hydrogen from water,
+
+23
+00:01:18,945 --> 00:01:21,711
+leaving methane and a magnesium salt.
+
+24
+00:01:21,938 --> 00:01:25,891
+So the glassware must be dry, the ether must be dry,
+
+25
+00:01:25,891 --> 00:01:28,423
+and moist air must be kept out.
+
+26
+00:01:30,241 --> 00:01:34,089
+Kept dry, it builds new bonds between carbons.
+
+27
+00:01:34,316 --> 00:01:37,029
+The negative carbon attacks the carbon
+
+28
+00:01:37,029 --> 00:01:39,342
+of a carbon to oxygen double bond.
+
+29
+00:01:39,342 --> 00:01:42,740
+Then we add dilute acid to release the product.
+
+30
+00:01:42,967 --> 00:01:46,668
+With methanal you get a primary alcohol, ethanol.
+
+31
+00:01:46,895 --> 00:01:50,881
+With ethanal you get a secondary alcohol, propan-2-ol.
+
+32
+00:01:51,108 --> 00:01:53,225
+With propanone, a ketone,
+
+33
+00:01:53,225 --> 00:01:57,186
+you get a tertiary alcohol, 2-methylpropan-2-ol.
+
+34
+00:01:57,414 --> 00:02:00,685
+And with carbon dioxide you get ethanoic acid.
+
+35
+00:02:02,503 --> 00:02:04,815
+Chemists often plan backwards.
+
+36
+00:02:05,043 --> 00:02:07,255
+Suppose you want propan-2-ol.
+
+37
+00:02:07,483 --> 00:02:11,815
+Break one bond next to the carbon holding the OH group.
+
+38
+00:02:12,043 --> 00:02:14,701
+One methyl came from the Grignard reagent.
+
+39
+00:02:14,701 --> 00:02:16,571
+The rest came from ethanal.
+
+40
+00:02:16,798 --> 00:02:19,132
+The same idea works every time:
+
+41
+00:02:19,132 --> 00:02:21,672
+tertiary alcohols come from ketones,
+
+42
+00:02:21,672 --> 00:02:25,606
+and primary alcohols like ethanol come from methanal.
+
+43
+00:02:27,425 --> 00:02:29,233
+So remember three things.
+
+44
+00:02:29,233 --> 00:02:31,613
+Make it with magnesium in dry ether.
+
+45
+00:02:31,613 --> 00:02:32,963
+Keep water far away.
+
+46
+00:02:32,963 --> 00:02:36,663
+And choose the partner to match the product you want.
+
+47
+00:02:36,890 --> 00:02:41,085
+One reagent, and a whole toolbox of new molecules.
+

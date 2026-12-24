@@ -124,8 +124,8 @@ export const FLAMES = [
 // vigour 0 (none) .. 5 (violent)
 export const WATER_METALS = [
   { sym: "Li", g: 1, vigour: 2, eq: "2Li + 2H₂O → 2LiOH + H₂↑", see: "Fizzes steadily and floats. The gentlest of Group 1." },
-  { sym: "Na", g: 1, vigour: 3, eq: "2Na + 2H₂O → 2NaOH + H₂↑", see: "Melts into a ball and darts about, fizzing. The hydrogen may catch fire." },
-  { sym: "K", g: 1, vigour: 5, eq: "2K + 2H₂O → 2KOH + H₂↑", see: "Very vigorous. The hydrogen ignites and burns with a lilac flame." },
+  { sym: "Na", g: 1, vigour: 3, flame: "gold", eq: "2Na + 2H₂O → 2NaOH + H₂↑", see: "Melts into a ball and darts about, fizzing. The hydrogen can catch fire, burning with a golden-yellow flame." },
+  { sym: "K", g: 1, vigour: 5, flame: "lilac", eq: "2K + 2H₂O → 2KOH + H₂↑", see: "Very vigorous. The hydrogen ignites and burns with a lilac flame." },
   { sym: "Be", g: 2, vigour: 0, eq: "Be + H₂O → no reaction", see: "Beryllium does not react with water." },
   { sym: "Mg", g: 2, vigour: 1, eq: "Mg + 2H₂O → Mg(OH)₂ + H₂↑", see: "Very slow with cold water: only a few tiny bubbles.", hot: { vigour: 3, eq: "Mg + H₂O(steam) → MgO + H₂↑", see: "Much faster with steam, giving magnesium oxide and hydrogen." } },
   { sym: "Ca", g: 2, vigour: 2, eq: "Ca + 2H₂O → Ca(OH)₂ + H₂↑", see: "Bubbles steadily in cold water and the water turns cloudy." },
@@ -137,7 +137,7 @@ export const WATER_METALS = [
 
 export const MINERALS = [
   { metal: "Na", name: "Common salt", f: "NaCl", ic: "🧂", d: "The main source of sodium. Found in seawater and rock salt." },
-  { metal: "Na", name: "Sodium nitrate", f: "NaNO₃", ic: "🏜️", d: "A sodium mineral found in dry desert deposits." },
+  { metal: "Na", name: "Sodium nitrate", f: "NaNO₃", ic: "🏜️", d: "A sodium mineral found in dry desert deposits (Chile saltpetre)." },
   { metal: "K", name: "Sylvite", f: "KCl", ic: "💎", d: "A potassium chloride mineral and a source of potash." },
   { metal: "K", name: "Carnallite", f: "KCl·MgCl₂·6H₂O", ic: "🪨", d: "A mineral containing both potassium and magnesium." },
   { metal: "Mg", name: "Magnesite", f: "MgCO₃", ic: "⛰️", d: "A magnesium carbonate mineral. Magnesium also occurs in seawater." },
@@ -164,7 +164,7 @@ export const K_COMPOUNDS = [
 
 export const MG_COMPOUNDS = [
   { ic: "🔥", f: "MgO", name: "Magnesium oxide", d: "Refractory lining for high-temperature furnaces." },
-  { ic: "🥛", f: "Mg(OH)₂", name: "Magnesium hydroxide", d: "Some antacid products; flame-retardant filler." },
+  { ic: "🥛", f: "Mg(OH)₂", name: "Magnesium hydroxide (Milk of Magnesia)", d: "Some antacid products; flame-retardant filler." },
   { ic: "🛁", f: "MgSO₄·7H₂O", name: "Magnesium sulphate (Epsom salt)", d: "Agriculture and selected medical uses." },
   { ic: "🤸", f: "MgCO₃", name: "Magnesium carbonate", d: "Sports chalk, fillers and industrial products." },
 ];
@@ -175,6 +175,29 @@ export const CA_COMPOUNDS = [
   { f: "Ca(OH)₂", common: "Slaked lime", d: "Whitewashing, water treatment and mortar." },
   { f: "CaSO₄·½H₂O", common: "Plaster of Paris", d: "Casts and moulds." },
   { f: "CaSO₄·2H₂O", common: "Gypsum", d: "Cement and plaster products." },
+];
+
+export const SULPHATE_USES = [
+  {
+    name: "Gypsum", f: "CaSO₄·2H₂O", ic: "🪨", tone: "#38bdf8",
+    uses: [
+      { ic: "🏗️", t: "Cement", d: "Added to Portland cement to slow down its setting." },
+      { ic: "🔥", t: "Making plaster of Paris", d: "Heated to about 393 K, it loses water and becomes plaster of Paris." },
+      { ic: "🧱", t: "Wall and ceiling boards", d: "Used in plasterboard (drywall) and false-ceiling panels." },
+      { ic: "🌾", t: "Agriculture", d: "Improves alkaline soil and supplies calcium and sulphur to crops." },
+      { ic: "🗿", t: "Carving", d: "Alabaster, a fine-grained form of gypsum, is carved into ornaments." },
+    ],
+  },
+  {
+    name: "Plaster of Paris", f: "CaSO₄·½H₂O", ic: "🩹", tone: "#fbbf24",
+    uses: [
+      { ic: "🦴", t: "Plaster casts", d: "Holds broken or sprained bones still while they heal." },
+      { ic: "🦷", t: "Dentistry", d: "Makes models and impressions of teeth." },
+      { ic: "🏺", t: "Moulds", d: "Moulds for pottery, ceramics and metal casting." },
+      { ic: "🎭", t: "Statues and decoration", d: "Statues, toys, busts and ornamental ceiling work." },
+      { ic: "🧰", t: "Building finish", d: "Gives walls and ceilings a smooth surface and fills small cracks." },
+    ],
+  },
 ];
 
 export const LIME_STEPS = [

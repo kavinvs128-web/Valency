@@ -1,4 +1,6 @@
-const API = "http://localhost:4000/api/ai";
+import { API_URL } from "./config";
+
+const API = `${API_URL}/api/ai`;
 
 // The backend checks the sign-in and passes the request to the AI tutor.
 async function post(path, body, failed) {

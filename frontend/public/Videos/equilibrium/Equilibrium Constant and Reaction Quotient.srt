@@ -1,200 +1,200 @@
 1
-00:00:04,350 --> 00:00:09,880
+00:00:03,955 --> 00:00:08,982
 At equilibrium, the concentrations obey a fixed ratio,
 
 2
-00:00:09,880 --> 00:00:13,652
+00:00:08,982 --> 00:00:12,411
 called the equilibrium constant, K.
 
 3
-00:00:13,902 --> 00:00:19,035
+00:00:12,638 --> 00:00:17,305
 Take the ammonia reaction. Products go on top,
 
 4
-00:00:19,035 --> 00:00:22,677
+00:00:17,305 --> 00:00:20,615
 and reactants go on the bottom.
 
 5
-00:00:22,927 --> 00:00:25,641
+00:00:20,843 --> 00:00:23,310
 Each concentration is raised to
 
 6
-00:00:25,641 --> 00:00:28,295
+00:00:23,310 --> 00:00:25,723
 the power of its coefficient.
 
 7
-00:00:30,295 --> 00:00:34,599
+00:00:27,541 --> 00:00:31,454
 Pure solids and pure liquids are left out of K,
 
 8
-00:00:34,599 --> 00:00:38,657
+00:00:31,454 --> 00:00:35,143
 because their concentration stays constant.
 
 9
-00:00:38,907 --> 00:00:41,958
+00:00:35,370 --> 00:00:38,144
 So for limestone, K is simply
 
 10
-00:00:41,958 --> 00:00:45,786
+00:00:38,144 --> 00:00:41,624
 the concentration of carbon dioxide.
 
 11
-00:00:47,786 --> 00:00:52,797
+00:00:43,442 --> 00:00:47,997
 For gases, we can use partial pressures instead,
 
 12
-00:00:52,797 --> 00:00:54,932
+00:00:47,997 --> 00:00:49,938
 and that gives Kp.
 
 13
-00:00:55,182 --> 00:00:59,695
+00:00:50,165 --> 00:00:54,268
 The two constants are linked by Kp = Kc(RT)^Δn,
 
 14
-00:00:59,695 --> 00:01:06,489
+00:00:54,268 --> 00:01:00,445
 where Δn is the gas moles of products minus the gas moles of reactants.
 
 15
-00:01:06,739 --> 00:01:13,124
+00:01:00,672 --> 00:01:06,476
 For ammonia, Δn is two minus four, which is minus two.
 
 16
-00:01:15,124 --> 00:01:20,444
+00:01:08,295 --> 00:01:13,131
 The size of K tells us what is favoured at equilibrium.
 
 17
-00:01:20,694 --> 00:01:24,085
+00:01:13,358 --> 00:01:16,441
 A large K means mostly products,
 
 18
-00:01:24,085 --> 00:01:28,068
+00:01:16,441 --> 00:01:20,062
 and a small K means mostly reactants.
 
 19
-00:01:28,318 --> 00:01:30,693
+00:01:20,289 --> 00:01:22,448
 But K says nothing about
 
 20
-00:01:30,693 --> 00:01:33,881
+00:01:22,448 --> 00:01:25,346
 how fast equilibrium is reached.
 
 21
-00:01:35,881 --> 00:01:40,350
+00:01:27,165 --> 00:01:31,227
 K also depends on how we write the equation.
 
 22
-00:01:40,600 --> 00:01:47,477
+00:01:31,455 --> 00:01:37,706
 Reverse the equation, and K becomes one over K. Multiply it by n,
 
 23
-00:01:47,477 --> 00:01:50,989
+00:01:37,706 --> 00:01:40,899
 and K becomes K to the power n.
 
 24
-00:01:51,239 --> 00:01:56,080
+00:01:41,126 --> 00:01:45,527
 Add two equations, and we multiply their constants.
 
 25
-00:01:58,080 --> 00:02:03,255
+00:01:47,345 --> 00:01:52,050
 Now suppose a mixture is not yet at equilibrium.
 
 26
-00:02:03,505 --> 00:02:08,762
+00:01:52,277 --> 00:01:57,056
 The reaction quotient, Q, has the same form as K,
 
 27
-00:02:08,762 --> 00:02:13,812
+00:01:57,056 --> 00:02:01,647
 but it uses the concentrations at that moment.
 
 28
-00:02:14,062 --> 00:02:16,443
+00:02:01,875 --> 00:02:04,039
 If Q is smaller than K,
 
 29
-00:02:16,443 --> 00:02:22,085
+00:02:04,039 --> 00:02:09,168
 the forward reaction is favoured, and more products form.
 
 30
-00:02:22,335 --> 00:02:24,634
+00:02:09,395 --> 00:02:11,485
 If Q is larger than K,
 
 31
-00:02:24,634 --> 00:02:30,395
+00:02:11,485 --> 00:02:16,723
 the reverse reaction is favoured, and more reactants form.
 
 32
-00:02:30,645 --> 00:02:36,220
+00:02:16,950 --> 00:02:22,018
 If Q equals K, the system is at equilibrium.
 
 33
-00:02:38,220 --> 00:02:41,288
+00:02:23,836 --> 00:02:26,625
 Watch Q as the reaction proceeds,
 
 34
-00:02:41,288 --> 00:02:44,970
+00:02:26,625 --> 00:02:29,973
 from three different starting mixtures.
 
 35
-00:02:45,220 --> 00:02:50,363
+00:02:30,200 --> 00:02:34,875
 Whatever we start with, Q moves steadily towards K,
 
 36
-00:02:50,363 --> 00:02:52,726
+00:02:34,875 --> 00:02:37,024
 and then stays there.
 
 37
-00:02:54,726 --> 00:03:02,869
+00:02:38,842 --> 00:02:46,245
 Try an example. For hydrogen plus iodine making hydrogen iodide,
 
 38
-00:03:02,869 --> 00:03:04,595
+00:02:46,245 --> 00:02:47,814
 K is fifty.
 
 39
-00:03:04,845 --> 00:03:12,627
+00:02:48,041 --> 00:02:55,115
 The mixture contains 0.5 molar hydrogen, 0.5 molar iodine,
 
 40
-00:03:12,627 --> 00:03:16,629
+00:02:55,115 --> 00:02:58,754
 and 2 molar hydrogen iodide.
 
 41
-00:03:16,879 --> 00:03:26,415
+00:02:58,981 --> 00:03:07,650
 So Q = 2² / (0.5 × 0.5), which is sixteen.
 
 42
-00:03:26,665 --> 00:03:32,427
+00:03:07,877 --> 00:03:13,115
 Sixteen is less than fifty, so the forward reaction runs,
 
 43
-00:03:32,427 --> 00:03:35,774
+00:03:13,115 --> 00:03:16,158
 and more hydrogen iodide forms.
 
 44
-00:03:37,774 --> 00:03:40,699
+00:03:17,976 --> 00:03:20,635
 Let us remember the key points.
 
 45
-00:03:40,949 --> 00:03:43,795
+00:03:20,863 --> 00:03:23,450
 K is products over reactants,
 
 46
-00:03:43,795 --> 00:03:46,920
+00:03:23,450 --> 00:03:26,291
 each raised to its coefficient.
 
 47
-00:03:47,170 --> 00:03:50,075
+00:03:26,518 --> 00:03:29,159
 A large K favours products,
 
 48
-00:03:50,075 --> 00:03:53,572
+00:03:29,159 --> 00:03:32,338
 and a small K favours reactants.
 
 49
-00:03:53,822 --> 00:03:56,487
+00:03:32,565 --> 00:03:34,988
 And comparing Q with K tells
 
 50
-00:03:56,487 --> 00:03:59,772
+00:03:34,988 --> 00:03:37,975
 us which way the reaction will go.
 

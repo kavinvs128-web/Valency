@@ -1,0 +1,44 @@
+1
+00:00:00,750 --> 00:00:03,978
+A mystery compound is forty percent carbon,
+
+2
+00:00:03,978 --> 00:00:08,495
+about seven percent hydrogen and fifty-three percent oxygen.
+
+3
+00:00:10,738 --> 00:00:12,512
+Take one hundred grams.
+
+4
+00:00:12,762 --> 00:00:16,326
+Now each percentage is simply a mass in grams.
+
+5
+00:00:20,707 --> 00:00:24,412
+Divide each mass by its atomic mass to get moles:
+
+6
+00:00:24,412 --> 00:00:27,682
+three point three three, six point six seven,
+
+7
+00:00:27,682 --> 00:00:29,993
+and three point three three.
+
+8
+00:00:30,793 --> 00:00:33,608
+Divide all three by the smallest.
+
+9
+00:00:33,858 --> 00:00:36,848
+The ratio becomes one to two to one.
+
+10
+00:00:40,767 --> 00:00:44,405
+So the simplest formula is CH₂O.
+
+11
+00:00:44,655 --> 00:00:46,893
+That is the empirical formula.
+

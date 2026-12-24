@@ -1,0 +1,188 @@
+1
+00:00:03,955 --> 00:00:06,916
+Chloroethane and chlorobenzene both have
+
+2
+00:00:06,916 --> 00:00:09,004
+a chlorine atom on carbon.
+
+3
+00:00:09,231 --> 00:00:12,442
+Warm them with sodium hydroxide solution,
+
+4
+00:00:12,442 --> 00:00:16,987
+and chloroethane reacts, but chlorobenzene barely notices.
+
+5
+00:00:17,215 --> 00:00:20,067
+Why is this chlorine so hard to remove?
+
+6
+00:00:21,885 --> 00:00:24,398
+A haloarene has its halogen joined
+
+7
+00:00:24,398 --> 00:00:26,435
+directly to an aromatic ring.
+
+8
+00:00:26,435 --> 00:00:29,175
+There are two main ways to make one.
+
+9
+00:00:29,402 --> 00:00:32,242
+First, treat benzene with chlorine,
+
+10
+00:00:32,242 --> 00:00:35,321
+using iron three chloride as a catalyst,
+
+11
+00:00:35,321 --> 00:00:37,575
+without ultraviolet light.
+
+12
+00:00:37,803 --> 00:00:40,274
+Second, the Sandmeyer reaction.
+
+13
+00:00:40,274 --> 00:00:42,974
+Start with benzenediazonium chloride
+
+14
+00:00:42,974 --> 00:00:45,316
+and add copper one chloride.
+
+15
+00:00:45,544 --> 00:00:47,599
+Nitrogen gas bubbles away,
+
+16
+00:00:47,599 --> 00:00:50,811
+and chlorine takes its place on the ring.
+
+17
+00:00:52,629 --> 00:00:55,805
+Here is the secret. Chlorine has lone pairs,
+
+18
+00:00:55,805 --> 00:00:58,870
+and one of them can spread into the ring.
+
+19
+00:00:59,097 --> 00:01:01,115
+So we can draw structures with
+
+20
+00:01:01,115 --> 00:01:03,723
+a double bond between carbon and chlorine,
+
+21
+00:01:03,723 --> 00:01:07,286
+and a negative charge at the ortho and para positions.
+
+22
+00:01:07,514 --> 00:01:11,154
+The real molecule is a blend of all these structures.
+
+23
+00:01:11,154 --> 00:01:14,365
+The carbon to chlorine bond is partly double.
+
+24
+00:01:16,184 --> 00:01:18,155
+That gives three reasons.
+
+25
+00:01:18,382 --> 00:01:23,141
+One: a partial double bond is harder to break.
+
+26
+00:01:23,141 --> 00:01:26,386
+It is about 169 picometres long,
+
+27
+00:01:26,386 --> 00:01:29,465
+against 177 in chloroethane.
+
+28
+00:01:29,693 --> 00:01:32,469
+Two: the carbon is sp² hybridised,
+
+29
+00:01:32,469 --> 00:01:36,091
+and holds the shared electrons more tightly.
+
+30
+00:01:36,318 --> 00:01:38,754
+Three: the ring blocks attack from
+
+31
+00:01:38,754 --> 00:01:41,281
+behind and repels the nucleophile.
+
+32
+00:01:41,508 --> 00:01:44,303
+Only harsh conditions work,
+
+33
+00:01:44,303 --> 00:01:49,372
+at 623 kelvin and 300 atmospheres, to give phenol.
+
+34
+00:01:51,190 --> 00:01:55,068
+The ring itself still reacts, with electrophiles.
+
+35
+00:01:55,295 --> 00:01:59,239
+Chlorine pulls electrons away through the single bond,
+
+36
+00:01:59,239 --> 00:02:02,927
+so chlorobenzene reacts more slowly than benzene.
+
+37
+00:02:03,155 --> 00:02:05,644
+But its lone pair pushes electrons
+
+38
+00:02:05,644 --> 00:02:08,332
+back into the ortho and para positions.
+
+39
+00:02:08,332 --> 00:02:11,045
+So that is where the new group goes.
+
+40
+00:02:11,273 --> 00:02:15,871
+Nitration gives mostly 1-chloro-4-nitrobenzene.
+
+41
+00:02:16,098 --> 00:02:19,798
+Chlorination gives mostly 1,4-dichlorobenzene.
+
+42
+00:02:19,798 --> 00:02:23,740
+A smaller amount of the ortho product forms too.
+
+43
+00:02:25,558 --> 00:02:27,355
+Say it as one phrase:
+
+44
+00:02:27,355 --> 00:02:31,882
+halogens are deactivating, but ortho and para directing.
+
+45
+00:02:32,109 --> 00:02:36,489
+And if a question asks why haloarenes resist nucleophiles,
+
+46
+00:02:36,489 --> 00:02:38,215
+give the three reasons:
+
+47
+00:02:38,215 --> 00:02:42,254
+partial double bond, sp² carbon, and a blocked back.
+

@@ -1,0 +1,196 @@
+1
+00:00:03,955 --> 00:00:06,305
+Some molecules cooled our food,
+
+2
+00:00:06,305 --> 00:00:08,797
+killed insects that spread disease,
+
+3
+00:00:08,797 --> 00:00:10,893
+and put patients to sleep.
+
+4
+00:00:11,120 --> 00:00:13,171
+Later we learned what else they could do.
+
+5
+00:00:14,989 --> 00:00:19,928
+A polyhalogen compound carries more than one halogen atom.
+
+6
+00:00:20,155 --> 00:00:22,875
+Dichloromethane is a volatile solvent,
+
+7
+00:00:22,875 --> 00:00:25,950
+and its vapour affects the nervous system.
+
+8
+00:00:26,177 --> 00:00:30,219
+Chloroform was once used as an anaesthetic, but it is toxic.
+
+9
+00:00:30,446 --> 00:00:34,075
+Iodoform is a yellow solid with a strong smell,
+
+10
+00:00:34,075 --> 00:00:35,975
+used as an antiseptic.
+
+11
+00:00:36,203 --> 00:00:40,452
+Carbon tetrachloride damages the liver and the ozone layer,
+
+12
+00:00:40,452 --> 00:00:43,285
+so its use is now heavily restricted.
+
+13
+00:00:45,103 --> 00:00:49,361
+Chloroform is kept in dark bottles, filled to the top.
+
+14
+00:00:49,588 --> 00:00:53,689
+In light and air it slowly changes into phosgene,
+
+15
+00:00:53,689 --> 00:00:55,661
+a very poisonous gas.
+
+16
+00:00:55,888 --> 00:00:57,774
+Dark glass keeps out light,
+
+17
+00:00:57,774 --> 00:01:00,875
+and a full bottle leaves little room for air.
+
+18
+00:01:01,103 --> 00:01:05,403
+A little ethanol is often added to deal with any phosgene.
+
+19
+00:01:07,221 --> 00:01:14,019
+Freons, or CFCs, were used in refrigerators and spray cans.
+
+20
+00:01:14,246 --> 00:01:16,444
+Near the ground they are very unreactive,
+
+21
+00:01:16,444 --> 00:01:18,241
+which seemed like a good thing.
+
+22
+00:01:18,468 --> 00:01:20,501
+But so they survive long enough
+
+23
+00:01:20,501 --> 00:01:22,685
+to drift up to the stratosphere.
+
+24
+00:01:22,912 --> 00:01:26,802
+There, ultraviolet light frees a chlorine radical.
+
+25
+00:01:27,029 --> 00:01:30,336
+The radical takes an oxygen atom from ozone,
+
+26
+00:01:30,336 --> 00:01:33,523
+leaving oxygen gas and chlorine monoxide.
+
+27
+00:01:33,750 --> 00:01:37,246
+Chlorine monoxide then meets an oxygen atom,
+
+28
+00:01:37,246 --> 00:01:40,461
+and the chlorine radical is free again.
+
+29
+00:01:40,688 --> 00:01:42,109
+It is a catalyst,
+
+30
+00:01:42,109 --> 00:01:46,403
+so one radical can destroy thousands of ozone molecules.
+
+31
+00:01:46,630 --> 00:01:51,229
+Less ozone means more harmful ultraviolet light reaches us.
+
+32
+00:01:53,047 --> 00:01:54,401
+The world acted.
+
+33
+00:01:54,628 --> 00:01:57,535
+Under the Montreal Protocol of 1987,
+
+34
+00:01:57,535 --> 00:02:01,055
+countries agreed to phase these chemicals out,
+
+35
+00:02:01,055 --> 00:02:04,427
+and the ozone layer is slowly recovering.
+
+36
+00:02:06,245 --> 00:02:11,026
+DDT was a powerful insecticide that helped to fight malaria.
+
+37
+00:02:11,254 --> 00:02:14,168
+But it dissolves in fat, not in water,
+
+38
+00:02:14,168 --> 00:02:16,462
+and breaks down very slowly.
+
+39
+00:02:16,689 --> 00:02:20,942
+Plankton take in a little. Small fish eat lots of plankton,
+
+40
+00:02:20,942 --> 00:02:24,531
+big fish eat small fish, and birds eat big fish.
+
+41
+00:02:24,758 --> 00:02:27,825
+At every step the concentration rises.
+
+42
+00:02:27,825 --> 00:02:30,007
+This is biomagnification.
+
+43
+00:02:30,235 --> 00:02:33,985
+In some birds it led to thin eggshells that broke.
+
+44
+00:02:34,213 --> 00:02:38,225
+DDT is now banned or restricted in many countries,
+
+45
+00:02:38,225 --> 00:02:41,415
+with limited public health exceptions.
+
+46
+00:02:43,234 --> 00:02:45,568
+Useful is not the same as safe.
+
+47
+00:02:45,795 --> 00:02:48,285
+Good chemists ask what a molecule will
+
+48
+00:02:48,285 --> 00:02:50,625
+do after we have finished with it.
+
+49
+00:02:50,853 --> 00:02:53,344
+That question protects all of us.
+

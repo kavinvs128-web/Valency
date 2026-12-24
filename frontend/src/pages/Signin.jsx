@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { signin } from "../services/api";
+import { API_URL } from "../services/config";
 import { useNavigate } from "react-router-dom";
 import { Mail, Lock, Eye, EyeOff } from "lucide-react";
 import valencyLogo from "../assets/valency-logo.svg";
@@ -126,7 +127,7 @@ function Signin() {
           type="button"
             className="google-btn"
           onClick={() => {
-          window.location.href = "http://localhost:4000/api/v1/auth/oauth/google";
+          window.location.href = `${API_URL}/api/v1/auth/oauth/google`;
           }}
           >
         <GoogleIcon />

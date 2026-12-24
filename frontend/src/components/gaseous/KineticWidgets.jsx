@@ -58,7 +58,7 @@ export function OverWater() {
         <div>
           <Slider label="Water temperature" value={temp} min={10} max={40} step={5} unit="°C" onChange={(t) => setI(VAPOUR.findIndex((v) => v[0] === t))} />
           <Readout items={[["Total pressure", `${total} mmHg`, "#facc15"], ["Water vapour", `${vp} mmHg`, "#7dd3fc"], ["Dry gas", `${(total - vp).toFixed(1)} mmHg`, "#fb7185"]]} />
-          <div className="hy-eqline">P(dry) = P(total) − P(water) = {total} − {vp}</div>
+          <div className="hy-eqline">P(dry) = P(total) − P(water) = {total} − {vp} = {(total - vp).toFixed(1)} mmHg</div>
           <p className="pc-note">Warmer water gives off more vapour, so the dry gas has less of the total.</p>
         </div>
       </div>

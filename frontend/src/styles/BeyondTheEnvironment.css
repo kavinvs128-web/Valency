@@ -1,0 +1,274 @@
+/* ===== BeyondTheHaloalkanes.css ===== */
+/* Career roadmap page for the Haloalkanes and Haloarenes lesson.
+   Same layout as the other Beyond pages, with the violet accent used by this lesson.
+   Verification badge colours (teal/green/amber) unchanged. */
+
+.bev-root {
+  min-height: 100vh;
+  background: #07130f;
+  color: #e6f6ee;
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  font-size: 19px;
+}
+
+.bev-root.light {
+  background:
+    radial-gradient(circle at top right, #bbf7d060, transparent 45%),
+    radial-gradient(circle at bottom left, #7dd3fc45, transparent 40%),
+    #f8fdfa;
+  color: #1e293b;
+}
+
+/* ── Topbar ── */
+.bev-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 40px;
+  border-bottom: 1px solid #1f3d32;
+}
+.bev-root.light .bev-topbar { border-bottom-color: #e2e8f0; }
+
+.bev-top-left { display: flex; align-items: center; gap: 20px; }
+.bev-logo-area { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+.bev-logo-img { width: 150px; height: auto; display: block; filter: drop-shadow(0 0 18px rgba(74, 222, 128, 0.4)); }
+.bev-root.light .bev-logo-img { filter: drop-shadow(0 0 14px rgba(74, 222, 128, 0.4)); }
+.bev-logo-sub { font-size: 15px; color: #4ade80; letter-spacing: 1px; }
+.bev-divider { width: 2px; height: 45px; background: #1f3d32; }
+.bev-root.light .bev-divider { background: #e2e8f0; }
+.bev-page-title { display: flex; align-items: center; gap: 8px; background: #0f211b; border: 1px solid #1f3d32; border-radius: 20px; padding: 6px 16px; font-weight: 600; font-size: 19px; }
+.bev-root.light .bev-page-title { background: #ffffff; border-color: #e2e8f0; color: #1e293b; }
+.bev-back-btn { display: inline-flex; align-items: center; gap: 10px; background: #1e293b; border: 3px solid #334155; border-radius: 28px; color: #94a3b8; padding: 14px 28px; font-size: 22px; font-family: inherit; cursor: pointer; transition: background 0.2s, color 0.2s; }
+.bev-back-btn:hover { background: #334155; color: #e2e8f0; }
+.bev-root.light .bev-back-btn { background: #ffffff; border-color: #e2e8f0; color: #475569; }
+.bev-root.light .bev-back-btn:hover { background: #f0fdf4; color: #1e293b; }
+
+/* ── Hero ── */
+.bev-hero {
+  background: linear-gradient(135deg, #081a13 0%, #0f4a32 100%);
+  border-bottom: 1px solid #1f3d32;
+  padding: 64px 40px 52px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.bev-root.light .bev-hero { background: linear-gradient(135deg, #dcfce7 0%, #dcfce7 100%); border-bottom-color: #e2e8f0; }
+
+.bev-hero-chip { display: inline-flex; align-items: center; gap: 10px; background: #153027; border: 1px solid #2f7d55; border-radius: 30px; padding: 12px 28px; font-size: 18px; color: #4ade80; margin-bottom: 26px; letter-spacing: .04em; }
+.bev-root.light .bev-hero-chip { background: #ffffff; border-color: #bbf7d0; color: #166534; }
+.bev-hero-title { font-size: 56px; font-weight: 800; color: #fff; line-height: 1.2; margin-bottom: 18px; }
+.bev-root.light .bev-hero-title { color: #1e293b; }
+.bev-hero-title span { color: #4ade80; }
+.bev-hero-sub { font-size: 24px; color: #9bbcae; max-width: 900px; margin: 0 auto 36px; line-height: 1.6; }
+.bev-root.light .bev-hero-sub { color: #475569; }
+.bev-hero-stats { display: flex; justify-content: center; gap: 58px; flex-wrap: wrap; }
+.bev-stat { padding: 4px 6px; border-radius: 12px; }
+.bev-stat-num { font-size: 42px; font-weight: 800; color: #4ade80; }
+.bev-stat.search .bev-stat-num { color: #2dd4bf; }
+.bev-stat.scale .bev-stat-num { color: #4ade80; }
+.bev-stat.estimate .bev-stat-num { color: #fbbf24; }
+.bev-stat-label { font-size: 18px; color: #9bbcae; margin-top: 6px; }
+.bev-root.light .bev-stat-label { color: #64748b; }
+
+/* ── Tabs ── */
+.bev-nav-tabs { display: flex; gap: 8px; padding: 20px 32px 0; background: #0b1914; border-bottom: 1px solid #1f3d32; overflow-x: auto; }
+.bev-root.light .bev-nav-tabs { background: #ffffff; border-bottom-color: #e2e8f0; }
+.bev-tab { display: inline-flex; align-items: center; padding: 18px 28px; border-radius: 12px 12px 0 0; font-size: 19px; font-weight: 600; color: #9bbcae; cursor: pointer; white-space: nowrap; border: none; background: none; transition: all .2s; border-bottom: 4px solid transparent; font-family: inherit; }
+.bev-tab.active { color: #4ade80; background: #0f211b; border-bottom: 4px solid #4ade80; }
+.bev-root.light .bev-tab.active { background: #f0fdf4; }
+.bev-tab:hover:not(.active) { color: #d7efe4; background: #0f211b; }
+.bev-root.light .bev-tab:hover:not(.active) { color: #475569; background: #f8fafc; }
+.bev-tab-icon { margin-right: 10px; }
+
+/* ── Section ── */
+.bev-section { padding: 40px; max-width: 1500px; margin: 0 auto; }
+.bev-sec-title { font-size: 32px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.bev-root.light .bev-sec-title { color: #1e293b; }
+.bev-sec-desc { font-size: 20px; color: #9bbcae; margin-bottom: 32px; line-height: 1.5; }
+.bev-root.light .bev-sec-desc { color: #64748b; }
+.bev-accent { color: #4ade80; }
+
+/* ── Table ── */
+.bev-table-wrap { background: #0f211b; border: 1px solid #1f3d32; border-radius: 22px; overflow: hidden; }
+.bev-root.light .bev-table-wrap { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 12px 34px rgba(15, 23, 42, 0.06); }
+.bev-table-row { display: grid; align-items: center; padding: 26px 30px; border-bottom: 1px solid #1f3d32; transition: background .15s; cursor: pointer; }
+.bev-root.light .bev-table-row { border-bottom-color: #f1f5f9; }
+.bev-table-row:last-child { border-bottom: none; }
+.bev-table-row:hover { background: #153027; }
+.bev-root.light .bev-table-row:hover { background: #f8fafc; }
+.bev-table-header { background: #0b1914; padding: 20px 30px; display: grid; font-size: 17px; color: #9bbcae; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; }
+.bev-root.light .bev-table-header { background: #f8fafc; color: #64748b; }
+.bev-col-4 { grid-template-columns: 2fr 1.2fr 1fr 1.1fr; gap: 16px; }
+.bev-col-5 { grid-template-columns: 2.2fr 1.6fr 1.2fr 1fr 1fr; gap: 16px; }
+.bev-row-main { font-size: 23px; font-weight: 600; color: #d7efe4; display: flex; align-items: center; gap: 10px; }
+.bev-root.light .bev-row-main { color: #1e293b; }
+.bev-row-sub { font-size: 18px; color: #9bbcae; margin-top: 6px; line-height: 1.4; }
+.bev-root.light .bev-row-sub { color: #64748b; }
+
+/* ── Badges ── */
+.bev-badge { display: inline-block; font-size: 16px; padding: 7px 17px; border-radius: 10px; font-weight: 600; margin: 4px 5px 0 0; background: #17352a; color: #b4d6c6; }
+.bev-root.light .bev-badge { background: #f1f5f9; color: #475569; }
+
+/* ── Verification badges ── */
+.bev-verified { display: inline-flex; align-items: center; gap: 5px; font-size: 14px; font-weight: 700; padding: 4px 10px; border-radius: 7px; margin-top: 8px; letter-spacing: .02em; }
+.bev-verified--search { background: rgba(45, 212, 191, 0.14); color: #2dd4bf; }
+.bev-verified--scale { background: rgba(74, 222, 128, 0.14); color: #4ade80; }
+.bev-verified--estimate { background: rgba(251, 191, 36, 0.14); color: #fbbf24; }
+.bev-verified-note { font-size: 17px; color: #9bbcae; line-height: 1.6; margin-top: 14px; padding: 14px 18px; background: #0b1914; border-left: 3px solid #334155; border-radius: 0 8px 8px 0; }
+.bev-root.light .bev-verified-note { background: #f8fafc; color: #475569; }
+.bev-verified-note strong { color: #d7efe4; }
+.bev-root.light .bev-verified-note strong { color: #334155; }
+
+/* ── Salary bars ── */
+.bev-salary-text { font-size: 22px; font-weight: 700; color: #2dd4bf; }
+.bev-salary-bar { height: 12px; border-radius: 6px; background: #17352a; margin-top: 10px; overflow: hidden; }
+.bev-root.light .bev-salary-bar { background: #e2e8f0; }
+.bev-salary-fill { height: 100%; border-radius: 6px; background: linear-gradient(90deg, #166534, #4ade80); }
+
+/* ── Expand panel ── */
+.bev-expand { background: #0b1914; border-top: 1px solid #1f3d32; padding: 30px 32px; }
+.bev-root.light .bev-expand { background: #f8fafc; border-top-color: #e2e8f0; }
+.bev-detail-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 18px; }
+@media (max-width: 800px) { .bev-detail-grid { grid-template-columns: 1fr; } }
+.bev-detail-item { background: #0f211b; border: 1px solid #1f3d32; border-radius: 14px; padding: 20px 24px; }
+.bev-root.light .bev-detail-item { background: #ffffff; border-color: #e2e8f0; }
+.bev-detail-label { font-size: 17px; color: #9bbcae; text-transform: uppercase; letter-spacing: .05em; margin-bottom: 8px; }
+.bev-detail-val { font-size: 20px; color: #d7efe4; line-height: 1.5; }
+.bev-root.light .bev-detail-val { color: #1e293b; }
+.bev-arrow { transition: transform .2s; flex-shrink: 0; color: #9bbcae; }
+.bev-arrow.open { transform: rotate(180deg); }
+
+/* ── Path layout (PG / Jobs Abroad) ── */
+.bev-path-wrap { display: flex; flex-direction: column; gap: 0; }
+.bev-path-step { display: flex; gap: 22px; align-items: flex-start; }
+.bev-path-line-col { display: flex; flex-direction: column; align-items: center; width: 58px; flex-shrink: 0; }
+.bev-path-circle { width: 58px; height: 58px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 23px; font-weight: 700; flex-shrink: 0; border: 4px solid rgba(74, 222, 128, 0.5); background: #123b2c; color: #4ade80; }
+.bev-path-connector { width: 4px; flex: 1; min-height: 36px; margin: 8px 0; background: linear-gradient(#166534, #4ade80); }
+.bev-path-body { flex: 1; padding-bottom: 40px; }
+.bev-path-title { font-size: 26px; font-weight: 700; color: #fff; margin-bottom: 14px; }
+.bev-root.light .bev-path-title { color: #1e293b; }
+.bev-path-entries { display: flex; flex-direction: column; gap: 14px; }
+.bev-path-entry { background: #0f211b; border: 1px solid #1f3d32; border-radius: 16px; padding: 24px 28px; display: flex; justify-content: space-between; align-items: flex-start; gap: 22px; cursor: pointer; transition: background .15s; }
+.bev-root.light .bev-path-entry { background: #ffffff; border-color: #e2e8f0; }
+.bev-path-entry:hover { background: #153027; }
+.bev-root.light .bev-path-entry:hover { background: #f8fafc; }
+.bev-pe-left { flex: 1; }
+.bev-pe-title { font-size: 23px; font-weight: 600; color: #d7efe4; display: flex; align-items: center; gap: 10px; }
+.bev-root.light .bev-pe-title { color: #1e293b; }
+.bev-pe-desc { font-size: 18px; color: #9bbcae; margin-top: 8px; line-height: 1.6; }
+.bev-root.light .bev-pe-desc { color: #64748b; }
+.bev-pe-badges { margin-top: 12px; }
+.bev-pe-right { text-align: right; flex: 0 1 360px; max-width: 360px; min-width: 0; }
+.bev-pe-salary { font-size: 23px; font-weight: 700; color: #2dd4bf; }
+.bev-pe-tag { font-size: 17px; color: #9bbcae; margin-top: 6px; }
+.bev-root.light .bev-pe-tag { color: #64748b; }
+
+/* ── Industry list ── */
+.bev-ind-list { display: flex; flex-direction: column; gap: 18px; }
+.bev-ind-row { background: #0f211b; border: 1px solid #1f3d32; border-radius: 18px; padding: 28px 32px; display: flex; align-items: flex-start; gap: 22px; }
+.bev-root.light .bev-ind-row { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.bev-ind-row--compact { padding: 20px 22px; }
+.bev-ind-num { width: 48px; height: 48px; border-radius: 11px; background: #123b2c; display: flex; align-items: center; justify-content: center; font-size: 20px; font-weight: 700; color: #4ade80; flex-shrink: 0; }
+.bev-ind-title { font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+.bev-root.light .bev-ind-title { color: #1e293b; }
+.bev-ind-desc { font-size: 18px; color: #9bbcae; line-height: 1.6; margin-bottom: 14px; }
+.bev-root.light .bev-ind-desc { color: #475569; }
+.bev-ind-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.bev-free-provider { color: #4ade80; font-weight: 500; font-size: 17px; }
+
+/* ── Skills ── */
+.bev-why-banner { background: linear-gradient(135deg, #10261e, #123b2c); border: 1px solid #2f7d55; border-radius: 20px; padding: 34px; margin-bottom: 30px; display: flex; gap: 22px; align-items: flex-start; }
+.bev-root.light .bev-why-banner { background: linear-gradient(135deg, #dcfce7, #dcfce7); border-color: #bbf7d0; }
+.bev-why-icon { font-size: 52px; flex-shrink: 0; }
+.bev-why-title { font-size: 25px; font-weight: 700; color: #fff; margin-bottom: 10px; }
+.bev-root.light .bev-why-title { color: #1e293b; }
+.bev-why-text { font-size: 19px; color: #9bbcae; line-height: 1.7; }
+.bev-root.light .bev-why-text { color: #475569; }
+.bev-skill-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
+@media (max-width: 900px) { .bev-skill-grid { grid-template-columns: 1fr; } }
+.bev-skill-card { background: #0f211b; border: 1px solid #1f3d32; border-radius: 20px; padding: 28px; }
+.bev-root.light .bev-skill-card { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.bev-skill-top { display: flex; align-items: center; gap: 18px; margin-bottom: 18px; }
+.bev-skill-icon { width: 60px; height: 60px; border-radius: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid; }
+.bev-skill-name { font-size: 23px; font-weight: 700; color: #fff; }
+.bev-root.light .bev-skill-name { color: #1e293b; }
+.bev-skill-why { font-size: 17px; color: #9bbcae; margin-top: 6px; }
+.bev-root.light .bev-skill-why { color: #64748b; }
+.bev-skill-topics { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.bev-prog-row { display: flex; align-items: center; gap: 18px; }
+.bev-prog-label { font-size: 17px; color: #d7efe4; flex: 1; }
+.bev-root.light .bev-prog-label { color: #475569; }
+.bev-prog-bar { flex: 1; height: 12px; background: #17352a; border-radius: 6px; overflow: hidden; }
+.bev-root.light .bev-prog-bar { background: #e2e8f0; }
+.bev-prog-fill { height: 100%; border-radius: 6px; }
+.bev-prog-val { font-size: 17px; color: #2dd4bf; min-width: 60px; text-align: right; font-weight: 600; }
+.bev-free-box { margin-top: 28px; background: #0f211b; border: 1px solid #1f3d32; border-radius: 20px; padding: 28px 32px; }
+.bev-root.light .bev-free-box { background: #ffffff; border-color: #e2e8f0; }
+.bev-free-title { font-size: 25px; font-weight: 700; color: #fff; margin-bottom: 20px; }
+.bev-root.light .bev-free-title { color: #1e293b; }
+
+/* ── Exams ── */
+.bev-exam-list { display: flex; flex-direction: column; gap: 18px; }
+.bev-exam-row { background: #0f211b; border: 1px solid #1f3d32; border-radius: 18px; padding: 26px 30px; display: flex; align-items: flex-start; gap: 22px; }
+.bev-root.light .bev-exam-row { background: #ffffff; border-color: #e2e8f0; box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05); }
+.bev-exam-badge-box { min-width: 160px; }
+.bev-exam-name-badge { font-size: 17px; font-weight: 700; padding: 8px 18px; border-radius: 11px; display: inline-block; border: 1px solid; }
+.bev-exam-title { font-size: 24px; font-weight: 600; color: #d7efe4; margin-bottom: 8px; }
+.bev-root.light .bev-exam-title { color: #1e293b; }
+.bev-exam-desc { font-size: 18px; color: #9bbcae; line-height: 1.6; }
+.bev-root.light .bev-exam-desc { color: #475569; }
+.bev-exam-meta { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+
+/* ── Responsive ── */
+@media (max-width: 900px) {
+  .bev-col-4, .bev-col-5 { grid-template-columns: 1fr; gap: 10px; }
+  .bev-table-header { display: none; }
+}
+@media (max-width: 700px) {
+  .bev-topbar { padding: 16px 20px; flex-wrap: wrap; gap: 14px; }
+  .bev-hero { padding: 36px 20px 30px; }
+  .bev-hero-title { font-size: 34px; }
+  .bev-hero-sub { font-size: 18px; }
+  .bev-hero-stats { gap: 26px; }
+  .bev-section { padding: 22px; }
+  .bev-path-entry { flex-direction: column; }
+  .bev-pe-right { text-align: left; flex: 0 1 auto; max-width: 100%; }
+  .bev-exam-row { flex-direction: column; gap: 12px; padding: 22px; }
+  .bev-exam-badge-box { min-width: 0; }
+}
+
+/* Wrapped headings need their own line height: the global one is fixed for body text. */
+.bev-sec-title,
+.bev-row-main,
+.bev-salary-text,
+.bev-pe-title,
+.bev-pe-salary,
+.bev-ind-title,
+.bev-why-title,
+.bev-skill-name,
+.bev-free-title,
+.bev-stat-num,
+.bev-exam-title { line-height: 1.3; }
+
+/* Light theme: the pale green accent is hard to read on white, so use a deeper one. */
+.bev-root.light .bev-logo-sub,
+.bev-root.light .bev-hero-title span,
+.bev-root.light .bev-stat-num,
+.bev-root.light .bev-tab.active,
+.bev-root.light .bev-accent,
+.bev-root.light .bev-free-provider,
+.bev-root.light .bev-ind-num,
+.bev-root.light .bev-path-circle { color: #166534; }
+.bev-root.light .bev-tab.active { border-bottom-color: #166534; }
+.bev-root.light .bev-ind-num,
+.bev-root.light .bev-path-circle { background: #dcfce7; }
+.bev-root.light .bev-badge { background: #f1f5f9; }
+.bev-root.light .bev-salary-text,
+.bev-root.light .bev-pe-salary,
+.bev-root.light .bev-prog-val,
+.bev-root.light .bev-stat.search .bev-stat-num,
+.bev-root.light .bev-verified--search { color: #0f766e; }
+.bev-root.light .bev-stat.scale .bev-stat-num,
+.bev-root.light .bev-verified--scale { color: #15803d; }
+.bev-root.light .bev-stat.estimate .bev-stat-num,
+.bev-root.light .bev-verified--estimate { color: #92400e; }

@@ -1,192 +1,192 @@
 1
-00:00:04,350 --> 00:00:10,414
+00:00:03,955 --> 00:00:09,467
 Imagine a reaction at equilibrium. The rates are equal,
 
 2
-00:00:10,414 --> 00:00:13,198
+00:00:09,467 --> 00:00:11,998
 and everything is calm.
 
 3
-00:00:13,448 --> 00:00:18,867
+00:00:12,225 --> 00:00:17,152
 Now we disturb it. We may change the concentration,
 
 4
-00:00:18,867 --> 00:00:22,562
+00:00:17,152 --> 00:00:20,511
 the pressure, or the temperature.
 
 5
-00:00:22,812 --> 00:00:25,409
+00:00:20,738 --> 00:00:23,099
 What happens next? Le
 
 6
-00:00:25,409 --> 00:00:30,107
+00:00:23,099 --> 00:00:27,370
 Chatelier's principle gives the answer.
 
 7
-00:00:30,357 --> 00:00:34,305
+00:00:27,597 --> 00:00:31,186
 The system shifts, to oppose the change.
 
 8
-00:00:36,305 --> 00:00:43,600
+00:00:33,005 --> 00:00:39,636
 First, concentration. Here is a mixture at equilibrium.
 
 9
-00:00:43,850 --> 00:00:47,342
+00:00:39,864 --> 00:00:43,038
 Now we add more of reactant A.
 
 10
-00:00:47,592 --> 00:00:50,207
+00:00:43,265 --> 00:00:45,643
 The mixture has too much A,
 
 11
-00:00:50,207 --> 00:00:53,538
+00:00:45,643 --> 00:00:48,671
 so the forward reaction speeds up.
 
 12
-00:00:53,788 --> 00:00:56,958
+00:00:48,898 --> 00:00:51,780
 The equilibrium shifts to the right,
 
 13
-00:00:56,958 --> 00:00:59,004
+00:00:51,780 --> 00:00:53,640
 and more B is formed.
 
 14
-00:01:01,004 --> 00:01:04,213
+00:00:55,458 --> 00:00:58,375
 We can also remove a substance.
 
 15
-00:01:04,463 --> 00:01:08,647
+00:00:58,603 --> 00:01:02,406
 Suppose we take away some of the product B.
 
 16
-00:01:08,897 --> 00:01:11,827
+00:01:02,634 --> 00:01:05,297
 The system tries to replace it,
 
 17
-00:01:11,827 --> 00:01:14,684
+00:01:05,297 --> 00:01:07,895
 so the forward reaction wins.
 
 18
-00:01:14,934 --> 00:01:19,198
+00:01:08,122 --> 00:01:11,998
 Again, the equilibrium shifts to the right.
 
 19
-00:01:21,198 --> 00:01:27,024
+00:01:13,816 --> 00:01:19,113
 Next, pressure. Look at the ammonia reaction.
 
 20
-00:01:27,274 --> 00:01:32,149
+00:01:19,340 --> 00:01:23,772
 One nitrogen and three hydrogen make two ammonia.
 
 21
-00:01:32,399 --> 00:01:35,930
+00:01:23,999 --> 00:01:27,209
 On the left there are four gas molecules,
 
 22
-00:01:35,930 --> 00:01:38,354
+00:01:27,209 --> 00:01:29,413
 and on the right only two.
 
 23
-00:01:38,604 --> 00:01:43,379
+00:01:29,640 --> 00:01:33,981
 Now we squeeze the container, and the pressure rises.
 
 24
-00:01:43,629 --> 00:01:45,791
+00:01:34,208 --> 00:01:36,174
 To reduce the pressure,
 
 25
-00:01:45,791 --> 00:01:50,736
+00:01:36,174 --> 00:01:40,669
 the system shifts to the side with fewer gas molecules.
 
 26
-00:01:50,986 --> 00:01:55,784
+00:01:40,896 --> 00:01:45,258
 That is the right side, so more ammonia is formed.
 
 27
-00:01:57,784 --> 00:02:04,090
+00:01:47,076 --> 00:01:52,809
 Now, temperature. Making ammonia releases heat.
 
 28
-00:02:04,340 --> 00:02:07,720
+00:01:53,036 --> 00:01:56,109
 So we can write heat as a product.
 
 29
-00:02:07,970 --> 00:02:10,427
+00:01:56,336 --> 00:01:58,570
 When we heat the mixture,
 
 30
-00:02:10,427 --> 00:02:14,492
+00:01:58,570 --> 00:02:02,265
 the system tries to absorb the extra heat.
 
 31
-00:02:14,742 --> 00:02:19,480
+00:02:02,493 --> 00:02:06,800
 It shifts to the left, the endothermic direction,
 
 32
-00:02:19,480 --> 00:02:22,024
+00:02:06,800 --> 00:02:09,113
 so less ammonia remains.
 
 33
-00:02:22,274 --> 00:02:27,141
+00:02:09,340 --> 00:02:13,765
 When we cool it, the equilibrium shifts to the right,
 
 34
-00:02:27,141 --> 00:02:29,487
+00:02:13,765 --> 00:02:15,897
 and more ammonia forms.
 
 35
-00:02:29,737 --> 00:02:33,891
+00:02:16,125 --> 00:02:19,901
 Temperature is special. It is the only
 
 36
-00:02:33,891 --> 00:02:37,734
+00:02:19,901 --> 00:02:23,395
 change that alters the value of K.
 
 37
-00:02:39,734 --> 00:02:43,524
+00:02:25,213 --> 00:02:28,658
 Two things do not shift the equilibrium.
 
 38
-00:02:43,774 --> 00:02:48,350
+00:02:28,885 --> 00:02:33,045
 A catalyst speeds up both directions equally,
 
 39
-00:02:48,350 --> 00:02:50,813
+00:02:33,045 --> 00:02:35,285
 so it only saves time.
 
 40
-00:02:51,063 --> 00:02:54,972
+00:02:35,512 --> 00:02:39,065
 An inert gas, added at constant volume,
 
 41
-00:02:54,972 --> 00:03:00,673
+00:02:39,065 --> 00:02:44,248
 does not change the concentrations of the reacting gases.
 
 42
-00:03:00,923 --> 00:03:03,019
+00:02:44,475 --> 00:02:46,381
 So nothing shifts.
 
 43
-00:03:05,019 --> 00:03:07,577
+00:02:48,199 --> 00:02:50,525
 Let us remember the rules.
 
 44
-00:03:07,827 --> 00:03:12,622
+00:02:50,752 --> 00:02:55,111
 Adding a reactant shifts the equilibrium to the right.
 
 45
-00:03:12,872 --> 00:03:15,334
+00:02:55,338 --> 00:02:57,576
 Higher pressure favours the
 
 46
-00:03:15,334 --> 00:03:18,143
+00:02:57,576 --> 00:03:00,130
 side with fewer gas molecules.
 
 47
-00:03:18,393 --> 00:03:23,154
+00:03:00,357 --> 00:03:04,685
 Higher temperature favours the endothermic direction.
 
 48
-00:03:23,404 --> 00:03:28,501
+00:03:04,913 --> 00:03:09,546
 A catalyst changes only the speed, never the position.
 

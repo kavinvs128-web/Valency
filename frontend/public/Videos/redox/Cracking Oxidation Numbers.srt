@@ -1,0 +1,40 @@
+1
+00:00:00,750 --> 00:00:02,999
+How do we keep track of electrons?
+
+2
+00:00:03,249 --> 00:00:06,931
+We give every atom a score called its oxidation number.
+
+3
+00:00:10,750 --> 00:00:13,340
+A free element scores zero.
+
+4
+00:00:13,590 --> 00:00:17,568
+A single-atom ion scores exactly its charge.
+
+5
+00:00:20,750 --> 00:00:23,162
+Hydrogen is usually plus one,
+
+6
+00:00:23,162 --> 00:00:27,635
+and oxygen is usually minus two, with a few exceptions.
+
+7
+00:00:30,750 --> 00:00:34,754
+In potassium permanganate, everything adds to zero,
+
+8
+00:00:34,754 --> 00:00:37,449
+so manganese must be plus seven.
+
+9
+00:00:40,750 --> 00:00:44,200
+If the number goes up, that atom is oxidised.
+
+10
+00:00:44,450 --> 00:00:47,143
+If it goes down, it is reduced.
+

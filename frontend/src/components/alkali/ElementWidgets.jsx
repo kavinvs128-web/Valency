@@ -143,7 +143,7 @@ export function ElectronStripper() {
           <p className="hy-pt">Group {el.g} · valence configuration <b>ns{el.g === 1 ? "¹" : "²"}</b></p>
           <p className="hy-pt">Electrons by shell: <span className="pc-mono">{el.shells.map((n, i) => (i === el.shells.length - 1 ? n - removed : n)).filter((n) => n > 0).join(", ")}</span></p>
           <div className="pc-row">
-            <button className="pc-btn" disabled={done} onClick={() => setRemoved((r) => r + 1)}><Zap size={16} /> Remove an outer electron</button>
+            <button className="pc-btn" disabled={done} onClick={() => setRemoved(el.g)}><Zap size={16} /> {el.g === 1 ? "Remove an outer electron" : "Remove two outer electrons"}</button>
             <button className="pc-btn ghost" onClick={() => setRemoved(0)}><RotateCcw size={16} /> Reset</button>
           </div>
           {done && <div className="hy-balanced">✓ {el.sym} → {ion} + {el.g === 1 ? "e⁻" : "2e⁻"} — a stable noble-gas core is left.</div>}

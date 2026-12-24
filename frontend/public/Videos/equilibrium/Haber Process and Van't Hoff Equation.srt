@@ -1,204 +1,204 @@
 1
-00:00:04,350 --> 00:00:07,296
+00:00:03,955 --> 00:00:06,633
 Plants need nitrogen to grow.
 
 2
-00:00:07,546 --> 00:00:11,288
+00:00:06,860 --> 00:00:10,262
 Air is almost eighty percent nitrogen,
 
 3
-00:00:11,288 --> 00:00:14,761
+00:00:10,262 --> 00:00:13,419
 but plants cannot use it directly.
 
 4
-00:00:15,011 --> 00:00:18,570
+00:00:13,646 --> 00:00:16,882
 The Haber process turns it into ammonia,
 
 5
-00:00:18,570 --> 00:00:21,647
+00:00:16,882 --> 00:00:19,679
 the key ingredient of fertiliser.
 
 6
-00:00:23,647 --> 00:00:27,986
+00:00:21,497 --> 00:00:25,442
 The reaction is nitrogen plus three hydrogen,
 
 7
-00:00:27,986 --> 00:00:30,057
+00:00:25,442 --> 00:00:27,325
 making two ammonia.
 
 8
-00:00:30,307 --> 00:00:34,054
+00:00:27,552 --> 00:00:30,958
 It is reversible, and it is exothermic,
 
 9
-00:00:34,054 --> 00:00:36,283
+00:00:30,958 --> 00:00:32,985
 so heat is a product.
 
 10
-00:00:36,533 --> 00:00:41,165
+00:00:33,212 --> 00:00:37,423
 The gas moles also fall, from four to two.
 
 11
-00:00:43,165 --> 00:00:47,176
+00:00:39,241 --> 00:00:42,887
 Which conditions give the most ammonia?
 
 12
-00:00:47,176 --> 00:00:50,128
+00:00:42,887 --> 00:00:45,571
 Let us start with pressure.
 
 13
-00:00:50,378 --> 00:00:53,762
+00:00:45,798 --> 00:00:48,875
 There are fewer gas moles on the right,
 
 14
-00:00:53,762 --> 00:00:57,165
+00:00:48,875 --> 00:00:51,968
 so higher pressure gives more ammonia.
 
 15
-00:00:57,415 --> 00:01:02,691
+00:00:52,195 --> 00:00:56,992
 But very high pressure needs strong, costly equipment,
 
 16
-00:01:02,691 --> 00:01:07,135
+00:00:56,992 --> 00:01:01,032
 so plants use about two hundred atmospheres.
 
 17
-00:01:09,135 --> 00:01:13,823
+00:01:02,850 --> 00:01:07,112
 Now temperature. The reaction is exothermic,
 
 18
-00:01:13,823 --> 00:01:19,923
+00:01:07,112 --> 00:01:12,657
 so a low temperature gives a higher yield at equilibrium.
 
 19
-00:01:20,173 --> 00:01:22,422
+00:01:12,885 --> 00:01:14,929
 That is the blue curve.
 
 20
-00:01:22,672 --> 00:01:26,758
+00:01:15,156 --> 00:01:18,871
 But at low temperature the reaction is too slow,
 
 21
-00:01:26,758 --> 00:01:30,945
+00:01:18,871 --> 00:01:22,677
 and the green curve shows what is actually made.
 
 22
-00:01:31,195 --> 00:01:34,357
+00:01:22,905 --> 00:01:25,779
 So industry chooses a compromise,
 
 23
-00:01:34,357 --> 00:01:38,770
+00:01:25,779 --> 00:01:29,791
 around four hundred and fifty degrees Celsius.
 
 24
-00:01:40,770 --> 00:01:46,411
+00:01:31,609 --> 00:01:36,737
 An iron catalyst helps the reaction reach equilibrium faster,
 
 25
-00:01:46,411 --> 00:01:49,672
+00:01:36,737 --> 00:01:39,702
 but it does not change the yield.
 
 26
-00:01:49,922 --> 00:01:54,192
+00:01:39,929 --> 00:01:43,811
 The ammonia is cooled and removed as a liquid,
 
 27
-00:01:54,192 --> 00:01:58,825
+00:01:43,811 --> 00:01:48,023
 which pulls the equilibrium towards more product.
 
 28
-00:01:59,075 --> 00:02:02,916
+00:01:48,250 --> 00:01:51,742
 The unreacted gases are recycled.
 
 29
-00:02:04,916 --> 00:02:09,059
+00:01:53,560 --> 00:01:57,326
 Why does the yield fall when we heat the mixture?
 
 30
-00:02:09,309 --> 00:02:12,180
+00:01:57,554 --> 00:02:00,164
 Because the equilibrium constant
 
 31
-00:02:12,180 --> 00:02:14,738
+00:02:00,164 --> 00:02:02,489
 K changes with temperature.
 
 32
-00:02:14,988 --> 00:02:18,646
+00:02:02,716 --> 00:02:06,042
 The Van't Hoff equation tells us how.
 
 33
-00:02:20,646 --> 00:02:23,846
+00:02:07,860 --> 00:02:10,769
 Here is the Van't Hoff equation.
 
 34
-00:02:24,096 --> 00:02:30,159
+00:02:10,996 --> 00:02:16,508
 K₁ and K₂ are the constants at temperatures T₁ and T₂,
 
 35
-00:02:30,159 --> 00:02:31,591
+00:02:16,508 --> 00:02:17,810
 in kelvin.
 
 36
-00:02:31,841 --> 00:02:36,779
+00:02:18,037 --> 00:02:22,526
 For an endothermic reaction, ΔH is positive,
 
 37
-00:02:36,779 --> 00:02:40,114
+00:02:22,526 --> 00:02:25,558
 so K increases when we heat.
 
 38
-00:02:40,364 --> 00:02:45,207
+00:02:25,785 --> 00:02:30,188
 For an exothermic reaction, ΔH is negative,
 
 39
-00:02:45,207 --> 00:02:48,550
+00:02:30,188 --> 00:02:33,227
 so K decreases when we heat.
 
 40
-00:02:50,550 --> 00:02:53,746
+00:02:35,045 --> 00:02:37,951
 Try the Haber reaction,
 
 41
-00:02:53,746 --> 00:02:59,327
+00:02:37,951 --> 00:02:43,025
 with ΔH equal to −92 200 joules per mole.
 
 42
-00:02:59,577 --> 00:03:04,529
+00:02:43,252 --> 00:02:47,754
 We heat it from 500 K to 600 K.
 
 43
-00:03:04,779 --> 00:03:13,212
+00:02:47,981 --> 00:02:55,647
 The equation gives ln(K₂/K₁) = −3.7.
 
 44
-00:03:13,462 --> 00:03:17,372
+00:02:55,875 --> 00:02:59,429
 So K becomes about forty times smaller,
 
 45
-00:03:17,372 --> 00:03:19,596
+00:02:59,429 --> 00:03:01,451
 and the yield falls.
 
 46
-00:03:21,596 --> 00:03:24,521
+00:03:03,269 --> 00:03:05,928
 Let us remember the key points.
 
 47
-00:03:24,771 --> 00:03:27,805
+00:03:06,155 --> 00:03:08,914
 High pressure favours ammonia.
 
 48
-00:03:28,055 --> 00:03:32,822
+00:03:09,141 --> 00:03:13,475
 A compromise temperature balances yield and speed.
 
 49
-00:03:33,072 --> 00:03:37,107
+00:03:13,702 --> 00:03:17,370
 A catalyst and removing ammonia also help.
 
 50
-00:03:37,357 --> 00:03:43,675
+00:03:17,597 --> 00:03:23,341
 And the Van't Hoff equation shows that, for an exothermic reaction,
 
 51
-00:03:43,675 --> 00:03:47,009
+00:03:23,341 --> 00:03:26,372
 K falls as the temperature rises.
 

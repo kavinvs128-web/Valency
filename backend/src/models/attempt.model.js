@@ -11,7 +11,7 @@ const breakdownItemSchema = new mongoose.Schema(
 
 const attemptSchema = new mongoose.Schema(
   {
-    user: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true, index: true },
+    user: { type: mongoose.Schema.Types.ObjectId, ref: 'User', required: true, index: true },//referencing
     assessment: { type: String, required: true, trim: true },
     score: { type: String, required: true },
     scorePct: { type: Number, required: true, min: 0, max: 100 },

@@ -683,7 +683,7 @@ title="Live Books"
 
 text="Explore interactive chemistry books with animations & live examples."
 
-badge="3 Books"
+
 
 color="blue"
 
@@ -702,7 +702,7 @@ title="Weekly Test"
 
 text="Take this week's chemistry quiz, or practice past topics any time."
 
-badge="Try Now"
+
 
 color="red"
 onClick={goToSurpriseTest}
@@ -720,7 +720,6 @@ title="Calendar"
 
 text="Track your lessons, deadlines, and upcoming chemistry events."
 
-badge="3 Events"
 
 color="green"
 onClick={() => window.open("https://calendar.google.com/", "_blank", "noopener,noreferrer")}
@@ -738,7 +737,7 @@ title="Reaction Log"
 
 text="Review your logged reactions, scores, and performance trends."
 
-badge="0 Reactions"
+
 
 color="violet"
 onClick={goToReactionLog}
@@ -766,58 +765,7 @@ onClick={goToReactionLog}
 
 
 
-function CountUp({ value, duration = 900 }) {
-
-  const [display, setDisplay] = useState(0);
-
-  useEffect(() => {
-
-    let raf;
-    const startTime = performance.now();
-
-    function tick(now) {
-
-      const progress = Math.min((now - startTime) / duration, 1);
-      const eased = 1 - Math.pow(1 - progress, 3);
-
-      setDisplay(Math.round(eased * value));
-
-      if (progress < 1) {
-        raf = requestAnimationFrame(tick);
-      }
-
-    }
-
-    raf = requestAnimationFrame(tick);
-
-    return () => cancelAnimationFrame(raf);
-
-  }, [value, duration]);
-
-  return display;
-
-}
-
-function BadgeText({ badge }) {
-
-  const match = /^(\d+)(.*)$/.exec(badge);
-
-  if (!match) {
-    return badge;
-  }
-
-  const [, numberPart, rest] = match;
-
-  return (
-    <>
-      <CountUp value={Number(numberPart)} />
-      {rest}
-    </>
-  );
-
-}
-
-function Card({icon,title,text,badge,color,onClick}){
+function Card({icon,title,text,color,onClick}){
 
 
 return(
@@ -852,12 +800,6 @@ return(
 
 
 <div className="card-footer">
-
-
-<span>
-<BadgeText badge={badge} />
-</span>
-
 
 
 <button>

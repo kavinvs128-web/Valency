@@ -99,6 +99,11 @@ async function signIn(req, res, next) {
       return res.status(401).json({ message: 'Invalid email or password.' });
     }
 
+    // Accounts made with "Continue with Google" have no password to compare against.
+    if (!user.passwordHash) {
+      return res.status(401).json({ message: 'This account uses Google sign-in. Please use "Continue with Google".' });
+    }
+
     const ok = await bcrypt.compare(password, user.passwordHash);
     if (!ok) {
       return res.status(401).json({ message: 'Invalid email or password.' });

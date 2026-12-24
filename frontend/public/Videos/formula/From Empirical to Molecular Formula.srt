@@ -1,0 +1,40 @@
+1
+00:00:00,750 --> 00:00:04,504
+The empirical formula gives the simplest ratio.
+
+2
+00:00:04,754 --> 00:00:08,276
+The molecular formula gives the actual number of atoms.
+
+3
+00:00:10,646 --> 00:00:13,214
+Our unit CH₂O weighs thirty,
+
+4
+00:00:13,214 --> 00:00:17,884
+but the real molecule weighs one hundred and eighty.
+
+5
+00:00:20,524 --> 00:00:24,188
+Divide the molecular mass by the empirical mass.
+
+6
+00:00:24,438 --> 00:00:27,258
+The answer, n, is six.
+
+7
+00:00:30,370 --> 00:00:34,081
+Multiply every subscript by six
+
+8
+00:00:34,081 --> 00:00:37,781
+and you have C₆H₁₂O₆, glucose.
+
+9
+00:00:40,259 --> 00:00:42,969
+The same trick turns CH,
+
+10
+00:00:42,969 --> 00:00:48,850
+with molecular mass seventy-eight, into benzene, C₆H₆.
+

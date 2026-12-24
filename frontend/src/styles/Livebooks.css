@@ -273,6 +273,21 @@
 @media (max-width: 700px) {
   .lb-topbar {
     padding: 12px 16px;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .lb-top-left {
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .lb-logo-img {
+    width: 110px;
+  }
+  .lb-divider {
+    display: none;
+  }
+  .lb-back-btn {
+    font-size: 16px;
   }
   .lb-hero-title {
     font-size: 34px;

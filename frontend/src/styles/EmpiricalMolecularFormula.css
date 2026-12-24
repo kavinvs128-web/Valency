@@ -472,12 +472,6 @@
 }
 
 /* ============ READ MORE (career roadmap CTA) ============ */
-.emf-read-more-row {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  margin: 48px 0 0;
-}
 .emf-read-more-btn {
   display: inline-flex;
   align-items: center;
@@ -683,3 +677,13 @@
 .emf-root.light .emf-qp-result-divider { border-top-color: #e2e8f0; }
 .emf-root.light .emf-qp-result-msg { color: #475569; }
 .emf-root.light .emf-qp-breakdown-row { color: #334155; }
+
+/* "Beyond the Bond" link card — same card as the other lessons */
+.emf-beyond-card { display: flex; align-items: flex-start; gap: 24px; margin: 48px 0 0; padding: 34px 38px; background: #0d1527; border: 2px solid #1e2a3a; border-left: 6px solid #fb923c; border-radius: 16px; }
+.emf-beyond-icon { font-size: 52px; flex-shrink: 0; line-height: 1; }
+.emf-beyond-body h3 { margin: 0 0 10px; font-size: 32px; font-weight: 800; color: #f1f5f9; }
+.emf-beyond-body p { margin: 0 0 22px; font-size: 22px; line-height: 1.6; color: #94a3b8; max-width: 760px; }
+.emf-root.light .emf-beyond-card { background: #ffffff; border-color: #e2e8f0; border-left-color: #fb923c; }
+.emf-root.light .emf-beyond-body h3 { color: #0f172a; }
+.emf-root.light .emf-beyond-body p { color: #475569; }
+@media (max-width: 700px) { .emf-beyond-card { flex-direction: column; padding: 22px; gap: 12px; } .emf-beyond-body h3 { font-size: 26px; } .emf-beyond-body p { font-size: 18px; } }

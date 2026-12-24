@@ -1,0 +1,232 @@
+1
+00:00:03,955 --> 00:00:05,849
+One molecule, one attacker,
+
+2
+00:00:05,849 --> 00:00:08,839
+and two completely different ways to react.
+
+3
+00:00:09,066 --> 00:00:12,934
+A haloalkane has a polar bond between carbon and halogen,
+
+4
+00:00:12,934 --> 00:00:15,476
+so the carbon is slightly positive.
+
+5
+00:00:15,704 --> 00:00:16,905
+That is a target.
+
+6
+00:00:18,724 --> 00:00:21,851
+An electron rich nucleophile attacks that
+
+7
+00:00:21,851 --> 00:00:24,570
+carbon and pushes the halogen out.
+
+8
+00:00:24,797 --> 00:00:27,245
+This is nucleophilic substitution.
+
+9
+00:00:27,472 --> 00:00:29,785
+Hydroxide gives an alcohol.
+
+10
+00:00:29,785 --> 00:00:34,675
+Cyanide gives a nitrile, and the chain grows by one carbon.
+
+11
+00:00:34,903 --> 00:00:38,661
+The halide that leaves is called the leaving group.
+
+12
+00:00:38,661 --> 00:00:42,441
+Iodide leaves most easily, fluoride hardly at all.
+
+13
+00:00:44,259 --> 00:00:46,892
+First route: SN2.
+
+14
+00:00:47,119 --> 00:00:50,237
+Watch hydroxide meet bromomethane.
+
+15
+00:00:50,465 --> 00:00:54,053
+The bromine side is guarded, so it attacks from the back.
+
+16
+00:00:54,280 --> 00:00:57,068
+For an instant the carbon is half bonded
+
+17
+00:00:57,068 --> 00:00:59,526
+to oxygen and half bonded to bromine.
+
+18
+00:00:59,526 --> 00:01:01,694
+This is the transition state.
+
+19
+00:01:01,921 --> 00:01:03,565
+Then bromide leaves.
+
+20
+00:01:03,565 --> 00:01:07,383
+It all happens in one step, with no intermediate.
+
+21
+00:01:09,201 --> 00:01:11,801
+Both partners meet in that single step,
+
+22
+00:01:11,801 --> 00:01:14,737
+so the rate depends on both concentrations.
+
+23
+00:01:14,965 --> 00:01:16,343
+It is second order.
+
+24
+00:01:16,570 --> 00:01:18,420
+And look at the other groups:
+
+25
+00:01:18,420 --> 00:01:22,017
+they have flipped over, like an umbrella in a strong wind.
+
+26
+00:01:22,245 --> 00:01:25,113
+We call this inversion of configuration.
+
+27
+00:01:26,931 --> 00:01:29,715
+SN2 needs room behind the carbon.
+
+28
+00:01:29,943 --> 00:01:32,346
+A methyl halide is wide open.
+
+29
+00:01:32,346 --> 00:01:35,219
+A primary halide is a little crowded,
+
+30
+00:01:35,219 --> 00:01:40,057
+a secondary one much more, and a tertiary halide is blocked.
+
+31
+00:01:40,285 --> 00:01:42,124
+This is steric hindrance.
+
+32
+00:01:43,942 --> 00:01:46,805
+So what does a tertiary halide do?
+
+33
+00:01:46,805 --> 00:01:49,525
+It takes the second route: SN1.
+
+34
+00:01:49,752 --> 00:01:52,783
+Take 2-bromo-2-methylpropane.
+
+35
+00:01:53,010 --> 00:01:56,542
+First the bond to bromine breaks on its own,
+
+36
+00:01:56,542 --> 00:02:00,089
+and bromide drifts away. This step is slow.
+
+37
+00:02:00,316 --> 00:02:02,373
+What remains is a carbocation,
+
+38
+00:02:02,373 --> 00:02:05,448
+with a positive charge on the central carbon.
+
+39
+00:02:05,675 --> 00:02:07,759
+Then, in a fast second step,
+
+40
+00:02:07,759 --> 00:02:10,805
+hydroxide attacks, and we get an alcohol.
+
+41
+00:02:12,624 --> 00:02:15,822
+Only the haloalkane is in the slow step,
+
+42
+00:02:15,822 --> 00:02:18,438
+so the reaction is first order.
+
+43
+00:02:18,665 --> 00:02:21,335
+The more stable the carbocation,
+
+44
+00:02:21,335 --> 00:02:25,935
+the easier SN1 becomes, and tertiary is the most stable.
+
+45
+00:02:26,163 --> 00:02:28,010
+Water and alcohols help,
+
+46
+00:02:28,010 --> 00:02:30,906
+by surrounding and steadying the ions.
+
+47
+00:02:32,725 --> 00:02:34,474
+The carbocation is flat,
+
+48
+00:02:34,474 --> 00:02:37,798
+so the nucleophile can attack from either face.
+
+49
+00:02:38,025 --> 00:02:40,202
+A chiral starting material often
+
+50
+00:02:40,202 --> 00:02:42,345
+gives both mirror image forms.
+
+51
+00:02:42,573 --> 00:02:44,239
+This is racemisation,
+
+52
+00:02:44,239 --> 00:02:47,525
+though not always in exactly equal amounts.
+
+53
+00:02:49,344 --> 00:02:50,967
+Here is the duel.
+
+54
+00:02:51,195 --> 00:02:54,468
+SN2: one step, one energy hill,
+
+55
+00:02:54,468 --> 00:02:58,616
+favoured by methyl and primary halides.
+
+56
+00:02:58,844 --> 00:03:04,730
+SN1: two steps, two hills, favoured by tertiary halides.
+
+57
+00:03:04,957 --> 00:03:06,038
+In any question,
+
+58
+00:03:06,038 --> 00:03:08,823
+look first at the carbon holding the halogen.
+

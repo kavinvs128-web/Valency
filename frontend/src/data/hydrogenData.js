@@ -306,7 +306,7 @@ export const everyday = [
 ];
 
 export const industrial = [
-  { t: "Fertiliser industry", d: "Hydrogen combines with nitrogen to manufacture ammonia." },
+  { t: "Fertiliser industry", d: "Hydrogen combines with nitrogen to manufacture ammonia(Haber process)." },
   { t: "Refineries", d: "Removes sulphur and helps convert heavy hydrocarbon fractions into lighter products." },
   { t: "Chemical processing", d: "Hydrogenation is used in selected chemical and food-processing applications." },
   { t: "Energy", d: "Fuel cells and hydrogen storage are being developed for transport, industry and grid balancing." },
@@ -406,7 +406,7 @@ export const flashcards = [
   ["Formula of heavy water?", "D₂O"],
   ["Formula of hydrogen gas?", "H₂"],
   ["Process used to manufacture ammonia?", "Haber process"],
-  ["Ion in ionic hydrides?", "H⁻"],
+  ["Negative ion in ionic hydrides?", "H⁻"],
   ["Ions mainly responsible for hard water?", "Ca²⁺ and Mg²⁺"],
   ["Method removing temporary hardness by heating?", "Boiling"],
   ["Formula of hydrogen peroxide?", "H₂O₂"],

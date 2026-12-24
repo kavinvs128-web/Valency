@@ -1,0 +1,160 @@
+1
+00:00:03,955 --> 00:00:07,854
+Valence bond theory explains a covalent bond
+
+2
+00:00:07,854 --> 00:00:12,011
+as the overlap of half-filled atomic orbitals.
+
+3
+00:00:12,238 --> 00:00:16,083
+The two electrons must have opposite spins.
+
+4
+00:00:16,310 --> 00:00:20,108
+The greater the overlap, the stronger the bond.
+
+5
+00:00:21,926 --> 00:00:26,612
+Head-on overlap, along the line joining the nuclei,
+
+6
+00:00:26,612 --> 00:00:28,588
+forms a sigma bond.
+
+7
+00:00:28,815 --> 00:00:34,376
+Sideways overlap of parallel p orbitals forms a pi bond.
+
+8
+00:00:34,604 --> 00:00:35,994
+In a pi bond,
+
+9
+00:00:35,994 --> 00:00:40,875
+the electron density lies above and below the axis.
+
+10
+00:00:42,694 --> 00:00:48,536
+A single bond is one sigma bond. A double bond is one
+
+11
+00:00:48,536 --> 00:00:54,786
+sigma and one pi. A triple bond is one sigma and two pi.
+
+12
+00:00:55,014 --> 00:01:00,828
+In ethene, there are four C H bonds and one C C sigma bond,
+
+13
+00:01:00,828 --> 00:01:04,652
+so five sigma bonds, and one pi bond.
+
+14
+00:01:06,470 --> 00:01:09,812
+Carbon has two unpaired p electrons,
+
+15
+00:01:09,812 --> 00:01:13,331
+yet methane has four identical bonds.
+
+16
+00:01:13,558 --> 00:01:17,485
+To explain this, orbitals of similar
+
+17
+00:01:17,485 --> 00:01:22,015
+energy mix. This is called hybridisation.
+
+18
+00:01:22,242 --> 00:01:27,877
+One s and three p orbitals make four equivalent sp³ orbitals,
+
+19
+00:01:27,877 --> 00:01:31,829
+pointing to the corners of a tetrahedron.
+
+20
+00:01:33,647 --> 00:01:41,194
+Mixing one s and one p gives two sp orbitals. They are linear,
+
+21
+00:01:41,194 --> 00:01:42,950
+as in BeCl₂.
+
+22
+00:01:43,177 --> 00:01:47,264
+One s and two p give three sp² orbitals,
+
+23
+00:01:47,264 --> 00:01:51,153
+which are trigonal planar, as in BF₃.
+
+24
+00:01:51,380 --> 00:01:54,125
+One s and three p give sp³,
+
+25
+00:01:54,125 --> 00:01:57,801
+which is tetrahedral, as in methane.
+
+26
+00:01:58,028 --> 00:02:01,668
+More orbitals, such as d orbitals,
+
+27
+00:02:01,668 --> 00:02:07,100
+give the larger shapes seen in PCl five and SF six.
+
+28
+00:02:08,918 --> 00:02:12,882
+Unhybridised p orbitals can still overlap
+
+29
+00:02:12,882 --> 00:02:15,570
+sideways to form pi bonds.
+
+30
+00:02:15,797 --> 00:02:20,543
+In ethene, each carbon is sp² hybridised,
+
+31
+00:02:20,543 --> 00:02:25,489
+and the C=C bond has one sigma and one pi.
+
+32
+00:02:25,716 --> 00:02:30,128
+In ethyne, each carbon is sp hybridised,
+
+33
+00:02:30,128 --> 00:02:35,465
+and the C≡C bond has one sigma and two pi bonds.
+
+34
+00:02:37,283 --> 00:02:39,942
+Let us remember the key points.
+
+35
+00:02:40,169 --> 00:02:43,000
+Sigma bonds overlap head-on,
+
+36
+00:02:43,000 --> 00:02:46,107
+and pi bonds overlap sideways.
+
+37
+00:02:46,335 --> 00:02:49,505
+Hybridisation mixes orbitals to match
+
+38
+00:02:49,505 --> 00:02:51,887
+the shape of the molecule.
+
+39
+00:02:52,115 --> 00:02:56,683
+And the hybridisation tells us the geometry: linear,
+
+40
+00:02:56,683 --> 00:02:59,586
+trigonal planar or tetrahedral.
+

@@ -1155,12 +1155,6 @@ box-shadow:
 
 }
 
-.or-read-more-row {
-  width: 100%;
-  display: flex;
-  justify-content: center;
-  margin: 60px 0 70px;
-}
 
 .or-read-more-btn {
   display: inline-flex;
@@ -1344,3 +1338,12 @@ box-shadow:
 
 .or-root.light .lesson-video-wrapper { background: rgba(241,245,249,0.9); box-shadow: 0 0 40px rgba(56,189,248,.15); }
 
+/* "Beyond the Bond" link card — same card as the other lessons */
+.or-beyond-card { display: flex; align-items: flex-start; gap: 24px; margin: 48px 0 0; padding: 34px 38px; background: #0d1527; border: 2px solid #1e2a3a; border-left: 6px solid #fb923c; border-radius: 16px; }
+.or-beyond-icon { font-size: 52px; flex-shrink: 0; line-height: 1; }
+.or-beyond-body h3 { margin: 0 0 10px; font-size: 32px; font-weight: 800; color: #f1f5f9; }
+.or-beyond-body p { margin: 0 0 22px; font-size: 22px; line-height: 1.6; color: #94a3b8; max-width: 760px; }
+.or-root.light .or-beyond-card { background: #ffffff; border-color: #e2e8f0; border-left-color: #fb923c; }
+.or-root.light .or-beyond-body h3 { color: #0f172a; }
+.or-root.light .or-beyond-body p { color: #475569; }
+@media (max-width: 700px) { .or-beyond-card { flex-direction: column; padding: 22px; gap: 12px; } .or-beyond-body h3 { font-size: 26px; } .or-beyond-body p { font-size: 18px; } }

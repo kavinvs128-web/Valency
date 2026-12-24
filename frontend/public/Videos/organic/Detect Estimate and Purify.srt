@@ -1,0 +1,348 @@
+1
+00:00:03,955 --> 00:00:07,616
+To find which elements an organic compound contains,
+
+2
+00:00:07,616 --> 00:00:09,175
+we first need ions.
+
+3
+00:00:09,402 --> 00:00:11,896
+But organic compounds are covalent,
+
+4
+00:00:11,896 --> 00:00:13,861
+so there are no ions to test.
+
+5
+00:00:13,861 --> 00:00:16,577
+Lassaigne's test solves this problem.
+
+6
+00:00:16,805 --> 00:00:19,792
+We heat the compound with sodium metal.
+
+7
+00:00:19,792 --> 00:00:22,714
+Carbon and nitrogen form sodium cyanide,
+
+8
+00:00:22,714 --> 00:00:24,923
+sulphur forms sodium sulphide,
+
+9
+00:00:24,923 --> 00:00:27,574
+and halogens form sodium halides.
+
+10
+00:00:27,801 --> 00:00:29,492
+These dissolve in water,
+
+11
+00:00:29,492 --> 00:00:33,077
+and the solution is called the sodium fusion extract.
+
+12
+00:00:34,895 --> 00:00:37,490
+Each ion gives its own colour test.
+
+13
+00:00:37,717 --> 00:00:41,021
+For nitrogen, add iron sulphate and acid.
+
+14
+00:00:41,021 --> 00:00:43,662
+A Prussian blue colour appears.
+
+15
+00:00:43,889 --> 00:00:47,782
+For sulphur, sodium nitroprusside gives violet,
+
+16
+00:00:47,782 --> 00:00:51,225
+and lead acetate gives a black precipitate.
+
+17
+00:00:51,225 --> 00:00:54,513
+If nitrogen and sulphur are both present,
+
+18
+00:00:54,513 --> 00:00:57,323
+ferric chloride gives blood red.
+
+19
+00:00:57,550 --> 00:01:01,061
+For halogens, first boil with nitric acid,
+
+20
+00:01:01,061 --> 00:01:03,023
+then add silver nitrate.
+
+21
+00:01:03,023 --> 00:01:04,750
+Chlorine gives white,
+
+22
+00:01:04,750 --> 00:01:08,116
+bromine pale yellow, and iodine yellow.
+
+23
+00:01:08,344 --> 00:01:11,731
+The boiling destroys cyanide and sulphide ions,
+
+24
+00:01:11,731 --> 00:01:14,465
+which would give false precipitates.
+
+25
+00:01:16,283 --> 00:01:18,542
+To measure the carbon and hydrogen,
+
+26
+00:01:18,542 --> 00:01:21,363
+we burn a weighed sample with copper oxide.
+
+27
+00:01:21,590 --> 00:01:24,336
+All the carbon becomes carbon dioxide,
+
+28
+00:01:24,336 --> 00:01:26,973
+and all the hydrogen becomes water.
+
+29
+00:01:27,200 --> 00:01:30,013
+Water is absorbed by calcium chloride,
+
+30
+00:01:30,013 --> 00:01:34,015
+and carbon dioxide is absorbed by potassium hydroxide.
+
+31
+00:01:34,243 --> 00:01:36,036
+The increase in mass of each
+
+32
+00:01:36,036 --> 00:01:38,265
+tube tells us how much was formed.
+
+33
+00:01:40,083 --> 00:01:43,508
+The percentage of carbon is twelve over forty-four,
+
+34
+00:01:43,508 --> 00:01:45,596
+times the mass of carbon dioxide
+
+35
+00:01:45,596 --> 00:01:47,557
+over the mass of the compound,
+
+36
+00:01:47,557 --> 00:01:48,860
+times a hundred.
+
+37
+00:01:49,087 --> 00:01:52,264
+The percentage of hydrogen is two over eighteen,
+
+38
+00:01:52,264 --> 00:01:55,676
+times the mass of water over the mass of the compound,
+
+39
+00:01:55,676 --> 00:01:56,958
+times a hundred.
+
+40
+00:01:57,185 --> 00:02:00,768
+Take zero point two five gram of a compound,
+
+41
+00:02:00,768 --> 00:02:05,362
+which gives zero point five five gram of carbon dioxide.
+
+42
+00:02:05,589 --> 00:02:08,068
+Carbon is twelve over forty-four,
+
+43
+00:02:08,068 --> 00:02:11,719
+times zero point five five over zero point two five,
+
+44
+00:02:11,719 --> 00:02:14,702
+times a hundred. That is sixty percent.
+
+45
+00:02:14,929 --> 00:02:18,710
+If it also gave zero point one five gram of water,
+
+46
+00:02:18,710 --> 00:02:21,354
+hydrogen would be two over eighteen,
+
+47
+00:02:21,354 --> 00:02:25,069
+times zero point one five over zero point two five.
+
+48
+00:02:25,069 --> 00:02:27,655
+That is six point seven percent.
+
+49
+00:02:27,882 --> 00:02:31,796
+Oxygen is never measured. We find it by difference.
+
+50
+00:02:32,024 --> 00:02:36,352
+Nitrogen is estimated by the Dumas or Kjeldahl method,
+
+51
+00:02:36,352 --> 00:02:40,162
+and halogens and sulphur by the Carius method.
+
+52
+00:02:41,980 --> 00:02:45,185
+Once we know the compound, we must purify it.
+
+53
+00:02:45,412 --> 00:02:48,426
+Every purification method uses one physical
+
+54
+00:02:48,426 --> 00:02:52,055
+difference between the compound and its impurities.
+
+55
+00:02:52,283 --> 00:02:57,015
+If solubility changes with temperature, use crystallisation.
+
+56
+00:02:57,015 --> 00:03:00,255
+If one solid sublimes, use sublimation.
+
+57
+00:03:00,482 --> 00:03:03,677
+If boiling points differ, use distillation.
+
+58
+00:03:03,677 --> 00:03:06,735
+If solubility differs between two solvents,
+
+59
+00:03:06,735 --> 00:03:08,979
+use differential extraction.
+
+60
+00:03:09,206 --> 00:03:12,925
+And if the compounds are held differently by a surface,
+
+61
+00:03:12,925 --> 00:03:14,433
+use chromatography.
+
+62
+00:03:16,251 --> 00:03:19,127
+There are three special kinds of distillation.
+
+63
+00:03:19,355 --> 00:03:22,161
+Fractional distillation separates liquids
+
+64
+00:03:22,161 --> 00:03:23,878
+with close boiling points,
+
+65
+00:03:23,878 --> 00:03:26,013
+using a fractionating column.
+
+66
+00:03:26,240 --> 00:03:28,955
+Steam distillation is for liquids that
+
+67
+00:03:28,955 --> 00:03:30,476
+do not mix with water,
+
+68
+00:03:30,476 --> 00:03:31,601
+such as aniline.
+
+69
+00:03:31,601 --> 00:03:35,135
+They distil with steam below one hundred degrees.
+
+70
+00:03:35,362 --> 00:03:37,515
+Some liquids, such as glycerol,
+
+71
+00:03:37,515 --> 00:03:41,336
+break down before they reach their normal boiling point.
+
+72
+00:03:41,564 --> 00:03:44,819
+For these we use distillation under reduced pressure.
+
+73
+00:03:44,819 --> 00:03:47,587
+Lower pressure means a lower boiling point.
+
+74
+00:03:49,405 --> 00:03:53,326
+In chromatography, the compounds race up a surface,
+
+75
+00:03:53,326 --> 00:03:55,883
+and each runs at its own speed.
+
+76
+00:03:56,110 --> 00:04:00,514
+A compound that sticks strongly to the surface lags behind.
+
+77
+00:04:00,514 --> 00:04:04,012
+One that prefers the moving solvent runs far.
+
+78
+00:04:04,239 --> 00:04:07,418
+The R f value is the distance moved by the spot,
+
+79
+00:04:07,418 --> 00:04:10,875
+divided by the distance moved by the solvent front.
+
+80
+00:04:11,102 --> 00:04:14,565
+If a spot travels three point two centimetres,
+
+81
+00:04:14,565 --> 00:04:18,686
+and the solvent travels eight, R f is zero point four.
+
+82
+00:04:18,914 --> 00:04:21,554
+R f is always less than one.
+
+83
+00:04:23,372 --> 00:04:25,301
+Let us remember the key points.
+
+84
+00:04:25,528 --> 00:04:30,295
+To detect elements, fuse with sodium, then use colour tests.
+
+85
+00:04:30,522 --> 00:04:34,523
+To estimate them, burn, weigh and calculate.
+
+86
+00:04:34,750 --> 00:04:37,841
+And to purify, find the physical difference,
+
+87
+00:04:37,841 --> 00:04:40,169
+and choose the matching method.
+

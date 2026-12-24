@@ -26,7 +26,7 @@ export function WaterMolecule() {
           )}
           {view === "polar" && (
             <g style={{ animation: "pcFade .5s ease" }}>
-              <text x="160" y="36" textAnchor="middle" fontSize="24" fontWeight="800" fill="#f87171">δ−</text>
+              <text x="160" y="36" textAnchor="middle" fontSize="24" fontWeight="800" fill="#f87171">δ2−</text>
               <text x="82" y="124" textAnchor="middle" fontSize="22" fontWeight="800" fill="#22d3ee">δ+</text>
               <text x="238" y="124" textAnchor="middle" fontSize="22" fontWeight="800" fill="#22d3ee">δ+</text>
               <path d="M 160 175 L 160 135" stroke="#a78bfa" strokeWidth="4" />
@@ -49,7 +49,7 @@ export function WaterMolecule() {
             </ul>
           ) : (
             <ul className="hy-list">
-              <li>Oxygen attracts the shared electrons more strongly, so it carries a small negative charge (δ−).</li>
+              <li>Oxygen attracts the shared electrons more strongly, so it carries a small negative charge (δ2−).</li>
               <li>Each hydrogen carries a small positive charge (δ+).</li>
               <li>Because the molecule is bent, these charges do not cancel — water is <b>polar</b>.</li>
             </ul>
@@ -374,6 +374,8 @@ function IntraPic() {
   return (
     <svg viewBox="0 0 330 230" className="hy-water-svg" aria-hidden="true">
       <polygon points="170,82 211,106 211,154 170,178 129,154 129,106" fill="rgba(148,163,184,.1)" stroke="#94a3b8" strokeWidth="3" />
+      {/* three alternating double bonds of the benzene ring */}
+      <path d="M173.3 93.5 L199.5 108.9 M199.5 151.1 L173.3 166.5 M137.2 145.4 L137.2 114.6" stroke="#94a3b8" strokeWidth="3" strokeLinecap="round" />
       <line x1="129" y1="106" x2="95" y2="78" stroke="#cbd5e1" strokeWidth="4" />
       <line x1="170" y1="82" x2="170" y2="46" stroke="#cbd5e1" strokeWidth="4" />
       <line x1="170" y1="46" x2="136" y2="22" stroke="#cbd5e1" strokeWidth="4" />

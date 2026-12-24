@@ -1,0 +1,276 @@
+1
+00:00:03,955 --> 00:00:07,509
+Light a gas stove, fill a car, burn a candle:
+
+2
+00:00:07,509 --> 00:00:09,445
+you are using alkanes.
+
+3
+00:00:09,673 --> 00:00:14,437
+Alkanes are hydrocarbons with only single bonds,
+
+4
+00:00:14,437 --> 00:00:18,254
+and their general formula is CₙH₂ₙ₊₂.
+
+5
+00:00:18,481 --> 00:00:21,845
+Methane, ethane, propane, butane.
+
+6
+00:00:22,073 --> 00:00:25,458
+In this video we will see why they are so stable,
+
+7
+00:00:25,458 --> 00:00:29,064
+and how a flash of light can still make them react.
+
+8
+00:00:30,882 --> 00:00:35,685
+Every carbon in an alkane is sp³ hybridised.
+
+9
+00:00:35,913 --> 00:00:40,263
+Its four bonds point to the corners of a tetrahedron,
+
+10
+00:00:40,263 --> 00:00:42,128
+109.5 degrees apart.
+
+11
+00:00:42,355 --> 00:00:44,781
+From butane onwards the carbons can
+
+12
+00:00:44,781 --> 00:00:46,753
+be arranged in different ways,
+
+13
+00:00:46,753 --> 00:00:48,379
+called chain isomers.
+
+14
+00:00:48,606 --> 00:00:51,763
+A straight chain boils higher than a branched one,
+
+15
+00:00:51,763 --> 00:00:55,305
+because the long molecules touch more and attract more.
+
+16
+00:00:57,124 --> 00:01:00,038
+The C–C single bond can rotate.
+
+17
+00:01:00,265 --> 00:01:02,434
+Look straight down the bond in ethane.
+
+18
+00:01:02,661 --> 00:01:05,462
+In the staggered shape the hydrogens
+
+19
+00:01:05,462 --> 00:01:07,622
+are as far apart as possible,
+
+20
+00:01:07,622 --> 00:01:09,649
+so the energy is lowest.
+
+21
+00:01:09,876 --> 00:01:13,566
+In the eclipsed shape they line up, and repel each other,
+
+22
+00:01:13,566 --> 00:01:16,306
+about twelve kilojoules per mole higher.
+
+23
+00:01:16,534 --> 00:01:19,874
+That barrier is small, so the bond spins freely,
+
+24
+00:01:19,874 --> 00:01:23,500
+but the molecule spends most of its time staggered.
+
+25
+00:01:25,318 --> 00:01:27,787
+Alkanes can be made four ways.
+
+26
+00:01:28,015 --> 00:01:32,055
+Hydrogenation of an alkene with nickel or platinum.
+
+27
+00:01:32,283 --> 00:01:34,010
+The Wurtz reaction,
+
+28
+00:01:34,010 --> 00:01:36,874
+where an alkyl halide and sodium in
+
+29
+00:01:36,874 --> 00:01:39,965
+dry ether join two chains into one.
+
+30
+00:01:40,192 --> 00:01:41,559
+Decarboxylation,
+
+31
+00:01:41,559 --> 00:01:45,335
+heating a sodium salt of an acid with soda lime.
+
+32
+00:01:45,562 --> 00:01:48,125
+And reduction of an alkyl halide.
+
+33
+00:01:48,353 --> 00:01:49,865
+Alkanes also burn:
+
+34
+00:01:49,865 --> 00:01:54,280
+methane plus two oxygen gives carbon dioxide plus two water,
+
+35
+00:01:54,280 --> 00:01:55,810
+and lots of heat.
+
+36
+00:01:57,628 --> 00:02:01,265
+Alkanes are not polar, and their bonds are strong,
+
+37
+00:02:01,265 --> 00:02:03,550
+so they ignore most reagents.
+
+38
+00:02:03,777 --> 00:02:06,929
+But in ultraviolet light, chlorine reacts.
+
+39
+00:02:07,156 --> 00:02:09,288
+Step one is initiation.
+
+40
+00:02:09,288 --> 00:02:11,865
+A photon breaks the Cl–Cl bond
+
+41
+00:02:11,865 --> 00:02:15,253
+so that each atom keeps one electron.
+
+42
+00:02:15,480 --> 00:02:19,436
+We now have two chlorine free radicals, Cl•.
+
+43
+00:02:19,664 --> 00:02:24,155
+Radicals are hungry for an electron, and very reactive.
+
+44
+00:02:25,973 --> 00:02:27,556
+Now the chain begins.
+
+45
+00:02:27,784 --> 00:02:31,866
+A chlorine radical pulls a hydrogen off methane,
+
+46
+00:02:31,866 --> 00:02:34,752
+making HCl and a methyl radical.
+
+47
+00:02:34,979 --> 00:02:38,360
+The methyl radical then attacks a chlorine molecule,
+
+48
+00:02:38,360 --> 00:02:42,077
+making methyl chloride and a brand new chlorine radical.
+
+49
+00:02:42,305 --> 00:02:45,310
+That new radical starts the cycle again.
+
+50
+00:02:45,537 --> 00:02:47,882
+Each turn uses up reactants but
+
+51
+00:02:47,882 --> 00:02:50,573
+the number of radicals stays the same,
+
+52
+00:02:50,573 --> 00:02:53,905
+so one photon can drive thousands of cycles.
+
+53
+00:02:55,723 --> 00:02:59,393
+The chain ends when two radicals meet and pair up.
+
+54
+00:02:59,620 --> 00:03:01,765
+Two chlorines make Cl₂.
+
+55
+00:03:01,992 --> 00:03:05,411
+A methyl and a chlorine make methyl chloride.
+
+56
+00:03:05,411 --> 00:03:07,423
+Two methyls make ethane.
+
+57
+00:03:07,650 --> 00:03:11,076
+No new radical is made, so the chain stops.
+
+58
+00:03:11,304 --> 00:03:13,424
+If chlorine is in excess,
+
+59
+00:03:13,424 --> 00:03:17,009
+more hydrogens are replaced, giving a mixture:
+
+60
+00:03:17,009 --> 00:03:21,355
+dichloromethane, chloroform and carbon tetrachloride.
+
+61
+00:03:23,174 --> 00:03:24,914
+Finally, cracking.
+
+62
+00:03:25,141 --> 00:03:27,594
+Heat a long alkane without air,
+
+63
+00:03:27,594 --> 00:03:31,512
+and it splits into a shorter alkane and an alkene.
+
+64
+00:03:31,739 --> 00:03:36,498
+Decane gives octane and ethene, and the hydrogens balance.
+
+65
+00:03:38,316 --> 00:03:41,279
+Remember the three reactions of alkanes:
+
+66
+00:03:41,279 --> 00:03:45,002
+they burn, they substitute by free radicals in light,
+
+67
+00:03:45,002 --> 00:03:46,332
+and they crack.
+
+68
+00:03:46,559 --> 00:03:48,166
+Alkanes do not add.
+
+69
+00:03:48,394 --> 00:03:50,495
+Next, we meet the alkenes.
+

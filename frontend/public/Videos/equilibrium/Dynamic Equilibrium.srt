@@ -1,160 +1,160 @@
 1
-00:00:04,350 --> 00:00:08,120
+00:00:03,955 --> 00:00:07,382
 Think of a sealed bottle of soft drink.
 
 2
-00:00:08,371 --> 00:00:11,637
+00:00:07,610 --> 00:00:10,579
 Nothing seems to be happening inside.
 
 3
-00:00:11,887 --> 00:00:14,216
+00:00:10,806 --> 00:00:12,924
 But is that really true?
 
 4
-00:00:16,216 --> 00:00:20,521
+00:00:14,742 --> 00:00:18,655
 Some reactions can go in both directions.
 
 5
-00:00:20,771 --> 00:00:23,678
+00:00:18,883 --> 00:00:21,525
 Reactants turn into products,
 
 6
-00:00:23,678 --> 00:00:27,511
+00:00:21,525 --> 00:00:25,010
 and products turn back into reactants.
 
 7
-00:00:27,761 --> 00:00:30,890
+00:00:25,237 --> 00:00:28,082
 We call these reversible reactions,
 
 8
-00:00:30,890 --> 00:00:34,368
+00:00:28,082 --> 00:00:31,244
 and we write them with a double arrow.
 
 9
-00:00:36,368 --> 00:00:40,011
+00:00:33,062 --> 00:00:36,374
 Let us begin with only reactant A.
 
 10
-00:00:40,261 --> 00:00:43,126
+00:00:36,601 --> 00:00:39,205
 At first, there is no product,
 
 11
-00:00:43,126 --> 00:00:47,579
+00:00:39,205 --> 00:00:43,254
 so the reverse reaction has nothing to work on.
 
 12
-00:00:47,829 --> 00:00:52,262
+00:00:43,481 --> 00:00:47,511
 The forward reaction, however, starts fast,
 
 13
-00:00:52,262 --> 00:00:56,308
+00:00:47,511 --> 00:00:51,189
 because there is plenty of A to react.
 
 14
-00:00:58,308 --> 00:01:03,328
+00:00:53,007 --> 00:00:57,571
 As product B builds up, the reverse reaction begins.
 
 15
-00:01:03,578 --> 00:01:05,886
+00:00:57,798 --> 00:00:59,896
 Its rate slowly rises,
 
 16
-00:01:05,886 --> 00:01:09,607
+00:00:59,896 --> 00:01:03,279
 while the forward rate slowly falls.
 
 17
-00:01:11,607 --> 00:01:16,300
+00:01:05,097 --> 00:01:09,364
 After some time, the two rates become equal.
 
 18
-00:01:16,550 --> 00:01:20,646
+00:01:09,591 --> 00:01:13,315
 This state is called dynamic equilibrium.
 
 19
-00:01:22,646 --> 00:01:28,430
+00:01:15,133 --> 00:01:20,391
 Now look at the amounts. They no longer change.
 
 20
-00:01:28,680 --> 00:01:33,771
+00:01:20,618 --> 00:01:25,246
 But look at the molecules. They keep switching,
 
 21
-00:01:33,771 --> 00:01:37,521
+00:01:25,246 --> 00:01:28,655
 in both directions, all the time.
 
 22
-00:01:37,771 --> 00:01:41,045
+00:01:28,883 --> 00:01:31,859
 That is why we call it dynamic.
 
 23
-00:01:43,045 --> 00:01:47,347
+00:01:33,677 --> 00:01:37,588
 Equilibrium does not mean equal amounts.
 
 24
-00:01:47,597 --> 00:01:50,105
+00:01:37,815 --> 00:01:40,095
 Only the rates are equal.
 
 25
-00:01:50,355 --> 00:01:53,319
+00:01:40,323 --> 00:01:43,017
 The amounts can be very different,
 
 26
-00:01:53,319 --> 00:01:56,222
+00:01:43,017 --> 00:01:45,656
 and they depend on the reaction.
 
 27
-00:01:58,222 --> 00:02:02,333
+00:01:47,475 --> 00:01:51,212
 Equilibrium also needs a closed system.
 
 28
-00:02:02,583 --> 00:02:06,790
+00:01:51,439 --> 00:01:55,264
 In a sealed flask, the vapour cannot escape,
 
 29
-00:02:06,790 --> 00:02:11,097
+00:01:55,264 --> 00:01:59,179
 so condensation catches up with evaporation.
 
 30
-00:02:11,347 --> 00:02:14,848
+00:01:59,406 --> 00:02:02,589
 In an open pan, the vapour escapes,
 
 31
-00:02:14,848 --> 00:02:17,798
+00:02:02,589 --> 00:02:05,271
 and the balance never forms.
 
 32
-00:02:19,798 --> 00:02:22,117
+00:02:07,089 --> 00:02:09,197
 What about a catalyst?
 
 33
-00:02:22,367 --> 00:02:27,006
+00:02:09,425 --> 00:02:13,642
 A catalyst speeds up both directions equally.
 
 34
-00:02:27,256 --> 00:02:30,070
+00:02:13,869 --> 00:02:16,427
 Equilibrium is reached sooner,
 
 35
-00:02:30,070 --> 00:02:33,500
+00:02:16,427 --> 00:02:19,545
 but the final amounts stay the same.
 
 36
-00:02:35,500 --> 00:02:38,577
+00:02:21,364 --> 00:02:24,161
 Let us remember four ideas.
 
 37
-00:02:38,827 --> 00:02:43,331
+00:02:24,388 --> 00:02:28,483
 A reversible reaction goes in both directions.
 
 38
-00:02:43,581 --> 00:02:47,859
+00:02:28,710 --> 00:02:32,599
 At equilibrium, the two rates are equal.
 
 39
-00:02:48,109 --> 00:02:53,254
+00:02:32,826 --> 00:02:37,504
 The amounts stay constant, but they need not be equal.
 
 40
-00:02:53,504 --> 00:02:56,965
+00:02:37,731 --> 00:02:40,877
 And the molecules never stop moving.
 

@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { RotateCcw } from "lucide-react";
-import { NA_COMPOUNDS, CA_COMPOUNDS, LIME_STEPS, NAME_PAIRS, BIO_IONS } from "../../data/alkaliData.js";
+import { NA_COMPOUNDS, CA_COMPOUNDS, LIME_STEPS, SULPHATE_USES, NAME_PAIRS, BIO_IONS } from "../../data/alkaliData.js";
 
 /* ---------- sodium compounds ---------- */
 
@@ -133,6 +133,34 @@ export function PlasterSet() {
           {wet && <div className="hy-eqline al-pop">CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O</div>}
         </div>
       </div>
+    </div>
+  );
+}
+
+/* ---------- uses of gypsum and plaster of Paris ---------- */
+
+export function SulphateUses() {
+  return (
+    <div className="al-uses">
+      {SULPHATE_USES.map((s) => (
+        <div className="al-uses-col" key={s.name} style={{ "--c": s.tone }}>
+          <div className="al-uses-head">
+            <span className="al-card-ic">{s.ic}</span>
+            <div>
+              <h4>{s.name}</h4>
+              <div className="al-formula">{s.f}</div>
+            </div>
+          </div>
+          <ul>
+            {s.uses.map((u) => (
+              <li key={u.t}>
+                <span aria-hidden="true">{u.ic}</span>
+                <p><b>{u.t}.</b> {u.d}</p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ))}
     </div>
   );
 }

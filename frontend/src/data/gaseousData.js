@@ -61,7 +61,7 @@ export const variables = [
   { q: "Pressure", s: "P", u: "Pa, kPa, atm, bar, mmHg", d: "Force per unit area exerted by gas particles on the container walls.", c: "#fb7185", ic: "🧱" },
   { q: "Volume", s: "V", u: "m³, L, mL", d: "Space occupied by the gas.", c: "#22d3ee", ic: "📦" },
   { q: "Temperature", s: "T", u: "K", d: "Thermal state of the gas. Always use kelvin in gas-law calculations.", c: "#fb923c", ic: "🌡️" },
-  { q: "Amount", s: "n", u: "mol", d: "Amount of gas expressed in moles.", c: "#4ade80", ic: "⚛️" },
+  { q: "No. of moles", s: "n", u: "mol", d: "The number of moles of the gas.", c: "#4ade80", ic: "⚛️" },
 ];
 
 export const examplesOfGases = ["Oxygen", "Nitrogen", "Carbon dioxide", "Water vapour", "LPG vapour"];
@@ -122,7 +122,7 @@ export const VDW = [
 ];
 
 // Vapour pressure of liquid CO₂ (°C, atm), rounded data-table values.
-export const CO2_VP = [[0, 34.4], [10, 44.4], [20, 56.5], [25, 63.5], [30, 71.2], [31.1, 72.8]];
+export const CO2_VP = [[-50, 6.7], [-40, 9.9], [-30, 14.1], [-20, 19.4], [-10, 26.1], [0, 34.4], [10, 44.4], [20, 56.5], [25, 63.5], [30, 71.2], [31.1, 72.8]];
 
 /* ---------- worked examples ---------- */
 
@@ -185,7 +185,7 @@ export const thinkQs = [
 ];
 
 export const midQuizData = [
-  { q: "At constant temperature, if the pressure of a gas is tripled, its volume becomes…", options: ["3 times", "one third", "unchanged", "9 times"], correct: 1, explain: "Boyle's law: PV is constant." },
+  { q: "At constant temperature, if the pressure of a gas is tripled, its volume becomes ________ decreases.", options: ["3 times", "one third", "7 times", "9 times"], correct: 1, explain: "Boyle's law: PV is constant." },
   { q: "27 °C in kelvin is…", options: ["27 K", "246 K", "300 K", "327 K"], correct: 2, explain: "27 + 273.15 ≈ 300 K." },
   { q: "Which value of R matches P in atm and V in litres?", options: ["8.314", "0.0821", "0.08314", "1.987"], correct: 1, explain: "R = 0.0821 L atm mol⁻¹ K⁻¹." },
   { q: "The dry-gas pressure for a gas collected over water is…", options: ["P(total) + P(water)", "P(total) − P(water)", "P(water) − P(total)", "P(total) × P(water)"], correct: 1, explain: "Subtract the water-vapour pressure." },
@@ -256,7 +256,7 @@ export const chain = ["Particles in motion", "Pressure", "Gas laws", "PV = nRT",
 export const MATCH_PAIRS = [
   ["Boyle's law", "P₁V₁ = P₂V₂"],
   ["Charles's law", "V₁/T₁ = V₂/T₂"],
-  ["Pressure law", "P₁/T₁ = P₂/T₂"],
+  ["Gay-Lussac's law", "P₁/T₁ = P₂/T₂"],
   ["Avogadro's law", "V₁/n₁ = V₂/n₂"],
   ["Dalton's law", "P = p₁ + p₂ + …"],
   ["Graham's law", "r₁/r₂ = √(M₂/M₁)"],

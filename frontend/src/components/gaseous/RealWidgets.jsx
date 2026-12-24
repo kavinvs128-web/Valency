@@ -84,12 +84,23 @@ function satPressure(t) {
   return 72.8;
 }
 
+// The temperature at or below which CO₂ is liquid at this pressure; null if the slider cannot get that cold.
+function liquefyTemp(p) {
+  if (p < CO2_VP[0][1]) return null;
+  for (let i = 1; i < CO2_VP.length; i++) {
+    const [t0, p0] = CO2_VP[i - 1], [t1, p1] = CO2_VP[i];
+    if (p <= p1) return Math.floor(t0 + ((t1 - t0) * (p - p0)) / (p1 - p0));
+  }
+  return 31;
+}
+
 export function Liquefier() {
   const [t, setT] = useState(20);
   const [p, setP] = useState(20);
   const sat = satPressure(t);
   const liquid = sat !== null && p >= sat;
   const supercritical = sat === null && p > 72.8;
+  const coolTo = liquefyTemp(p);
   return (
     <div className="pc-panel">
       <div className="gs-lab">
@@ -99,12 +110,12 @@ export function Liquefier() {
           <b>{liquid ? "LIQUID" : supercritical ? "SUPERCRITICAL FLUID" : "GAS"}</b>
         </div>
         <div>
-          <Slider label="Temperature" value={t} min={0} max={60} step={1} unit="°C" tone="#fb923c" onChange={setT} />
+          <Slider label="Temperature" value={t} min={-50} max={60} step={1} unit="°C" tone="#fb923c" onChange={setT} />
           <Slider label="Pressure" value={p} min={1} max={100} step={1} unit="atm" tone="#a78bfa" onChange={setP} />
           <p className="hy-pt al-pop" key={`${liquid}${supercritical}${sat === null}`}>
             {sat === null
               ? supercritical ? "Above 31.1 °C and above 73 atm: a dense fluid that is neither an ordinary gas nor a liquid." : "Above the critical temperature of CO₂ (31.1 °C) no amount of pressure alone will make a liquid."
-              : liquid ? `Liquid CO₂: the pressure is at least ${sat.toFixed(0)} atm at ${t} °C.` : `Still a gas. At ${t} °C you need about ${sat.toFixed(0)} atm.`}
+              : liquid ? `Liquid CO₂: the pressure is at least ${sat.toFixed(0)} atm at ${t} °C.` : `Still a gas. At ${t} °C you need about ${sat.toFixed(0)} atm. ${coolTo === null ? "At this pressure cooling to −50 °C is not enough, so compress it too." : `Or keep ${p} atm and cool it to ${coolTo} °C.`}`}
           </p>
           <p className="pc-note">Numbers are for carbon dioxide. <span className="hy-extra">extra</span></p>
         </div>

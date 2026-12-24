@@ -1,0 +1,224 @@
+1
+00:00:03,955 --> 00:00:08,279
+Carbon has four valence electrons, so it forms four bonds.
+
+2
+00:00:08,279 --> 00:00:11,204
+This property is called tetravalency.
+
+3
+00:00:11,431 --> 00:00:15,697
+Carbon atoms also join to each other, in long chains,
+
+4
+00:00:15,697 --> 00:00:20,054
+in branches, and in rings. This is called catenation.
+
+5
+00:00:20,281 --> 00:00:23,641
+Four bonds per atom, and strong C–C bonds,
+
+6
+00:00:23,641 --> 00:00:26,717
+give us millions of carbon compounds.
+
+7
+00:00:28,535 --> 00:00:31,946
+Nobody can memorise millions of compounds,
+
+8
+00:00:31,946 --> 00:00:33,697
+so chemists sort them.
+
+9
+00:00:33,697 --> 00:00:35,449
+The first question is:
+
+10
+00:00:35,449 --> 00:00:38,722
+is the carbon skeleton open, or closed?
+
+11
+00:00:38,949 --> 00:00:43,150
+Open-chain compounds have straight or branched chains.
+
+12
+00:00:43,150 --> 00:00:46,032
+Saturated ones have only single bonds.
+
+13
+00:00:46,032 --> 00:00:49,732
+Unsaturated ones have a double or triple bond.
+
+14
+00:00:49,959 --> 00:00:52,353
+Cyclic compounds have a ring.
+
+15
+00:00:52,353 --> 00:00:55,587
+A ring of only carbon atoms is homocyclic.
+
+16
+00:00:55,587 --> 00:00:58,522
+It can be alicyclic, like cyclohexane,
+
+17
+00:00:58,522 --> 00:01:00,780
+or aromatic, like benzene.
+
+18
+00:01:01,007 --> 00:01:03,891
+A ring that also contains nitrogen,
+
+19
+00:01:03,891 --> 00:01:07,935
+oxygen or sulphur is heterocyclic, like pyridine.
+
+20
+00:01:09,753 --> 00:01:13,131
+A functional group is an atom, or a group of atoms,
+
+21
+00:01:13,131 --> 00:01:16,599
+that gives a compound its characteristic reactions.
+
+22
+00:01:16,826 --> 00:01:20,956
+Look at three molecules with the same two-carbon skeleton.
+
+23
+00:01:21,184 --> 00:01:26,972
+Ethane, C₂H₆, has no functional group, so it hardly reacts.
+
+24
+00:01:27,199 --> 00:01:29,362
+Ethanol has an –OH group.
+
+25
+00:01:29,362 --> 00:01:32,941
+It is an alcohol, and it mixes with water.
+
+26
+00:01:33,168 --> 00:01:36,461
+Ethanoic acid has a –COOH group,
+
+27
+00:01:36,461 --> 00:01:40,131
+and it is the sour acid in vinegar.
+
+28
+00:01:40,358 --> 00:01:43,111
+Same skeleton, different functional group,
+
+29
+00:01:43,111 --> 00:01:44,737
+different personality.
+
+30
+00:01:46,555 --> 00:01:50,211
+Thirteen functional groups appear in your syllabus.
+
+31
+00:01:50,438 --> 00:01:54,607
+Alkenes and alkynes have a double and a triple bond.
+
+32
+00:01:54,607 --> 00:01:57,117
+Haloalkanes have a halogen atom.
+
+33
+00:01:57,117 --> 00:01:58,487
+Alcohols have OH,
+
+34
+00:01:58,487 --> 00:02:02,290
+and ethers have an oxygen between two carbons.
+
+35
+00:02:02,517 --> 00:02:09,769
+Aldehydes have CHO. Ketones have a C=O between two carbons.
+
+36
+00:02:09,769 --> 00:02:15,807
+Carboxylic acids have COOH, and esters have COO.
+
+37
+00:02:16,035 --> 00:02:20,273
+Amines have NH₂. Amides have CONH₂.
+
+38
+00:02:20,273 --> 00:02:26,084
+Nitriles have C≡N, and nitro compounds have NO₂.
+
+39
+00:02:26,311 --> 00:02:28,526
+Learn the ending of a name,
+
+40
+00:02:28,526 --> 00:02:31,274
+and you can read it like a sentence.
+
+41
+00:02:31,274 --> 00:02:34,021
+Ol means alcohol, al means aldehyde,
+
+42
+00:02:34,021 --> 00:02:38,258
+one means ketone, and oic acid means carboxylic acid.
+
+43
+00:02:40,076 --> 00:02:43,481
+A homologous series is a family of compounds with
+
+44
+00:02:43,481 --> 00:02:47,369
+the same functional group and the same general formula.
+
+45
+00:02:47,596 --> 00:02:52,490
+Neighbouring members differ by one CH₂ unit,
+
+46
+00:02:52,490 --> 00:02:55,465
+which has a mass of 14 u.
+
+47
+00:02:55,693 --> 00:02:57,198
+Methane, ethane,
+
+48
+00:02:57,198 --> 00:03:01,210
+propane and butane are the first four alkanes.
+
+49
+00:03:01,437 --> 00:03:06,405
+Their general formula is CnH2n+2.
+
+50
+00:03:06,633 --> 00:03:09,098
+If you know the chemistry of one member,
+
+51
+00:03:09,098 --> 00:03:10,860
+you know the whole family.
+
+52
+00:03:12,678 --> 00:03:14,607
+Let us remember the key points.
+
+53
+00:03:14,835 --> 00:03:19,360
+Carbon forms four bonds, and joins in chains and rings.
+
+54
+00:03:19,587 --> 00:03:23,201
+A functional group decides how a compound behaves.
+
+55
+00:03:23,428 --> 00:03:27,745
+And a homologous series is a family with the same group,
+
+56
+00:03:27,745 --> 00:03:29,293
+differing by CH₂.
+

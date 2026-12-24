@@ -89,7 +89,7 @@ npm install
 npm run dev   # Vite, http://localhost:5173
 ```
 
-The frontend expects the backend on `http://localhost:4000` (hardcoded in `src/services/*.js`), and the backend's CORS allowlist expects the frontend on `http://localhost:5173` — both are configured in `backend/src/app.js`.
+Without any settings the frontend uses the backend on `http://localhost:4000`, and the backend allows the frontend on `http://localhost:5173`. To deploy, set `VITE_API_URL` for the frontend (see `frontend/.env.example`) and `FRONTEND_URL` and `GOOGLE_CALLBACK_URL` for the backend (see `backend/.env.example`).
 
 ## API overview
 

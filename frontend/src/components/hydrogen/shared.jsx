@@ -1,4 +1,5 @@
 import { useState, useCallback } from "react";
+import LessonPlayer from "../LessonPlayer";
 
 // Plays /Videos/<file>. If the file has not been added yet the player errors and a
 // friendly placeholder is shown instead, so the page never looks broken.
@@ -19,15 +20,7 @@ export function VideoBlock({ title, desc, file }) {
             <span>public/Videos/{file}</span>
           </div>
         ) : (
-          <video
-            ref={videoRef}
-            className="pc-video"
-            controls
-            playsInline
-            preload="metadata"
-            src={encodeURI(`/Videos/${file}`)}
-            onError={() => setMissing(true)}
-          />
+          <LessonPlayer file={file} title={title} className="pc-video" videoRef={videoRef} onError={() => setMissing(true)} />
         )}
       </div>
     </div>

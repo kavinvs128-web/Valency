@@ -1,0 +1,276 @@
+1
+00:00:03,955 --> 00:00:07,794
+A covalent bond is a shared pair of electrons.
+
+2
+00:00:08,021 --> 00:00:11,967
+When the bond breaks, those two electrons must go somewhere.
+
+3
+00:00:11,967 --> 00:00:14,631
+There are only two ways it can happen.
+
+4
+00:00:14,858 --> 00:00:19,069
+The way it breaks decides which reactive species we make.
+
+5
+00:00:20,887 --> 00:00:24,793
+In the first way, the electrons are shared equally.
+
+6
+00:00:24,793 --> 00:00:26,967
+Each atom takes one electron.
+
+7
+00:00:26,967 --> 00:00:30,674
+This is called homolytic fission, or homolysis.
+
+8
+00:00:30,901 --> 00:00:34,886
+We show it with two curved arrows, each with a half head,
+
+9
+00:00:34,886 --> 00:00:38,830
+like a fish hook. Each arrow shows one electron moving.
+
+10
+00:00:39,057 --> 00:00:43,387
+Take a chlorine molecule. Ultraviolet light breaks the bond,
+
+11
+00:00:43,387 --> 00:00:45,450
+and each chlorine atom leaves
+
+12
+00:00:45,450 --> 00:00:47,946
+with a single unpaired electron.
+
+13
+00:00:48,174 --> 00:00:50,732
+A species with an unpaired electron
+
+14
+00:00:50,732 --> 00:00:52,480
+is called a free radical.
+
+15
+00:00:52,480 --> 00:00:55,802
+We write it with a dot, and it has no charge.
+
+16
+00:00:56,029 --> 00:00:59,012
+Homolysis is favoured by heat or light,
+
+17
+00:00:59,012 --> 00:01:01,801
+and by bonds between similar atoms.
+
+18
+00:01:03,619 --> 00:01:07,687
+In the second way, one atom takes both electrons.
+
+19
+00:01:07,687 --> 00:01:12,004
+This is called heterolytic fission, or heterolysis.
+
+20
+00:01:12,231 --> 00:01:15,709
+We show it with one curved arrow with a full head.
+
+21
+00:01:15,709 --> 00:01:17,741
+It shows the whole pair moving
+
+22
+00:01:17,741 --> 00:01:20,196
+to the more electronegative atom.
+
+23
+00:01:20,424 --> 00:01:22,742
+Take bromomethane, CH₃Br.
+
+24
+00:01:22,742 --> 00:01:26,518
+Bromine is more electronegative than carbon,
+
+25
+00:01:26,518 --> 00:01:29,012
+so bromine takes the pair.
+
+26
+00:01:29,239 --> 00:01:31,701
+Bromine becomes a bromide ion.
+
+27
+00:01:31,701 --> 00:01:34,626
+Carbon is left with a positive charge.
+
+28
+00:01:34,626 --> 00:01:36,579
+This is a carbocation.
+
+29
+00:01:36,806 --> 00:01:39,517
+If instead the carbon takes the pair,
+
+30
+00:01:39,517 --> 00:01:42,770
+it becomes a carbanion, with a negative charge.
+
+31
+00:01:42,770 --> 00:01:45,142
+This happens when carbon is bonded
+
+32
+00:01:45,142 --> 00:01:47,310
+to a less electronegative atom,
+
+33
+00:01:47,310 --> 00:01:48,689
+such as a metal.
+
+34
+00:01:48,916 --> 00:01:53,722
+Heterolysis is favoured by polar bonds and polar solvents.
+
+35
+00:01:55,540 --> 00:01:59,182
+So bond breaking gives three reactive intermediates.
+
+36
+00:01:59,182 --> 00:02:02,357
+They live for only a tiny fraction of a second,
+
+37
+00:02:02,357 --> 00:02:05,561
+but they decide what the reaction does next.
+
+38
+00:02:05,788 --> 00:02:08,785
+The free radical has one unpaired electron.
+
+39
+00:02:08,785 --> 00:02:12,716
+It is neutral, and it wants a partner for that electron.
+
+40
+00:02:12,944 --> 00:02:17,120
+The carbocation has three bonds and an empty p orbital.
+
+41
+00:02:17,120 --> 00:02:19,862
+Its carbon carries a positive charge,
+
+42
+00:02:19,862 --> 00:02:22,254
+and it is short of electrons.
+
+43
+00:02:22,481 --> 00:02:25,888
+The carbanion has three bonds and a lone pair.
+
+44
+00:02:25,888 --> 00:02:28,533
+Its carbon carries a negative charge.
+
+45
+00:02:28,533 --> 00:02:31,961
+It can donate its pair, so it acts as a base.
+
+46
+00:02:33,779 --> 00:02:36,825
+Some intermediates last longer than others.
+
+47
+00:02:36,825 --> 00:02:38,874
+For simple alkyl carbocations,
+
+48
+00:02:38,874 --> 00:02:41,188
+stability rises with the number of
+
+49
+00:02:41,188 --> 00:02:43,795
+alkyl groups on the charged carbon.
+
+50
+00:02:44,023 --> 00:02:47,145
+So the order, from most stable to least,
+
+51
+00:02:47,145 --> 00:02:51,015
+is tertiary, secondary, primary, and then methyl.
+
+52
+00:02:51,243 --> 00:02:55,058
+Alkyl groups push electrons towards the positive carbon,
+
+53
+00:02:55,058 --> 00:02:58,674
+and the nearby C–H bonds share their electrons with it.
+
+54
+00:02:58,674 --> 00:03:01,225
+Both effects spread out the charge.
+
+55
+00:03:01,452 --> 00:03:04,306
+Free radicals follow the same order.
+
+56
+00:03:04,306 --> 00:03:06,664
+Tertiary is the most stable.
+
+57
+00:03:06,891 --> 00:03:09,148
+Carbanions go the other way.
+
+58
+00:03:09,148 --> 00:03:13,096
+Methyl is the most stable, and tertiary is the least.
+
+59
+00:03:13,096 --> 00:03:15,875
+Alkyl groups push electrons towards a
+
+60
+00:03:15,875 --> 00:03:18,588
+carbon that already has too many.
+
+61
+00:03:18,815 --> 00:03:21,124
+Resonance can change this.
+
+62
+00:03:21,124 --> 00:03:24,985
+Allyl and benzyl carbocations are extra stable,
+
+63
+00:03:24,985 --> 00:03:28,269
+because resonance spreads the charge.
+
+64
+00:03:30,087 --> 00:03:32,017
+Let us remember the key points.
+
+65
+00:03:32,245 --> 00:03:34,678
+Homolysis gives free radicals,
+
+66
+00:03:34,678 --> 00:03:37,202
+and we use half-headed arrows.
+
+67
+00:03:37,429 --> 00:03:42,369
+Heterolysis gives ions, and we use full-headed arrows.
+
+68
+00:03:42,596 --> 00:03:46,817
+Carbocations and radicals are most stable when tertiary,
+
+69
+00:03:46,817 --> 00:03:50,197
+but carbanions are most stable when methyl.
+

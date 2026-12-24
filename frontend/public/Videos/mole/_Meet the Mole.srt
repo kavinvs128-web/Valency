@@ -1,0 +1,44 @@
+1
+00:00:00,750 --> 00:00:02,883
+Atoms are far too small and far
+
+2
+00:00:02,883 --> 00:00:04,993
+too many to count one by one.
+
+3
+00:00:10,750 --> 00:00:13,018
+In daily life we count in groups.
+
+4
+00:00:13,268 --> 00:00:16,812
+A dozen always means twelve, whatever you are counting.
+
+5
+00:00:20,750 --> 00:00:22,549
+Chemists use the mole.
+
+6
+00:00:22,799 --> 00:00:25,391
+One mole is six point zero two
+
+7
+00:00:25,391 --> 00:00:29,187
+two times ten to the twenty-three particles.
+
+8
+00:00:30,750 --> 00:00:33,908
+One mole of carbon weighs twelve grams,
+
+9
+00:00:33,908 --> 00:00:38,746
+of water eighteen grams, and of salt fifty-eight point five.
+
+10
+00:00:40,750 --> 00:00:44,224
+That mass of one mole is called the molar mass.
+
+11
+00:00:44,474 --> 00:00:46,506
+It links weighing to counting.
+

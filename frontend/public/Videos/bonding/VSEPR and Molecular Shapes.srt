@@ -1,0 +1,124 @@
+1
+00:00:03,955 --> 00:00:07,628
+VSEPR theory says that electron pairs
+
+2
+00:00:07,628 --> 00:00:11,672
+around a central atom repel one another.
+
+3
+00:00:11,899 --> 00:00:16,684
+So they arrange themselves as far apart as possible.
+
+4
+00:00:16,911 --> 00:00:27,696
+Two pairs give a linear shape, with an angle of 180 degrees. Three give trigonal planar,
+
+5
+00:00:27,696 --> 00:00:34,745
+at 120 degrees. Four give tetrahedral, at 109.5 degrees.
+
+6
+00:00:34,972 --> 00:00:40,381
+Five give trigonal bipyramidal, and six give octahedral,
+
+7
+00:00:40,381 --> 00:00:42,735
+with 90 degree angles.
+
+8
+00:00:44,554 --> 00:00:48,763
+Lone pairs take up more space than bond pairs.
+
+9
+00:00:48,990 --> 00:00:53,703
+So the order of repulsion is lone pair with lone pair,
+
+10
+00:00:53,703 --> 00:00:59,088
+then lone pair with bond pair, then bond pair with bond pair.
+
+11
+00:00:59,315 --> 00:01:02,561
+Methane has four bond pairs,
+
+12
+00:01:02,561 --> 00:01:06,219
+and its angle is 109.5 degrees.
+
+13
+00:01:06,446 --> 00:01:12,568
+Ammonia has one lone pair, which squeezes the angle to 107 degrees,
+
+14
+00:01:12,568 --> 00:01:16,053
+and the shape is trigonal pyramidal.
+
+15
+00:01:16,280 --> 00:01:22,243
+Water has two lone pairs, so the angle is 104.5 degrees,
+
+16
+00:01:22,243 --> 00:01:25,127
+and the molecule is bent.
+
+17
+00:01:26,945 --> 00:01:31,064
+To find a shape, count the electron domains first,
+
+18
+00:01:31,064 --> 00:01:35,039
+then name the shape from the atoms you can see.
+
+19
+00:01:35,266 --> 00:01:39,325
+BeCl₂ is linear. BF₃ is
+
+20
+00:01:39,325 --> 00:01:45,598
+trigonal planar. CH₄ is tetrahedral.
+
+21
+00:01:45,825 --> 00:01:50,006
+PCl₅ is trigonal bipyramidal,
+
+22
+00:01:50,006 --> 00:01:57,514
+with angles of 90 and 120 degrees. SF₆ is octahedral.
+
+23
+00:01:57,741 --> 00:02:03,405
+XeF₄ has six domains, with two lone pairs opposite each other,
+
+24
+00:02:03,405 --> 00:02:06,353
+so its shape is square planar.
+
+25
+00:02:08,171 --> 00:02:10,830
+Let us remember the key points.
+
+26
+00:02:11,057 --> 00:02:14,362
+Electron pairs repel, so they spread
+
+27
+00:02:14,362 --> 00:02:16,645
+out as far as possible.
+
+28
+00:02:16,872 --> 00:02:20,940
+Lone pairs repel more strongly than bond pairs,
+
+29
+00:02:20,940 --> 00:02:23,870
+so they squeeze the bond angles.
+
+30
+00:02:24,097 --> 00:02:27,292
+And to name a shape, count the domains,
+
+31
+00:02:27,292 --> 00:02:29,355
+then look at the atoms.
+

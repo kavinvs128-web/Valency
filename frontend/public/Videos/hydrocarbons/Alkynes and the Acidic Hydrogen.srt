@@ -1,0 +1,228 @@
+1
+00:00:03,955 --> 00:00:06,165
+This torch cuts through steel.
+
+2
+00:00:06,392 --> 00:00:10,140
+Its fuel is ethyne, also called acetylene,
+
+3
+00:00:10,140 --> 00:00:12,383
+burning in pure oxygen.
+
+4
+00:00:12,610 --> 00:00:15,002
+Ethyne is the simplest alkyne,
+
+5
+00:00:15,002 --> 00:00:18,722
+a hydrocarbon with a carbon–carbon triple bond.
+
+6
+00:00:18,949 --> 00:00:23,573
+The general formula is CₙH₂ₙ₋₂.
+
+7
+00:00:25,391 --> 00:00:29,017
+Each carbon in ethyne is sp hybridised.
+
+8
+00:00:29,245 --> 00:00:31,421
+It forms two sigma bonds,
+
+9
+00:00:31,421 --> 00:00:34,953
+one to hydrogen and one to the other carbon,
+
+10
+00:00:34,953 --> 00:00:37,542
+pointing in opposite directions,
+
+11
+00:00:37,542 --> 00:00:40,908
+so the molecule is linear, 180 degrees.
+
+12
+00:00:41,135 --> 00:00:44,144
+The two leftover p orbitals on each
+
+13
+00:00:44,144 --> 00:00:48,692
+carbon overlap sideways in two perpendicular directions,
+
+14
+00:00:48,692 --> 00:00:50,595
+making two pi bonds.
+
+15
+00:00:50,822 --> 00:00:54,675
+One sigma and two pi make the triple bond,
+
+16
+00:00:54,675 --> 00:00:56,922
+only 120 picometres long,
+
+17
+00:00:56,922 --> 00:01:00,693
+the shortest and strongest of the three.
+
+18
+00:01:02,511 --> 00:01:03,885
+In the laboratory,
+
+19
+00:01:03,885 --> 00:01:07,435
+ethyne is made by adding water to calcium carbide.
+
+20
+00:01:07,662 --> 00:01:10,197
+The carbide ion is protonated,
+
+21
+00:01:10,197 --> 00:01:14,680
+and ethyne gas bubbles out, leaving calcium hydroxide.
+
+22
+00:01:14,907 --> 00:01:17,937
+It can also be made from a dihaloalkane,
+
+23
+00:01:17,937 --> 00:01:19,844
+such as 1,2-dibromoethane,
+
+24
+00:01:19,844 --> 00:01:23,161
+by heating with alcoholic potassium hydroxide,
+
+25
+00:01:23,161 --> 00:01:25,929
+which removes two molecules of HBr.
+
+26
+00:01:27,747 --> 00:01:31,465
+Because of two pi bonds, alkynes can add twice.
+
+27
+00:01:31,692 --> 00:01:33,989
+With hydrogen and nickel,
+
+28
+00:01:33,989 --> 00:01:37,541
+ethyne first gives ethene, then ethane.
+
+29
+00:01:37,768 --> 00:01:41,774
+With bromine, one mole gives a dibromoethene,
+
+30
+00:01:41,774 --> 00:01:45,786
+and a second gives 1,1,2,2-tetrabromoethane.
+
+31
+00:01:46,014 --> 00:01:50,082
+With HBr, the first addition follows Markovnikov's rule,
+
+32
+00:01:50,082 --> 00:01:53,807
+and the second puts both bromines on the same carbon,
+
+33
+00:01:53,807 --> 00:01:55,828
+giving 1,1-dibromoethane.
+
+34
+00:01:57,646 --> 00:02:01,439
+Here is the surprise: alkynes are weak acids.
+
+35
+00:02:01,666 --> 00:02:03,859
+The reason is s-character.
+
+36
+00:02:03,859 --> 00:02:08,504
+An s orbital sits closer to the nucleus than a p orbital.
+
+37
+00:02:08,731 --> 00:02:12,229
+An sp hybrid is fifty percent s,
+
+38
+00:02:12,229 --> 00:02:17,856
+an sp² is thirty-three, and an sp³ only twenty-five.
+
+39
+00:02:18,084 --> 00:02:19,630
+The more s-character,
+
+40
+00:02:19,630 --> 00:02:22,740
+the more tightly the carbon holds electrons.
+
+41
+00:02:22,967 --> 00:02:25,286
+So the carbon in a terminal
+
+42
+00:02:25,286 --> 00:02:27,935
+alkyne pulls the C–H bonding pair
+
+43
+00:02:27,935 --> 00:02:30,742
+toward itself and can stabilise the
+
+44
+00:02:30,742 --> 00:02:34,398
+negative charge when hydrogen leaves as H⁺.
+
+45
+00:02:34,625 --> 00:02:37,926
+That makes a C–H on an sp carbon far
+
+46
+00:02:37,926 --> 00:02:42,002
+more acidic than one on an alkene or alkane.
+
+47
+00:02:43,820 --> 00:02:45,443
+You can show this chemically.
+
+48
+00:02:45,670 --> 00:02:49,695
+Ethyne reacts with sodium, releasing hydrogen gas,
+
+49
+00:02:49,695 --> 00:02:52,210
+and forming sodium acetylide.
+
+50
+00:02:52,437 --> 00:02:56,339
+Alkanes and alkenes do not react with sodium this way.
+
+51
+00:02:56,566 --> 00:02:59,904
+This acidic hydrogen only belongs to terminal alkynes,
+
+52
+00:02:59,904 --> 00:03:02,581
+with the triple bond at the end of the chain,
+
+53
+00:03:02,581 --> 00:03:05,020
+so it can be used to tell them apart.
+
+54
+00:03:06,838 --> 00:03:10,793
+To remember: alkynes are linear, they add twice,
+
+55
+00:03:10,793 --> 00:03:14,058
+and their terminal hydrogen is acidic.
+
+56
+00:03:14,285 --> 00:03:18,680
+Oxygen and ethyne burn hot enough to weld steel.
+
+57
+00:03:18,907 --> 00:03:23,157
+Now for the most famous ring in organic chemistry: benzene.
+

@@ -1,0 +1,180 @@
+1
+00:00:03,955 --> 00:00:10,930
+Some properties of a solution depend only on how many solute particles are dissolved,
+
+2
+00:00:10,930 --> 00:00:13,225
+and not on what they are.
+
+3
+00:00:13,452 --> 00:00:16,439
+These are the colligative properties.
+
+4
+00:00:16,666 --> 00:00:22,545
+There are four: lowering of vapour pressure, elevation of boiling point,
+
+5
+00:00:22,545 --> 00:00:26,862
+depression of freezing point, and osmotic pressure.
+
+6
+00:00:28,680 --> 00:00:32,378
+Here are two solutions with different solutes,
+
+7
+00:00:32,378 --> 00:00:35,182
+but the same number of particles.
+
+8
+00:00:35,409 --> 00:00:38,648
+Their colligative effects are the same,
+
+9
+00:00:38,648 --> 00:00:41,358
+because only the count matters.
+
+10
+00:00:41,585 --> 00:00:44,962
+Colour or density do not work this way,
+
+11
+00:00:44,962 --> 00:00:48,673
+because they depend on what the solute is.
+
+12
+00:00:50,491 --> 00:00:54,127
+First, adding a non-volatile solute lowers
+
+13
+00:00:54,127 --> 00:00:57,285
+the vapour pressure of the solvent.
+
+14
+00:00:57,513 --> 00:01:00,098
+The relative lowering equals the
+
+15
+00:01:00,098 --> 00:01:02,478
+mole fraction of the solute.
+
+16
+00:01:02,705 --> 00:01:06,469
+More solute particles mean a bigger lowering.
+
+17
+00:01:08,287 --> 00:01:11,366
+Because the vapour pressure is lower,
+
+18
+00:01:11,366 --> 00:01:15,466
+the solution must be heated more before it boils.
+
+19
+00:01:15,694 --> 00:01:18,635
+So the boiling point is elevated.
+
+20
+00:01:18,862 --> 00:01:22,236
+The elevation is ΔTb = Kb m,
+
+21
+00:01:22,236 --> 00:01:29,497
+where Kb is the ebullioscopic constant, and m is the molality.
+
+22
+00:01:29,725 --> 00:01:34,856
+For a molality of 0.50 and a Kb of 0.52,
+
+23
+00:01:34,856 --> 00:01:39,957
+the boiling point rises by 0.26 kelvin.
+
+24
+00:01:41,775 --> 00:01:46,489
+In the same way, a solute lowers the freezing point.
+
+25
+00:01:46,716 --> 00:01:50,468
+The depression is ΔTf = Kf m,
+
+26
+00:01:50,468 --> 00:01:55,155
+where Kf is the cryoscopic constant.
+
+27
+00:01:55,383 --> 00:02:00,648
+For a molality of 0.20 and a Kf of 1.86,
+
+28
+00:02:00,648 --> 00:02:06,130
+the freezing point falls by 0.372 kelvin.
+
+29
+00:02:06,357 --> 00:02:09,645
+That is why salt melts ice on roads,
+
+30
+00:02:09,645 --> 00:02:13,620
+and why antifreeze protects a car radiator.
+
+31
+00:02:15,438 --> 00:02:19,893
+Now compare a 0.1 molal glucose solution
+
+32
+00:02:19,893 --> 00:02:24,649
+with a 0.1 molal sodium chloride solution.
+
+33
+00:02:24,876 --> 00:02:27,735
+Glucose stays as one molecule,
+
+34
+00:02:27,735 --> 00:02:31,649
+but sodium chloride splits into two ions.
+
+35
+00:02:31,876 --> 00:02:36,050
+So the salt gives about twice as many particles,
+
+36
+00:02:36,050 --> 00:02:38,667
+and nearly twice the effect.
+
+37
+00:02:38,895 --> 00:02:46,335
+The van't Hoff factor, i, corrects for this. It is above one for dissociation,
+
+38
+00:02:46,335 --> 00:02:49,429
+and below one for association.
+
+39
+00:02:51,247 --> 00:02:53,906
+Let us remember the key points.
+
+40
+00:02:54,134 --> 00:02:58,698
+Colligative properties depend on the number of particles,
+
+41
+00:02:58,698 --> 00:03:00,147
+not their kind.
+
+42
+00:03:00,375 --> 00:03:03,155
+A solute raises the boiling point,
+
+43
+00:03:03,155 --> 00:03:05,723
+and lowers the freezing point.
+
+44
+00:03:05,950 --> 00:03:08,666
+And the van't Hoff factor corrects
+
+45
+00:03:08,666 --> 00:03:11,843
+the count when molecules split or join.
+

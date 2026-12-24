@@ -226,6 +226,7 @@ export function QuizPage({
   title = "Hydrogen",
   icon = "🧪",
   rootClass = "hy-root",
+  minutes = 6,
   passMsg = "You passed the Hydrogen quiz — isotopes, hydrides, water and hydrogen bonding are in good shape.",
   failMsg = "Not quite — revisit the isotopes, the types of water hardness and hydrogen bonding, then try again.",
 }) {
@@ -235,7 +236,7 @@ export function QuizPage({
   const [score, setScore] = useState(0);
   const [userAnswers, setUserAnswers] = useState([]);
   const [done, setDone] = useState(false);
-  const [timeLeft, setTimeLeft] = useState(6 * 60);
+  const [timeLeft, setTimeLeft] = useState(minutes * 60);
   const doneRef = useRef(false);
 
   useEffect(() => { doneRef.current = done; }, [done]);
@@ -275,7 +276,7 @@ export function QuizPage({
   };
   const handleRetry = () => {
     setCurrentQ(0); setSelected(null); setAnswered(false);
-    setScore(0); setUserAnswers([]); setDone(false); setTimeLeft(6 * 60);
+    setScore(0); setUserAnswers([]); setDone(false); setTimeLeft(minutes * 60);
   };
 
   return (

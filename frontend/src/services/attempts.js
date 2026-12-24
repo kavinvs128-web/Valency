@@ -1,4 +1,6 @@
-const API = "http://localhost:4000/api/attempts";
+import { API_URL } from "./config";
+
+const API = `${API_URL}/api/attempts`;
 
 export function formatSubmittedOn(isoDate) {
   const date = new Date(isoDate);

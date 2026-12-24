@@ -1,0 +1,184 @@
+1
+00:00:03,955 --> 00:00:08,463
+Henry's law is about gases dissolving in liquids.
+
+2
+00:00:08,690 --> 00:00:12,907
+At constant temperature, the solubility of a gas is
+
+3
+00:00:12,907 --> 00:00:18,156
+directly proportional to its partial pressure above the liquid.
+
+4
+00:00:18,384 --> 00:00:21,108
+We write it as p = KH x,
+
+5
+00:00:21,108 --> 00:00:26,616
+where x is the mole fraction of the dissolved gas.
+
+6
+00:00:26,844 --> 00:00:31,406
+Double the pressure, and twice as much gas dissolves.
+
+7
+00:00:33,225 --> 00:00:36,674
+This explains the fizz in a soft drink.
+
+8
+00:00:36,901 --> 00:00:41,636
+The bottle is sealed under high carbon dioxide pressure,
+
+9
+00:00:41,636 --> 00:00:44,526
+so a lot of gas stays dissolved.
+
+10
+00:00:44,754 --> 00:00:47,729
+Open it, and the pressure drops,
+
+11
+00:00:47,729 --> 00:00:50,623
+so the gas escapes as bubbles.
+
+12
+00:00:50,850 --> 00:00:55,497
+Gas solubility also falls as the temperature rises,
+
+13
+00:00:55,497 --> 00:00:59,108
+so a warm drink loses its fizz faster.
+
+14
+00:01:00,926 --> 00:01:07,795
+Try an example. If KH is 2.0 × 10⁵ atmospheres,
+
+15
+00:01:07,795 --> 00:01:15,596
+and the pressure is 0.20 atmosphere, then x = p ÷ KH.
+
+16
+00:01:15,824 --> 00:01:24,837
+So x = 0.20 ÷ (2.0 × 10⁵), which is 1.0 × 10⁻⁶.
+
+17
+00:01:26,655 --> 00:01:29,432
+Now think about vapour pressure,
+
+18
+00:01:29,432 --> 00:01:34,220
+the pressure of a vapour in equilibrium with its liquid.
+
+19
+00:01:34,447 --> 00:01:36,900
+Add a non-volatile solute,
+
+20
+00:01:36,900 --> 00:01:41,075
+and its particles occupy part of the surface.
+
+21
+00:01:41,302 --> 00:01:44,187
+Fewer solvent molecules can escape,
+
+22
+00:01:44,187 --> 00:01:47,087
+so the vapour pressure is lowered.
+
+23
+00:01:48,906 --> 00:01:53,354
+Raoult's law says that the vapour pressure of a component
+
+24
+00:01:53,354 --> 00:01:58,190
+equals its mole fraction times its vapour pressure when pure.
+
+25
+00:01:58,417 --> 00:02:02,846
+That is pA = xA pA°.
+
+26
+00:02:03,074 --> 00:02:08,995
+Suppose a pure solvent has a vapour pressure of 100 units,
+
+27
+00:02:08,995 --> 00:02:12,262
+and its mole fraction is 0.90.
+
+28
+00:02:12,489 --> 00:02:17,993
+Its vapour pressure becomes 90 units, a lowering of 0.10,
+
+29
+00:02:17,993 --> 00:02:22,846
+which is exactly the mole fraction of the solute.
+
+30
+00:02:24,665 --> 00:02:27,010
+For two volatile liquids,
+
+31
+00:02:27,010 --> 00:02:31,231
+each one contributes its own partial pressure.
+
+32
+00:02:31,458 --> 00:02:34,669
+The total pressure is the sum of the two.
+
+33
+00:02:34,896 --> 00:02:39,522
+On a graph, an ideal solution gives straight lines.
+
+34
+00:02:41,340 --> 00:02:46,157
+Real solutions may not obey Raoult's law exactly.
+
+35
+00:02:46,385 --> 00:02:53,465
+If the attractions between A and B are weaker, molecules escape more easily,
+
+36
+00:02:53,465 --> 00:02:58,742
+and the pressure is higher. That is positive deviation.
+
+37
+00:02:58,969 --> 00:03:05,233
+If the attractions between A and B are stronger, molecules hold on,
+
+38
+00:03:05,233 --> 00:03:10,416
+and the pressure is lower. That is negative deviation.
+
+39
+00:03:10,644 --> 00:03:14,741
+An ideal solution has zero enthalpy change,
+
+40
+00:03:14,741 --> 00:03:18,119
+and zero volume change, on mixing.
+
+41
+00:03:19,937 --> 00:03:22,596
+Let us remember the key points.
+
+42
+00:03:22,824 --> 00:03:27,937
+Henry's law: gas solubility is proportional to pressure.
+
+43
+00:03:28,165 --> 00:03:30,828
+Raoult's law: vapour pressure
+
+44
+00:03:30,828 --> 00:03:33,920
+is proportional to mole fraction.
+
+45
+00:03:34,147 --> 00:03:37,202
+And deviations depend on whether the A
+
+46
+00:03:37,202 --> 00:03:40,497
+to B attractions are weaker or stronger.
+

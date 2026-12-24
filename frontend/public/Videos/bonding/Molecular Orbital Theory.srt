@@ -1,0 +1,172 @@
+1
+00:00:03,955 --> 00:00:10,554
+Molecular orbital theory treats electrons as belonging to the whole molecule,
+
+2
+00:00:10,554 --> 00:00:13,184
+and not to individual atoms.
+
+3
+00:00:13,411 --> 00:00:18,149
+Atomic orbitals combine to form molecular orbitals.
+
+4
+00:00:18,376 --> 00:00:23,341
+When they combine constructively, we get a bonding orbital,
+
+5
+00:00:23,341 --> 00:00:25,097
+with lower energy.
+
+6
+00:00:25,325 --> 00:00:30,604
+When they combine destructively, we get an antibonding orbital,
+
+7
+00:00:30,604 --> 00:00:34,045
+with higher energy, marked with a star.
+
+8
+00:00:35,864 --> 00:00:40,607
+Electrons fill these orbitals using the Aufbau principle,
+
+9
+00:00:40,607 --> 00:00:43,695
+Pauli's principle, and Hund's rule.
+
+10
+00:00:43,922 --> 00:00:46,370
+Hydrogen has two electrons,
+
+11
+00:00:46,370 --> 00:00:49,735
+and both go into the bonding orbital.
+
+12
+00:00:49,962 --> 00:00:53,982
+Bond order is the number of bonding electrons,
+
+13
+00:00:53,982 --> 00:00:59,084
+minus the number of antibonding electrons, divided by two.
+
+14
+00:00:59,311 --> 00:01:05,098
+For H two, that is two minus zero, divided by two,
+
+15
+00:01:05,098 --> 00:01:09,093
+which is one. So H two is stable.
+
+16
+00:01:09,320 --> 00:01:14,970
+In He two, two electrons are bonding and two are antibonding,
+
+17
+00:01:14,970 --> 00:01:19,199
+so the bond order is zero. There is no bond.
+
+18
+00:01:21,017 --> 00:01:27,012
+Now oxygen. It has twelve valence electrons to place.
+
+19
+00:01:27,239 --> 00:01:34,350
+They fill σ2s, σ*2s, σ2p, and π2p.
+
+20
+00:01:34,577 --> 00:01:39,415
+The last two electrons go into the two π* orbitals,
+
+21
+00:01:39,415 --> 00:01:42,716
+one in each, with parallel spins.
+
+22
+00:01:42,944 --> 00:01:47,436
+So there are eight bonding electrons and four antibonding,
+
+23
+00:01:47,436 --> 00:01:49,657
+and the bond order is two.
+
+24
+00:01:49,885 --> 00:01:53,238
+Because two electrons are unpaired,
+
+25
+00:01:53,238 --> 00:01:55,610
+oxygen is paramagnetic.
+
+26
+00:01:57,428 --> 00:02:04,663
+Nitrogen has ten valence electrons. Eight are bonding and two are antibonding,
+
+27
+00:02:04,663 --> 00:02:07,405
+so its bond order is three.
+
+28
+00:02:07,633 --> 00:02:10,163
+All its electrons are paired,
+
+29
+00:02:10,163 --> 00:02:12,624
+so nitrogen is diamagnetic.
+
+30
+00:02:12,851 --> 00:02:17,082
+Unpaired electrons make a substance paramagnetic,
+
+31
+00:02:17,082 --> 00:02:20,666
+and it is attracted by a magnetic field.
+
+32
+00:02:20,894 --> 00:02:24,812
+Here is the summary for some common species.
+
+33
+00:02:25,039 --> 00:02:28,551
+Hydrogen and nitrogen are diamagnetic.
+
+34
+00:02:28,778 --> 00:02:32,872
+Oxygen and nitric oxide are paramagnetic.
+
+35
+00:02:33,099 --> 00:02:36,215
+And He two has a bond order of zero,
+
+36
+00:02:36,215 --> 00:02:38,134
+so it does not form.
+
+37
+00:02:39,952 --> 00:02:42,611
+Let us remember the key points.
+
+38
+00:02:42,838 --> 00:02:45,873
+Bonding orbitals lower the energy,
+
+39
+00:02:45,873 --> 00:02:48,997
+and antibonding orbitals raise it.
+
+40
+00:02:49,225 --> 00:02:53,909
+Bond order is bonding minus antibonding electrons,
+
+41
+00:02:53,909 --> 00:02:55,564
+divided by two.
+
+42
+00:02:55,791 --> 00:03:00,515
+And unpaired electrons make a molecule paramagnetic,
+
+43
+00:03:00,515 --> 00:03:01,955
+as in oxygen.
+

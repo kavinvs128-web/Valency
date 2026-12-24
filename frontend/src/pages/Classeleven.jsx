@@ -1,4 +1,4 @@
-import { useState, useEffect, Suspense, lazy } from "react";
+import { useState, useEffect, useRef, Suspense, lazy } from "react";
 import { ChevronDown, ChevronLeft, BookOpen, FileText, ListTree } from "lucide-react";
 import "../styles/Classeleven.css";
 import PageLoader from "../components/PageLoader";
@@ -23,9 +23,23 @@ const GaseousLesson = lazy(() => import("../pages/GaseousLesson.jsx"));
 const BeyondTheGaseous = lazy(() => import("../pages/BeyondTheGaseous.jsx"));
 const BeyondTheThermo = lazy(() => import("../pages/BeyondTheThermo.jsx"));
 const BeyondTheEquilibrium = lazy(() => import("../pages/BeyondTheEquilibrium.jsx"));
+const BeyondTheSolutions = lazy(() => import("../pages/BeyondTheSolutions.jsx"));
+const BeyondTheBonding = lazy(() => import("../pages/BeyondTheBonding.jsx"));
+const BeyondTheOrganic = lazy(() => import("../pages/BeyondTheOrganic.jsx"));
+const BeyondTheReactions = lazy(() => import("../pages/BeyondTheReactions.jsx"));
+const BeyondTheHydrocarbons = lazy(() => import("../pages/BeyondTheHydrocarbons.jsx"));
+const BeyondTheHaloalkanes = lazy(() => import("../pages/BeyondTheHaloalkanes.jsx"));
+const OrganicChemistryLesson = lazy(() => import("../pages/OrganicChemistryLesson.jsx"));
+const OrganicReactionsLesson = lazy(() => import("../pages/OrganicReactionsLesson.jsx"));
+const HydrocarbonsLesson = lazy(() => import("../pages/HydrocarbonsLesson.jsx"));
+const HaloalkanesLesson = lazy(() => import("../pages/HaloalkanesLesson.jsx"));
+const EnvironmentalLesson = lazy(() => import("../pages/EnvironmentalLesson.jsx"));
+const BeyondTheEnvironment = lazy(() => import("../pages/BeyondTheEnvironment.jsx"));
 const ThermodynamicsLesson = lazy(() => import("../pages/ThermodynamicsLesson.jsx"));
 const EquilibriumLesson = lazy(() => import("../pages/EquilibriumLesson.jsx"));
-const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1", "4.1", "5.1", "6.1", "7.1", "8.1"];
+const SolutionsLesson = lazy(() => import("../pages/SolutionsLesson.jsx"));
+const ChemicalBondingLesson = lazy(() => import("../pages/ChemicalBondingLesson.jsx"));
+const BEYOND_IDS = ["1.1", "1.2", "1.3", "2.1", "3.1", "4.1", "5.1", "6.1", "7.1", "8.1", "9.1", "10.1", "11.1", "12.1", "13.1", "14.1", "15.1"];
 // Lessons the chat tutor (the separate Valency AI service) has studied.
 const TUTOR_LESSON_IDS = {
   "1.1": "redox", "1.2": "mole", "1.3": "empirical", "2.1": "quantum", "3.1": "periodic",
@@ -123,9 +137,75 @@ const learningPath = [
     ],
     },
     {
-     id: 12,
-     title:"Basic concepts of organic reactions", 
-    },  
+    id: 9,
+    title: "Solutions",
+    subtopics: [
+      {
+        id: "9.1",
+        title: "Solutions",
+      },
+    ],
+    },
+    {
+    id: 10,
+    title: "Chemical Bonding",
+    subtopics: [
+      {
+        id: "10.1",
+        title: "Chemical Bonding",
+      },
+    ],
+    },
+    {
+      id: 11,
+      title: "Fundamentals of Organic Chemistry",
+      subtopics: [
+        {
+          id: "11.1",
+          title: "Fundamentals of Organic Chemistry",
+        },
+      ],
+    },
+    {
+      id: 12,
+      title: "Basic Concepts of Organic Reactions",
+      subtopics: [
+        {
+          id: "12.1",
+          title: "Basic Concepts of Organic Reactions",
+        },
+      ],
+    },
+    {
+      id: 13,
+      title: "Hydrocarbons",
+      subtopics: [
+        {
+          id: "13.1",
+          title: "Hydrocarbons",
+        },
+      ],
+    },
+    {
+      id: 14,
+      title: "Haloalkanes and Haloarenes",
+      subtopics: [
+        {
+          id: "14.1",
+          title: "Haloalkanes and Haloarenes",
+        },
+      ],
+    },
+    {
+      id: 15,
+      title: "Environmental Chemistry",
+      subtopics: [
+        {
+          id: "15.1",
+          title: "Environmental Chemistry",
+        },
+      ],
+    },
 ];
 
 export default function ClassEleven({ onBack, darkMode = true }) {
@@ -133,6 +213,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
   const [openTopicId, setOpenTopicId] = useState(1);
 
   // Which subtopic is currently shown in the content panel
+  const contentRef = useRef(null);
   const [activeSubtopic, setActiveSubtopic] = useState(
     learningPath[0].subtopics[0]
   );
@@ -311,6 +392,141 @@ export default function ClassEleven({ onBack, darkMode = true }) {
     );
   }
 
+   if (openView === "lesson" && activeSubtopic.id === "9.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <SolutionsLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "13.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <HydrocarbonsLesson
+          darkMode={darkMode}
+          onViewBeyond={openBeyond}
+          onBack={() => window.history.back()}
+        />
+      </Suspense>
+    );
+  }
+   if (openView === "lesson" && activeSubtopic.id === "15.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <EnvironmentalLesson
+          darkMode={darkMode}
+          onViewBeyond={openBeyond}
+          onBack={() => window.history.back()}
+        />
+      </Suspense>
+    );
+  }
+   if (openView === "lesson" && activeSubtopic.id === "14.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <HaloalkanesLesson
+          darkMode={darkMode}
+          onViewBeyond={openBeyond}
+          onBack={() => window.history.back()}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "12.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <OrganicReactionsLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "11.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <OrganicChemistryLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "lesson" && activeSubtopic.id === "10.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <ChemicalBondingLesson
+          darkMode={darkMode}
+          onBack={() => window.history.back()}
+          onViewBeyond={openBeyond}
+        />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "12.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheReactions darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+  if (openView === "beyond" && activeSubtopic.id === "15.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheEnvironment darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+  if (openView === "beyond" && activeSubtopic.id === "14.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheHaloalkanes darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+  if (openView === "beyond" && activeSubtopic.id === "13.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheHydrocarbons darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "11.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheOrganic darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "10.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheBonding darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
+   if (openView === "beyond" && activeSubtopic.id === "9.1") {
+    return withTutor(
+      <Suspense fallback={<PageLoader />}>
+        <BeyondTheSolutions darkMode={darkMode} onBack={() => window.history.back()} />
+      </Suspense>
+    );
+  }
+
    if (openView === "beyond" && activeSubtopic.id === "8.1") {
     return withTutor(
       <Suspense fallback={<PageLoader />}>
@@ -395,6 +611,14 @@ export default function ClassEleven({ onBack, darkMode = true }) {
     setOpenTopicId(openTopicId === id ? null : id);
   };
 
+  // On narrow screens the content sits below the whole chapter list, so bring it into view.
+  const selectSubtopic = (sub) => {
+    setActiveSubtopic(sub);
+    if (window.matchMedia("(max-width: 900px)").matches) {
+      contentRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
+    }
+  };
+
   return withTutor(
     <div className={darkMode ? "ce-root" : "ce-root light"}>
       {/* Topbar */}
@@ -455,7 +679,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
                             ? "ce-subtopic ce-subtopic--active"
                             : "ce-subtopic"
                         }
-                        onClick={() => setActiveSubtopic(sub)}
+                        onClick={() => selectSubtopic(sub)}
                       >
                         <span className="ce-subtopic-number">{sub.id}</span>
                         <span>{sub.title}</span>
@@ -469,7 +693,7 @@ export default function ClassEleven({ onBack, darkMode = true }) {
         </aside>
 
         {/* Content */}
-        <main className="ce-content">
+        <main className="ce-content" ref={contentRef}>
           <div className="ce-content-breadcrumb">
             <span className="ce-content-circle">{activeSubtopic.id}</span>
             <button className="ce-crumb-link" onClick={onBack}>

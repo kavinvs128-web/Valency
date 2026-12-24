@@ -130,7 +130,7 @@ export function WaterTank() {
         {drop > 0 && (
           <div className="al-metal" key={`${sym}-${hot}-${drop}`}>
             <span>{sym}</span>
-            {v >= 4 && <i className="al-fire" />}
+            {v > 0 && data.flame && <i className={`al-fire ${data.flame}`} />}
           </div>
         )}
         {Array.from({ length: v * 7 }, (_, i) => (
